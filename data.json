@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 11:47 KST",
+  "updated_at": "2026-11-30 01:33 KST",
   "indices": {
     "summary": [
       {
@@ -16275,9 +16275,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,333.90 원",
-        "change": -9.63,
-        "change_str": "-9.63원"
+        "value": "1,333.00 원",
+        "change": -10.53,
+        "change_str": "-10.53원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16559,8 +16559,8 @@
           "value": 1343.53
         },
         {
-          "time": "2026-11-28",
-          "value": 1333.9
+          "time": "2026-11-29",
+          "value": 1333.0
         }
       ],
       "미국채 10년물 금리": [
@@ -17091,54 +17091,54 @@
   },
   "news": [
     {
-      "title": "증안펀드 가동 논의에 채권시장도 촉각…추가 출자 규모가 변수",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02LUxvQ1BybXItdzF1YV9ld2dTSXBlZFJlU1NFLWFxdTkzMURxbFNicDhoSzJJRWNMMmxkMjRxQkJOcnU1eXdHajlBQnBpT3dyRl9EWTRNV1JWSG_SAWBBVV95cUxPTDVQMVZmZmNaRndtYmdWUThxSGdISUZmakprTng4NHZEM3FUY0lXNnZwUm0tSjA2eFBudWFGNlZlZFRVV0lwOTRFSWJzOTFkeHM4cjd2c1l1cGFZcXVkMFo?oc=5",
-      "summary": "증안펀드 가동 논의에 채권시장도 촉각…추가 출자 규모가 변수에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "이 대통령 “핵심지 집값 수십억씩 떨어져…폭락 대비 공공 매입 검토”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lTlZtVFpsMFRkZTRoeXJaY29BZGttbVI5Y3ZubE1VcDZXREY4YWYyMVh2cVQ3RWN3ZlN2cG45eDlLWm9ndHdjOHB2NjdaNDZXYXZNX0tQckN5TDZxYV9qS0lEdUpGNEp2Wlc4?oc=5",
+      "summary": "이 대통령 “핵심지 집값 수십억씩 떨어져…폭락 대비 공공 매입 검토”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "젠슨 황 한마디에 또 출렁?…오천피 회복 여부 가를 '변수' [주간전망]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TT2xCMFZXVzg3VG1OYllVblZFU2M0N2drS01JeTNQTnF6NjVBbkE2cEtuMXhvQmNyQTNPNkZfaTI3THB6RW5udXFOTkNxOXN6ZnlsNXNVeWsxQQ?oc=5",
-      "summary": "젠슨 황 한마디에 또 출렁?…오천피 회복 여부 가를 '변수' [주간전망]에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "李대통령 \"증안펀드, 웬만한 규모론 실효성 의문…시장 체질 개선 중요\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OSHpnZzY0VVl1OWRaS3RwdlU5Si1HNi1pR1JXMmxVQzgyM3FYeGtzYWtLajBSSlMtdHprMWtCbWZRRHdTN081aUFSWnZWTy10RlF6V2NLS0NzN21tYWY0eU9TSFRNMUowQm1uc01rRHA?oc=5",
+      "summary": "李대통령 \"증안펀드, 웬만한 규모론 실효성 의문…시장 체질 개선 중요\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "종부세 내는 개인 7%가 세액 절반 부담…내년 고가주택 과세 강화",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jaTBvazhzckgxeXJQb2FzVTBmZXkxYnRhdjkzdHpwVmI2QWNfUzFtamkzZ2NFZVd6OTJheU9tNDhSeTBweGExTm1sU196ZFJLUTlHYlFtVHFDbTBYVHNmRWtIMHJIcmM4cEVaMW92RS0?oc=5",
-      "summary": "종부세 내는 개인 7%가 세액 절반 부담…내년 고가주택 과세 강화에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "40대는 후드티에 아이폰도 금지?…'영포티 금지 목록' 확산 논란",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oOHRjU2YyYjJGSnEyeDlHaUlfUFJIdTY3NDRZSVFyM2xGd3owUHRQVGlRd0U2NjQ1MmltTXJqNlVySVNiRUtUV1RndWE0VFFFclEzUmI4bWd5bVVoS2FrTFlZQm5RcWpiR0xF?oc=5",
+      "summary": "40대는 후드티에 아이폰도 금지?…'영포티 금지 목록' 확산 논란에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "하위 10% 여윳돈 5년여 만에 최대 감소…상위 10%는 늘어",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XbVY2RWhsMzFqbUNqcG5RN18xbWtFbnVzcU9nc1lrdGRRVXJ0bXFPczhXajBuTVN3ckJOclBVTW9tT2dKT1pBRE1sSVo5UElzdTdSMExZTmRDWE0?oc=5",
-      "summary": "하위 10% 여윳돈 5년여 만에 최대 감소…상위 10%는 늘어에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "금융당국, '10년 고정' 주담대 출시 유도…은행권 규제 완화 검토",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZSEhxdklwd2tjYlpCeU5QTXd4WnJ2TGNlYm13Q0pJYUJSWVk3UE9UWDg4cXFLdDZMdzIzZ0tla3dRS3JfZWtYYW0tclRhYXUxVFRIT2NtSjJEc25sN0tKMw?oc=5",
+      "summary": "금융당국, '10년 고정' 주담대 출시 유도…은행권 규제 완화 검토에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "뉴욕증시 AI 기술주 강세에 상승 마감...주간 나스닥 4월 이후 최대 상승",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMktmekZYMldHX2dqZ2lody0tb2VxVmpna3BLZE14U0lLaE9EMTF4WUh3YmdZejhWcTZnVG50SW81eHNyVnJaV09UYXBzN3ExWVp1empjNkRsOW5QZEFmMHFzZllLajZ6VGtwNlMwcjc2ZGk5a0RMdDFmYl9tTjR6TA?oc=5",
-      "summary": "뉴욕증시 AI 기술주 강세에 상승 마감...주간 나스닥 4월 이후 최대 상승에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "젠슨 황 부른 미 의회, 블랙웰 밀반입·정경유착 캔다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92eHZqcW5XSk4wZDhBNEJTT1dVaWFXTmc3Q3ZqZUxJZ3VfZWVtZmJjWkJYRW1WVHBpak1oQ0F5b0lvQm9vcVhqLVk5T2JDdmNxWkZ5TzJnTkVKd9IBX0FVX3lxTFBrRWNSVXRROXIybEtpVFJPRWI5YU5yVkpSQU1nZi1HUzZRdUpGeE9iQ2RKR1ZLeTRBYXdTV1NfR04ycWF5blJuODhXNlVaMWM5SWw4RVFYM2VhTmQ4TkVV?oc=5",
+      "summary": "젠슨 황 부른 미 의회, 블랙웰 밀반입·정경유착 캔다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "5대 은행 가계대출 이달 2.4조 늘어…신용대출 증가폭 4개월 만에 최대",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NdGotZkM0ek1mRHQxMDBwQnAzS2tsR0ttNmZ3eF9rOHZxcUNlR1luSmszbWdYWVFaS0VLVnlBRmp0NkJzWFNoYTRBTlN6T2xYREZMYlM4c1Z1MHppRXZybQ?oc=5",
-      "summary": "5대 은행 가계대출 이달 2.4조 늘어…신용대출 증가폭 4개월 만에 최대에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "“中스파이 아니라며”…앨리스 황 데이터센터서 ‘젠슨황 비밀병기’ 발견",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04SHFlby13ZjcyRDNQUnZnZmtSSHg2VkgwZE1aakZfT1dqdHJZb3pmLWZDcHhmM3FGcEpxeUVGRUxrcGtJNUQ2M0REN3kta0JncXc?oc=5",
+      "summary": "“中스파이 아니라며”…앨리스 황 데이터센터서 ‘젠슨황 비밀병기’ 발견에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "SK, K-AI 얼라이언스 ‘100개사·기업가치 100조원’ 생태계로 키운다",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UOUliV2hnUzgwQjRwTUlxV0ZjR1NYTEJ4cHE4all4bjk2endQc1hjVmh4amd5NnFZUkk2MHhvckRQVzRfd1kyOFVzZ3JZSHo3LVY3UA?oc=5",
-      "summary": "SK, K-AI 얼라이언스 ‘100개사·기업가치 100조원’ 생태계로 키운다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "최태원 9천440억원 지급 제안에도 화해 거부…노소영 속내는",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvZ1VtbU9vM3pqQ05FVkpIV3MyQU5yWHNuZzY1bGpRclNZU1hBVDRKYm43YkpZVnMwQkR0ZEdla2J5Rm94LXdUNFFadGQ0M3Y3WkZuS3ltOVYyeEnSAWBBVV95cUxQUENoVlBudWtpM0xMd3NVZ2l5SEpfY3l4b2p0aUUydmVscjdpVGFUaFhrbVpkbm5JZG9DbXlveHQxLW9IanNXWmZvNVRiLUZOZGhjbGVjUmNycHFOMXRpLVE?oc=5",
+      "summary": "최태원 9천440억원 지급 제안에도 화해 거부…노소영 속내는에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "'자동차 과잉생산' 미국 주장 물음표…사실과 다른 수치 인용",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QVjdjaGxWU3ZZT1hBblpKZXNTcm0wbzdqYWxFYmhCLThnY21mRl9LYjNYNlE5czNKMUthMlk4UVgtWDBvZDRLRDNWQ3BueUIyeFBuYWJuS2ZEVjDSAWBBVV95cUxObnhnb0ZzanQ1Z1VtQkRrMFpkTGtqNmhpT2FBZ191am9jWklud3lURWRjclJBQWVFUkU4SE5GU1VaS3REZEZzV2xmRG9YVzZsUXlwU1NIcFZLamV5dHNobTM?oc=5",
-      "summary": "'자동차 과잉생산' 미국 주장 물음표…사실과 다른 수치 인용에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "시총 미달해도 이익 충족하면 상폐 면해‥퇴출 기준 완화",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pODN1Y3U4VC1xUGIxRlRsR0hGblhDRE9WNGZ5YTF6cTNERl95MnBCRkRWYmZWbThyWDZuSXZNLTJtSlBvS2Y4c2JldFNnWXNhcU5ZRkl0UE5ZZHd4UDg1VmJlZndYSTRBNURLS0JxampTbzl00gF0QVVfeXFMUGM0X3QtRHNvQllqVnB2UG1XMklrQVlZQkxsakR3VkxyMW1nOGp4eldlRTRHcmtIMTZ1STNzaEdJOU1kd0FLSThfd0NRWWYwV1pzOUVJWDZaMXgyeE9nMFNkRmtEUkJhYzBHY1VEeEJBakZDWW4?oc=5",
+      "summary": "시총 미달해도 이익 충족하면 상폐 면해‥퇴출 기준 완화에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "영업 중단·재개 반복에… 홈플러스 석 달 새 2200명 퇴사",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNGpkcWRRVmJVb1hNUllLNFlQTnVBNTRad1VKNlFKRFQ0Zm1GVTlNNnB0ZE5SMERheHBhZld2WnZZXzBiUEdQZGhqWlA5MVRtMnFTTnZ3T1h2M09va3M2TzBRdnpQWVByQ19Ma2tMdnJOb3BudVZyd3M3aFlGZlJYbDB6dEtaazl4R2fSAZ4BQVVfeXFMTmZLRmFGaWdQeVpfTjVZQXJUc242aFM3UTF5MUdNMnpqQ0ZYTTZtTWZyQ1ltMmp6cklnWHIyRDFBZGhBX0p2U1A5Z2RkckdzOVdpenFYWTRDSmNRSkN5WFJXMnFLNkNUTEd1U2gtOWt2ckk5Y203UERVVmlHQ1lUdWNRclV0LWdkTkJzRnc2MnpoaVV2VkxtcnRJYzF0UGc?oc=5",
-      "summary": "영업 중단·재개 반복에… 홈플러스 석 달 새 2200명 퇴사에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "[만물상] 민망한 대마도 ‘스시자로’",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVmI2RnphNGhaOEVTNUJVN1NFSUxzWEpOUjg1Ykk5YUQ2RGZHcWpMNWdTZWVTcVktZFFzd3RHcU84TEF4U1piVFdvSXhUeHNkdmpZVk5LTkVNb05rdHJuM1Z2ejV2bVRuWlRCemRLeEcwNTRjM182b2JHLTR1bDVnZnF4bHN6T2M?oc=5",
+      "summary": "[만물상] 민망한 대마도 ‘스시자로’에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "\"빚 줄이고 현금 늘려라\"…기준금리 3.25% 시대, 재파가 조언한 대응 전략",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15S1hMVmhaV2ZYdnFrN0VzQlh5ZUNrRkJqWlpsRExVOFpSdldBeUFBLVNLZVgwMHRyV1ZrSDBnVGEyS2RDd1NLcnZzWTcxSEJBR1F4QjBKNERXcXNHam95dUhn?oc=5",
-      "summary": "\"빚 줄이고 현금 늘려라\"…기준금리 3.25% 시대, 재파가 조언한 대응 전략에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "집단소송법 전 산업으로 확산되나…긴장하는 투자자들",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSnlpY2x1T2J0bmtINTJ0SzNUWXhxUTFCZHZocWV2ZW82VlFMX1JVX29xVmNjbi1icXlHcFA3UjNGOHRJZGZ1Q3JKQVVGclpnanVXdTE0SE91dnk1WS1oWnlHN2hSY3VSVzlQclVkME9QQTg0dWRYa3lFNEVMYTN0N05UQm9QSGZvZ2Zr?oc=5",
+      "summary": "집단소송법 전 산업으로 확산되나…긴장하는 투자자들에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

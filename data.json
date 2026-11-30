@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 01:33 KST",
+  "updated_at": "2026-11-30 12:07 KST",
   "indices": {
     "summary": [
       {
@@ -22,9 +22,9 @@
       },
       {
         "name": "코스피",
-        "price": "4,915.68",
-        "change": 204.47,
-        "change_pct": "+4.34"
+        "price": "5,116.50",
+        "change": 200.82,
+        "change_pct": "+4.09"
       }
     ],
     "candles_dict": {
@@ -15849,13 +15849,6 @@
       ],
       "코스피": [
         {
-          "time": "2026-09-01",
-          "open": 6784.29,
-          "high": 6857.35,
-          "low": 6732.47,
-          "close": 6835.8
-        },
-        {
           "time": "2026-09-02",
           "open": 6625.47,
           "high": 6694.57,
@@ -16267,6 +16260,13 @@
           "high": 4922.94,
           "low": 4682.43,
           "close": 4915.68
+        },
+        {
+          "time": "2026-11-30",
+          "open": 5012.87,
+          "high": 5122.92,
+          "low": 5012.87,
+          "close": 5116.5
         }
       ]
     }
@@ -16275,9 +16275,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,333.00 원",
-        "change": -10.53,
-        "change_str": "-10.53원"
+        "value": "1,333.58 원",
+        "change": -9.95,
+        "change_str": "-9.95원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16294,10 +16294,6 @@
     ],
     "series_dict": {
       "원/달러 환율": [
-        {
-          "time": "2026-08-28",
-          "value": 1380.45
-        },
         {
           "time": "2026-08-31",
           "value": 1377.11
@@ -16559,8 +16555,8 @@
           "value": 1343.53
         },
         {
-          "time": "2026-11-29",
-          "value": 1333.0
+          "time": "2026-11-30",
+          "value": 1333.58
         }
       ],
       "미국채 10년물 금리": [
@@ -17091,54 +17087,54 @@
   },
   "news": [
     {
+      "title": "증권·은행 같이 돈대는 증안펀드…증권주 뛰고 은행주 주춤한 이유는",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RY1l1VngxWmlTUTFqcnExZmNEeGtiZy1UVHlPQVQxOG9NbzVERFVfTTJnMm16YXZuanhuZE4yZmMtWmxrZGtuRmNZdU5GMk1fVVFsOFJiT0s2U2FQVFh5bkpCc2hmMEZlNVFMcF9nb1Y?oc=5",
+      "summary": "증권·은행 같이 돈대는 증안펀드…증권주 뛰고 은행주 주춤한 이유는에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "산업생산 1년 만에 최대폭 하락‥소비·투자까지 트리플 감소",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xZDVmUDVsUXBCVkRvQ0FObGJyWm0xdW5RUWVXRWN2Q1JBUGlBb1oteGhwTjhLSUNiRUVPSXBmU1lBYmhBTllzQy1UVE5qR2R2TlZZaUxrLTVvc2xDUmxVSDNxV0VBcFE3YkNJakQzbzVHMmsz0gF0QVVfeXFMUE9Nbk9wUUhYclYwaVNObklLRldBQkN5R3oydUkzeDRfdGhzN1J2VjZJV29TZnNkQXNFeC1oNkhkOFpkQzdMbmdkUjZ0N2hXUktPTFJiZ29KMEdRSmg0RU54bTd0dklCRDFJVl9LVDA3bFp0czE?oc=5",
+      "summary": "산업생산 1년 만에 최대폭 하락‥소비·투자까지 트리플 감소에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "“중국에 넘어가도 곧 구형”…젠슨 황 감싸는 백악관",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6VnZYTjRrM2JpcURpWkRRMGI2a2JPYUI5VUNZOVNSbzNFVXgwbWR2SS12WHE5cFZSVEFmQjFIelBHZU9VR3FoVnNRaTZlbndYME5HYjYzUDUtX0U?oc=5",
+      "summary": "“중국에 넘어가도 곧 구형”…젠슨 황 감싸는 백악관에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "\"구원투수 온다\" 4거래일만에 5000피 탈환…증안펀드 기대 '솔솔'",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JWHhxSl9zZlQteldlTmxnYzVILUo5bDRCUHFfSnRuTVFnSDRhUDZXT2dReFpSNElNdmRVME11dzh3ZjhmREZIdXRFcGFRSnA5YWt4UmNSY3ZWdGFVTzlUOW5UUTl6Y3JW0gFuQVVfeXFMUE96VVBBTWE1Rnp3VWRjWHFfbnd1WTNieWZkLTUyZ0VCcmxrdzV6Z3dQZ2FlX3VPbDZwSWtvdWc4am1YbDlFZmxTU2w1c0pvb3lNLWxZVVR4aTVmT2x0eWN6Yk8wcXFlRl85Q1FYUFE?oc=5",
+      "summary": "\"구원투수 온다\" 4거래일만에 5000피 탈환…증안펀드 기대 '솔솔'에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "한국거래소 상장공시시스템 악성코드로 138명 정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXeGRfVHk2WHE2ZV93ZHJPY2lfUUdMX3JIU0NaaUlsVnhKX2trclhwU2pZd0ZkZ2s3V1AwdkZuVGxxQlFhWC1VREFqbjE3YUNweVprd2hBSTdybGM0NERSd1M1UHN5bXdGcWRrSGkyZFVOVG1kdlE?oc=5",
+      "summary": "한국거래소 상장공시시스템 악성코드로 138명 정보 유출에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "116%→17%...롤러코스터 코스피에 외국인도 등 돌린다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LRGhvb0JQT0xlYjY1MkpmcFhfMDVENUx4NTVadVR5dEF6WElneE1IQ3hibTlVa0dqakk5eXB6cGlsaEFQRmRLZmVHMDdJQjMtd0HSAVNBVV95cUxOTnBsM1hnY0x6c25GeFJXVzNOVGdhNF9XY0xyQVg1NGVVR1pvaTVZb0RBQjdTdThYOXJOZ0k1cnhwcnZqSkctNmhYVWlxNlE0WlRYNA?oc=5",
+      "summary": "116%→17%...롤러코스터 코스피에 외국인도 등 돌린다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "고용노동부, DL그룹 이해욱 회장 갑질 논란 경위 파악 나서",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4M25BRGh5ODgyUEdXYVRwTVZWRzFfUURFTmdqSXNrc3NRbG9wdGswYlE0M25tZDE4MUh1WVdDSXBfTXRrTnBBUHJKaGlKLUtkYkFMa1BxbC1pVnc?oc=5",
+      "summary": "고용노동부, DL그룹 이해욱 회장 갑질 논란 경위 파악 나서에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "OPEC+, 생산 목표 재조정 내년 6월로 연기…회원국 간 이견(종합2보)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xenJPQ0xMeUh6X2xJTFdCRXpscDJHcFR2ci1lNDE2bDhLWHRVQXJQS3ZVNV96dm1SaVJzX1puLTdQc2wzSEhTcEgxRUxjSlk1c3VMelV6bENad01IVGk1NUpsWGY0ZGd5LWRDeVJJNmg?oc=5",
+      "summary": "OPEC+, 생산 목표 재조정 내년 6월로 연기…회원국 간 이견(종합2보)에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
       "title": "이 대통령 “핵심지 집값 수십억씩 떨어져…폭락 대비 공공 매입 검토”",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lTlZtVFpsMFRkZTRoeXJaY29BZGttbVI5Y3ZubE1VcDZXREY4YWYyMVh2cVQ3RWN3ZlN2cG45eDlLWm9ndHdjOHB2NjdaNDZXYXZNX0tQckN5TDZxYV9qS0lEdUpGNEp2Wlc4?oc=5",
       "summary": "이 대통령 “핵심지 집값 수십억씩 떨어져…폭락 대비 공공 매입 검토”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "李대통령 \"증안펀드, 웬만한 규모론 실효성 의문…시장 체질 개선 중요\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OSHpnZzY0VVl1OWRaS3RwdlU5Si1HNi1pR1JXMmxVQzgyM3FYeGtzYWtLajBSSlMtdHprMWtCbWZRRHdTN081aUFSWnZWTy10RlF6V2NLS0NzN21tYWY0eU9TSFRNMUowQm1uc01rRHA?oc=5",
-      "summary": "李대통령 \"증안펀드, 웬만한 규모론 실효성 의문…시장 체질 개선 중요\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "40대는 후드티에 아이폰도 금지?…'영포티 금지 목록' 확산 논란",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oOHRjU2YyYjJGSnEyeDlHaUlfUFJIdTY3NDRZSVFyM2xGd3owUHRQVGlRd0U2NjQ1MmltTXJqNlVySVNiRUtUV1RndWE0VFFFclEzUmI4bWd5bVVoS2FrTFlZQm5RcWpiR0xF?oc=5",
-      "summary": "40대는 후드티에 아이폰도 금지?…'영포티 금지 목록' 확산 논란에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "금융당국, '10년 고정' 주담대 출시 유도…은행권 규제 완화 검토",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZSEhxdklwd2tjYlpCeU5QTXd4WnJ2TGNlYm13Q0pJYUJSWVk3UE9UWDg4cXFLdDZMdzIzZ0tla3dRS3JfZWtYYW0tclRhYXUxVFRIT2NtSjJEc25sN0tKMw?oc=5",
-      "summary": "금융당국, '10년 고정' 주담대 출시 유도…은행권 규제 완화 검토에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "젠슨 황 부른 미 의회, 블랙웰 밀반입·정경유착 캔다",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92eHZqcW5XSk4wZDhBNEJTT1dVaWFXTmc3Q3ZqZUxJZ3VfZWVtZmJjWkJYRW1WVHBpak1oQ0F5b0lvQm9vcVhqLVk5T2JDdmNxWkZ5TzJnTkVKd9IBX0FVX3lxTFBrRWNSVXRROXIybEtpVFJPRWI5YU5yVkpSQU1nZi1HUzZRdUpGeE9iQ2RKR1ZLeTRBYXdTV1NfR04ycWF5blJuODhXNlVaMWM5SWw4RVFYM2VhTmQ4TkVV?oc=5",
-      "summary": "젠슨 황 부른 미 의회, 블랙웰 밀반입·정경유착 캔다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "“中스파이 아니라며”…앨리스 황 데이터센터서 ‘젠슨황 비밀병기’ 발견",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04SHFlby13ZjcyRDNQUnZnZmtSSHg2VkgwZE1aakZfT1dqdHJZb3pmLWZDcHhmM3FGcEpxeUVGRUxrcGtJNUQ2M0REN3kta0JncXc?oc=5",
-      "summary": "“中스파이 아니라며”…앨리스 황 데이터센터서 ‘젠슨황 비밀병기’ 발견에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "최태원 9천440억원 지급 제안에도 화해 거부…노소영 속내는",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvZ1VtbU9vM3pqQ05FVkpIV3MyQU5yWHNuZzY1bGpRclNZU1hBVDRKYm43YkpZVnMwQkR0ZEdla2J5Rm94LXdUNFFadGQ0M3Y3WkZuS3ltOVYyeEnSAWBBVV95cUxQUENoVlBudWtpM0xMd3NVZ2l5SEpfY3l4b2p0aUUydmVscjdpVGFUaFhrbVpkbm5JZG9DbXlveHQxLW9IanNXWmZvNVRiLUZOZGhjbGVjUmNycHFOMXRpLVE?oc=5",
-      "summary": "최태원 9천440억원 지급 제안에도 화해 거부…노소영 속내는에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "시총 미달해도 이익 충족하면 상폐 면해‥퇴출 기준 완화",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pODN1Y3U4VC1xUGIxRlRsR0hGblhDRE9WNGZ5YTF6cTNERl95MnBCRkRWYmZWbThyWDZuSXZNLTJtSlBvS2Y4c2JldFNnWXNhcU5ZRkl0UE5ZZHd4UDg1VmJlZndYSTRBNURLS0JxampTbzl00gF0QVVfeXFMUGM0X3QtRHNvQllqVnB2UG1XMklrQVlZQkxsakR3VkxyMW1nOGp4eldlRTRHcmtIMTZ1STNzaEdJOU1kd0FLSThfd0NRWWYwV1pzOUVJWDZaMXgyeE9nMFNkRmtEUkJhYzBHY1VEeEJBakZDWW4?oc=5",
-      "summary": "시총 미달해도 이익 충족하면 상폐 면해‥퇴출 기준 완화에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "[만물상] 민망한 대마도 ‘스시자로’",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVmI2RnphNGhaOEVTNUJVN1NFSUxzWEpOUjg1Ykk5YUQ2RGZHcWpMNWdTZWVTcVktZFFzd3RHcU84TEF4U1piVFdvSXhUeHNkdmpZVk5LTkVNb05rdHJuM1Z2ejV2bVRuWlRCemRLeEcwNTRjM182b2JHLTR1bDVnZnF4bHN6T2M?oc=5",
-      "summary": "[만물상] 민망한 대마도 ‘스시자로’에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "집단소송법 전 산업으로 확산되나…긴장하는 투자자들",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSnlpY2x1T2J0bmtINTJ0SzNUWXhxUTFCZHZocWV2ZW82VlFMX1JVX29xVmNjbi1icXlHcFA3UjNGOHRJZGZ1Q3JKQVVGclpnanVXdTE0SE91dnk1WS1oWnlHN2hSY3VSVzlQclVkME9QQTg0dWRYa3lFNEVMYTN0N05UQm9QSGZvZ2Zr?oc=5",
-      "summary": "집단소송법 전 산업으로 확산되나…긴장하는 투자자들에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "한국 ‘커닝 논란’ 부른 스마트 안경, 미국 일터에서도 골머리",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rdU80WWNUdmtteGdpV25JYVlqOWdWRUN3Q2d4NUJpc19kRkNReVR6ZVRnTy1rOXVwWHFYSE5WUXJhY2lKTjc5dFpNRWxIMWt0amM2MA?oc=5",
+      "summary": "한국 ‘커닝 논란’ 부른 스마트 안경, 미국 일터에서도 골머리에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

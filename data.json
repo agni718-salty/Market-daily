@@ -1,41 +1,34 @@
 {
-  "updated_at": "2026-12-01 05:33 KST",
+  "updated_at": "2026-12-01 19:23 KST",
   "indices": {
     "summary": [
       {
         "name": "S&P 500",
-        "price": "7,356.62",
-        "change": 59.13,
-        "change_pct": "+0.81"
+        "price": "7,344.73",
+        "change": 47.24,
+        "change_pct": "+0.65"
       },
       {
         "name": "나스닥",
-        "price": "24,469.91",
-        "change": 340.41,
-        "change_pct": "+1.41"
+        "price": "24,479.21",
+        "change": 349.71,
+        "change_pct": "+1.45"
       },
       {
         "name": "다우 존스",
-        "price": "50,957.84",
-        "change": 182.9,
-        "change_pct": "+0.36"
+        "price": "50,823.73",
+        "change": 48.79,
+        "change_pct": "+0.10"
       },
       {
         "name": "코스피",
-        "price": "5,221.17",
-        "change": 305.49,
-        "change_pct": "+6.21"
+        "price": "5,284.58",
+        "change": 63.41,
+        "change_pct": "+1.21"
       }
     ],
     "candles_dict": {
       "S&P 500": [
-        {
-          "time": "2023-11-30",
-          "open": 4554.87,
-          "high": 4569.89,
-          "low": 4537.24,
-          "close": 4567.8
-        },
         {
           "time": "2023-12-01",
           "open": 4559.43,
@@ -5289,19 +5282,12 @@
         {
           "time": "2026-11-30",
           "open": 7328.27,
-          "high": 7368.68,
+          "high": 7372.7,
           "low": 7304.94,
-          "close": 7356.62
+          "close": 7344.73
         }
       ],
       "나스닥": [
-        {
-          "time": "2023-11-30",
-          "open": 14265.05,
-          "high": 14289.2,
-          "low": 14127.05,
-          "close": 14226.22
-        },
         {
           "time": "2023-12-01",
           "open": 14181.35,
@@ -10555,19 +10541,12 @@
         {
           "time": "2026-11-30",
           "open": 24263.16,
-          "high": 24523.42,
+          "high": 24573.59,
           "low": 24238.25,
-          "close": 24469.91
+          "close": 24479.21
         }
       ],
       "다우 존스": [
-        {
-          "time": "2023-11-30",
-          "open": 35596.57,
-          "high": 35970.7,
-          "low": 35592.22,
-          "close": 35950.89
-        },
         {
           "time": "2023-12-01",
           "open": 35914.45,
@@ -15823,17 +15802,10 @@
           "open": 51012.51,
           "high": 51073.18,
           "low": 50754.22,
-          "close": 50957.84
+          "close": 50823.73
         }
       ],
       "코스피": [
-        {
-          "time": "2026-09-02",
-          "open": 6625.47,
-          "high": 6694.57,
-          "low": 6558.3,
-          "close": 6562.72
-        },
         {
           "time": "2026-09-03",
           "open": 6650.33,
@@ -16246,6 +16218,13 @@
           "high": 5221.17,
           "low": 5012.87,
           "close": 5221.17
+        },
+        {
+          "time": "2026-12-01",
+          "open": 5275.4,
+          "high": 5393.06,
+          "low": 5220.55,
+          "close": 5284.58
         }
       ]
     }
@@ -16254,9 +16233,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,325.18 원",
-        "change": -18.35,
-        "change_str": "-18.35원"
+        "value": "1,326.36 원",
+        "change": -5.11,
+        "change_str": "-5.11원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16273,10 +16252,6 @@
     ],
     "series_dict": {
       "원/달러 환율": [
-        {
-          "time": "2026-08-31",
-          "value": 1377.11
-        },
         {
           "time": "2026-09-01",
           "value": 1366.62
@@ -16535,7 +16510,11 @@
         },
         {
           "time": "2026-11-30",
-          "value": 1325.18
+          "value": 1331.47
+        },
+        {
+          "time": "2026-12-01",
+          "value": 1326.36
         }
       ],
       "미국채 10년물 금리": [
@@ -17058,54 +17037,54 @@
   },
   "news": [
     {
-      "title": "코스피, 증안펀드 납입 소식에 6% 넘게 상승 마감...매수 사이드카",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNjB2OVN0VU54R0RkamM5WkVobnpqZGpHRnVNZDA1RmFVTnV6VkZTU0Z1bG4xeWgwNGh0dng2bGlmTThaTzdOUXVFeDk3bHc4OTF3b2ZfTkZvZUs4SHc?oc=5",
-      "summary": "코스피, 증안펀드 납입 소식에 6% 넘게 상승 마감...매수 사이드카에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "\"버티면 구조대 올까요\" 코스피 추가 반등 vs 차익실현...애타는 개미",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJV0Q3SUZTSnVNeVp4ekRZVUpjXzh1Mm1uVkx0Q3BDR1BjVy1yS1U1Z3JFLXhmSFRTOWpvNmQ3WlRoZDRWT2lwUnBjYk5iSjdsT0VhU3ppblFxVGttVWpZNVlCZHRZamZj0gFuQVVfeXFMTkV0ZWJaR203VXdMemV2U1RsVGNLR18xMGtyckNyUUo4ZVdPeE5fTmg5RFhJZUt6U2o3dEo2QlY2bE5MZG9yV05HMWhRRUV1N3BUS1BFeks4Q2JqTFRDQW5lQ1FJc0ZlVl9xc3VHRXc?oc=5",
+      "summary": "\"버티면 구조대 올까요\" 코스피 추가 반등 vs 차익실현...애타는 개미에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "1천억원대 투자 얽힌 트럼프·엔비디아…10여건 이해충돌 고리",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0R1I5WjFXOVFfN09FWVM1RGNfeFVXUmp6SFZ1ZDNCS1lVUGcwM2dqVmNySGJBbDNCZkxYZS1CZ2dhNzRuVEw1c19ENU1kZ3dRN2NwdzdYNWp4MjllZTRSaG5B?oc=5",
-      "summary": "1천억원대 투자 얽힌 트럼프·엔비디아…10여건 이해충돌 고리에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "\"증안펀드 투입, 공매도 세력 위협하는 데 효과적일 것\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PZmNEQlFJVVZuUkVDYzZRNkI2Y2o0LURvdGVXOWt2X0g0blk3dUxDY3dHTEF4Zm9JcTcwT2dlMVppdGIwbGlJdl9aZXhFTWVlOGxpM2xUeDZiaHduemgwcW9VVXpFTHI1ZWlLenNhdEs?oc=5",
+      "summary": "\"증안펀드 투입, 공매도 세력 위협하는 데 효과적일 것\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "증안펀드 일단 10%만 납입…1조씩 추가 약정 땐 지주 CET1 부담 커진다",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OTzFxNUhHVVY5SkxUdXdwMDQ1VURZcS1BYi1VOFNNbEpLWmFuYnZCamxnWWRIMG5sYWl5UWE1R095aFphd2F5M19wNUJHMzRDNzFCUkdnb29nNUJFN3ozZ0h0SE15OWxjVmV6UTVSWW4?oc=5",
-      "summary": "증안펀드 일단 10%만 납입…1조씩 추가 약정 땐 지주 CET1 부담 커진다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "김민석, '국민배당' 거듭 제기‥\"반도체 초과세수에 국민 기여\"",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wUHNuNHE1YTJEM19ndG9ndjZzM25fVVVvdi16OVJEY2hXYkZoRXp2OHlnQk9BdEFJTXBjMkVkVWZLWGxOWVEyaE5vUTQ5dmpqblpZd1hmNTZwOXVHUFY0VDZTcGhKUl9GZFdvNm1zZ3RNS2hPOWdoWNIBeEFVX3lxTE5YcmlKMlQtQnpYZGtUaUNnY0FpUFl1dEUwY25aaHNvV3lBYkM0TGdvQ085NGlTUDRZMmJfa19UblJ1b2FYaE1EWklyWkZnWHdEUkc5NnhOZHN5R3pKTkwxTUJmZ2dabFdZazN4UnVDZnVDcGd0U2o1LQ?oc=5",
+      "summary": "김민석, '국민배당' 거듭 제기‥\"반도체 초과세수에 국민 기여\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "인터넷우체국 해킹 피해 73만 명…이틀 만에 6배로",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sLTQ2amdkWl9HVlpTbVlic2NXYkg1X1RWdmYzTl9JRzFtS0FkZHJPTXBJWkJmR0NqTTRBZlF0cThvREgtZ0dOU0hGS2dqSVpmZ0lDY0Zha096Slk?oc=5",
-      "summary": "인터넷우체국 해킹 피해 73만 명…이틀 만에 6배로에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "\"엔비디아 사태에 美 대중국 반도체 규제 강화…AI 연산능력까지 통제\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93TzhKVWVUTnBRRWVlbHV0bzlEbXJXRVpnOVNUcEZja1I0aUluTXo1MTA2bURlQWdNZ0JKVnhNSVVUM2NXSkhKY3k3cUlpVE5LMGpyUWctckZ5SEg1Ti1aSm14cDZKWVNyRzVLWklvQ3c?oc=5",
+      "summary": "\"엔비디아 사태에 美 대중국 반도체 규제 강화…AI 연산능력까지 통제\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "국산 CAR-T ‘림카토’ 건보 적용…시신경척수염은 첫 치료부터 리툭시맙",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oV1BzUnVaS01MVkxnb3pyUEdSQ291Skhrem5ycUF6VmxxQUpkUTRDVzRTN3dhbU00NUN5U1pCUHRUY1V0SU53V3RRbHJTVVVDLUVsbVd1aw?oc=5",
-      "summary": "국산 CAR-T ‘림카토’ 건보 적용…시신경척수염은 첫 치료부터 리툭시맙에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "유진투자증권, 다올證 지분 52% 3000억에 인수…\"합병 추진 계획\"",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTUZTTjh6Ri02QWtPd3gwYzhQS3ozSzZwYU4zMzhNVXdYdHRHWEVQZHRfREdFNldlSHRrM2V0UXVqUEJWb1JyRGVZVzNUUFVVeUNrN1BJVWJZQ19LSlJWYUpSb1Y2cTRhdHAxRHF1NllaNGxwa3gwWlFvaDFDZmxiOEVlVQ?oc=5",
+      "summary": "유진투자증권, 다올證 지분 52% 3000억에 인수…\"합병 추진 계획\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "노동부, ‘한밤 400명 호출’ 이해욱 DL그룹 회장 조사 착수",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Na2xBT01EY2ZOWHNxNVVKOVJvenQ0OFFVTkFWRjB5bENuUm1ZdnF6d2k4QWNELTdpX2FKeGNkRkxzLW5zUzVCMHF1OXRldEY4UEZxSV9zNmpVWkFvVXJWUkNkWDE?oc=5",
-      "summary": "노동부, ‘한밤 400명 호출’ 이해욱 DL그룹 회장 조사 착수에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "NH투자증권 외부 해킹으로 임직원 5,042명·고객 60명 정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qV1NEWWtONFh6d3BmdkFPZFhYSVBRSW9ldzlZVDZMekdZVHRtZURYdWNIQ25kOEN0RlVwTHc0WHM5aVZSMkRkdkN1TlhzYVpXdzZtdWRheXo2OUk?oc=5",
+      "summary": "NH투자증권 외부 해킹으로 임직원 5,042명·고객 60명 정보 유출에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "5만가구 줄줄이 이사 가야 하는데…서울시가 꺼내 든 카드",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BdnBveThacEFjcW1sWlkxVGxPTnJ1cHRpVW5LWS02VGpqZHA0N1J5SXpjekRJcGdod2dIOE5jV0gyOGxVcFYzRGg1bUgyOWlXbTBUVEhZTGxJdw?oc=5",
-      "summary": "5만가구 줄줄이 이사 가야 하는데…서울시가 꺼내 든 카드에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "산업부, 美 301조 과잉생산 관세 대응 민관합동 TF 회의 개최",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05RFpqYzFoZkx2ck1JUnczVGh3c3pwc2d5WENXMWlSeS00cVRicHJyRFlPMVBnNTZaTEcxNHpWYzhsdU1EXzdfeTkwZ2lGU2tGRk0xa0lHdWVUcngyeXJMbG9qbGVhNENfTGExMDFn?oc=5",
+      "summary": "산업부, 美 301조 과잉생산 관세 대응 민관합동 TF 회의 개최에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "AI·반도체주 반등에 다시 살아난 미국 증시",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QR29LemJEaGM4eWVPX3ZWZUxRMjNHc1pQTEVQQXRoQ0otSDlqMWdmdkNMQ0xvZGFvcmExTkc5QUNicWtjRWd1RWRmcnlhTHhYZHEzSHVPZ0Q?oc=5",
-      "summary": "AI·반도체주 반등에 다시 살아난 미국 증시에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "거버넌스포럼 \"주가누르기 방지법, 자본시장대전환위서 재검토해야\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04QU5veEhTSmpHZUxPeExTU001QVpfd2VMRHI1dktMM0VrYWdrbFZTdGxjZGNXWkJscHRibFJtSmNndXNuR3lTZVE4RUNQRlZ5OXlTZjhpZV9FR18tZXVBbEVRTjczcEVvellmaTZfdy0?oc=5",
+      "summary": "거버넌스포럼 \"주가누르기 방지법, 자본시장대전환위서 재검토해야\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "비거주 1주택 종부세 기본공제 12억 유지‥거주 인정 기간 3년→4년",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5melQ5RE0wNnpsbXF4RE1lVUtIRlNMZ0ZSRTFEU096eWNtUDhQWTRuZmFnZWpxTC1jd0w1eXRQdndESTVnRHdTM2t0eDVqUGhrVEdwVm91V1RyOV92ckFlV2YyUTFmVXNQbWt6Q2FkaWF0UHdy0gF0QVVfeXFMT3VLNXdadUtzekxkb3ZtWnhRak9CaXdHbVFzR3dMRm8wYkpKbHFGZXRiUFd2a2c5cmJNSUs4QjV0NDFKVUI3a2liRF94MS1LdW02X2J4MU5TNU5Nelp4Y2Z3MmFsWmIyZkRqc1g0Z3VreklaaWY?oc=5",
-      "summary": "비거주 1주택 종부세 기본공제 12억 유지‥거주 인정 기간 3년→4년에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "화장품인데 '비염·두통 완화?'‥식약처, 부당광고 127건 적발",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kWkNVSUcxaFAwQ2w0UUZfQkd6Vld3aGUyQkMxWGZnMjlLdG5MVUd3NlE0R21HZHZHOEQ4Mm1jS3FxSUxxS016Rk1wOFRfdC0zdlo4TjNVdUZ2Ul9WVTJXTElZZzVHTlpCYnZSZ2FpQ1FNZ2tuMGE40gF3QVVfeXFMTWJPQ2NNR3paRzZyRjBYVXE0STg0Tzc0V3hTUGdCdzFmOEVBR1dXbjV5dVFYVmNKdFZYSDA3WkYxVjY3NVlycVRMd1p3SU5yRzZlbXhZN3VsbUx5dldfSU9ETGZ0N1NQSV9FRXd6YldJZ0tzLTQxTTA?oc=5",
+      "summary": "화장품인데 '비염·두통 완화?'‥식약처, 부당광고 127건 적발에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "달러-원, 뉴욕장서 1,320원 후반대 거래",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GZk9jejdoUC1lenJsN2xrcFVRR256cU9uSWdGbjUyZU1sNHpUdlZVd2NUcGMtNmNsaDlEQ1V4RTBzbjhCaDM3dGdYWHd3d21fTGhxZlowYmp0WkI2UUpubDc0MF9hN0NLR0lPR2tySEE?oc=5",
-      "summary": "달러-원, 뉴욕장서 1,320원 후반대 거래에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "[도쿄환시] 달러-엔, 美 금리인상 관측 속 소폭 상승",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CLUtuOVhvOEthMERkcjhQVldsdjZIU0pkck1YUVVjR29FdF9ERWlESl9DV3VLOUYyQmVHMEoyT20zVGw1NUhCdjBYcF9OVXlvcjZWbHViTHRZcW1zWE9UbkN1OTlXclhnQnZfRExaR00?oc=5",
+      "summary": "[도쿄환시] 달러-엔, 美 금리인상 관측 속 소폭 상승에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

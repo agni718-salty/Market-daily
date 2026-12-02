@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-02 14:04 KST",
+  "updated_at": "2026-12-03 02:14 KST",
   "indices": {
     "summary": [
       {
         "name": "S&P 500",
-        "price": "7,404.20",
-        "change": 59.47,
-        "change_pct": "+0.81"
+        "price": "7,403.55",
+        "change": -0.65,
+        "change_pct": "-0.01"
       },
       {
         "name": "나스닥",
-        "price": "24,800.05",
-        "change": 320.84,
-        "change_pct": "+1.31"
+        "price": "24,652.26",
+        "change": -147.79,
+        "change_pct": "-0.60"
       },
       {
         "name": "다우 존스",
-        "price": "50,935.33",
-        "change": 111.6,
-        "change_pct": "+0.22"
+        "price": "51,296.49",
+        "change": 361.16,
+        "change_pct": "+0.71"
       },
       {
         "name": "코스피",
-        "price": "5,354.57",
-        "change": 69.99,
-        "change_pct": "+1.32"
+        "price": "5,348.86",
+        "change": 64.28,
+        "change_pct": "+1.22"
       }
     ],
     "candles_dict": {
@@ -5285,6 +5285,13 @@
           "high": 7417.36,
           "low": 7350.23,
           "close": 7404.2
+        },
+        {
+          "time": "2026-12-02",
+          "open": 7390.68,
+          "high": 7427.36,
+          "low": 7381.75,
+          "close": 7403.55
         }
       ],
       "나스닥": [
@@ -10544,6 +10551,13 @@
           "high": 24841.78,
           "low": 24491.31,
           "close": 24800.05
+        },
+        {
+          "time": "2026-12-02",
+          "open": 24681.47,
+          "high": 24774.75,
+          "low": 24551.68,
+          "close": 24652.26
         }
       ],
       "다우 존스": [
@@ -15803,6 +15817,13 @@
           "high": 51070.89,
           "low": 50703.33,
           "close": 50935.33
+        },
+        {
+          "time": "2026-12-02",
+          "open": 50952.09,
+          "high": 51429.33,
+          "low": 50952.09,
+          "close": 51296.49
         }
       ],
       "코스피": [
@@ -16224,7 +16245,7 @@
           "open": 5383.17,
           "high": 5461.1,
           "low": 5307.91,
-          "close": 5354.57
+          "close": 5348.86
         }
       ]
     }
@@ -16233,21 +16254,21 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,325.58 원",
-        "change": 1.6,
-        "change_str": "+1.60원"
+        "value": "1,325.38 원",
+        "change": 1.4,
+        "change_str": "+1.40원"
       },
       {
         "name": "미국채 10년물 금리",
-        "value": "5.05 %",
-        "change": 0.13,
-        "change_str": "+0.13%"
+        "value": "5.07 %",
+        "change": 0.01,
+        "change_str": "+0.01%"
       },
       {
         "name": "미국채 30년물 금리",
-        "value": "5.41 %",
-        "change": 0.11,
-        "change_str": "+0.11%"
+        "value": "5.42 %",
+        "change": 0.0,
+        "change_str": "+0.00%"
       }
     ],
     "series_dict": {
@@ -16514,14 +16535,10 @@
         },
         {
           "time": "2026-12-02",
-          "value": 1325.58
+          "value": 1325.38
         }
       ],
       "미국채 10년물 금리": [
-        {
-          "time": "2026-09-01",
-          "value": 4.8
-        },
         {
           "time": "2026-09-02",
           "value": 4.8
@@ -16773,13 +16790,13 @@
         {
           "time": "2026-12-01",
           "value": 5.05
+        },
+        {
+          "time": "2026-12-02",
+          "value": 5.07
         }
       ],
       "미국채 30년물 금리": [
-        {
-          "time": "2026-09-01",
-          "value": 5.27
-        },
         {
           "time": "2026-09-02",
           "value": 5.27
@@ -17031,60 +17048,64 @@
         {
           "time": "2026-12-01",
           "value": 5.41
+        },
+        {
+          "time": "2026-12-02",
+          "value": 5.42
         }
       ]
     }
   },
   "news": [
     {
-      "title": "[속보]‘세계적 투자 달인’ 워런 버핏 별세···향년 96세",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55OXhJMUl3aGlyNEpveDlxYTdiVWJLLUd0SGM3U0h5UnpWYXM1UURWU3NRZXpKQjVMNHQ3RjJEQnNtT19FQXgyY0xBWXZDX1R2V2dlWnd1Uk1NUdIBX0FVX3lxTFBvSHZZcmxQMjMtbk95RC1sT3IzdG9uck5GWS1mU0tZUjU0dnpVYWtwZVpTbXJCcm1ZSkpFU1J3WXlFUGp4dTN5WTNCWmRuXzNETXFRdDdpWm9mTy1RcGw4?oc=5",
-      "summary": "[속보]‘세계적 투자 달인’ 워런 버핏 별세···향년 96세에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "‘12시간 청문회’ 젠슨 황, 엔비디아 칩 중국 우회 반출 인정···백악관이 증언 관련 지침도 전달해",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iM3pxbGszLU9fZXdFOU5ZNUktdlFyOWx2bF9zNjZxZngxQUJybTc1dXd6VDhDQnZqTllWVFpaQlMwQWRkOG9Tbkt6Z1B6d0JwZHNlRHFCUXdvUdIBX0FVX3lxTE53UWhYOUg1eFEyMmNVYldhWThXaFJpMkJRdEhpSi1VR0lmS0FJWi1hNy13NE5NUEFXSDhFVDhxUWplSFRrTTlZNXRIUExpVnhySlpfQ1ZwX3dlTnZSd0FB?oc=5",
+      "summary": "‘12시간 청문회’ 젠슨 황, 엔비디아 칩 중국 우회 반출 인정···백악관이 증언 관련 지침도 전달해에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "한국은행 \"근원물가 3% 내외 높은 오름세 이어갈 것\"",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTSzlBV0t4YXlaNElwVTE2UXNqYnNLVWZoSWQ4TFhwUnZIWTVLQ3JhM0c5ZzJ4aTNKZnc2WlI4ckxlb25sUEEyY0VRMG13Y1FQVW56WWZYWDJVcVFidjktRkZwZGtWbUJWMGFKTi1jbVhiMVhn0gF0QVVfeXFMTmRIODNVc1RvN1Rra19NZ3k3dkd2MmIzYVUzVFhSeHVob3I4VTBseU9XR2xGNHJiczFUY0RwT3NBSmZQNmhkdEZfTm9TSUJ6Y3dGQmE2OWptRFRvZmNKMnJabjBGOEhpNHYxdTlZX3pfY0EzMFg?oc=5",
-      "summary": "한국은행 \"근원물가 3% 내외 높은 오름세 이어갈 것\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "실거주 1주택 종부세 공제 14억·미래대응기금 신설‥국회 통과",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1USnpzLW5wQXJlWnpyVzdUMDg0ODJlUWNWTzNMWDVfUTdQOHdWdUxyVTdfWHNna3haMzh1cG13T2ItRW9jb2lET1BrUlFzS1hWSFBaVjBXaUZ2a3hRNEsxOWJ0MzJWbTVIQUpqeE5GSS15MWF6Q25DRtIBeEFVX3lxTE9JT0lIU2pxQlpzcjdyc0d2QlhWNHNMSnhDbE41RGtEYWQ5YlJiV1JBeEpuQnZwU0VIMllGc2NVamdjT1A5WmZleXhiT3JmeklqOE92a1RISHBxaG5VVTN2dVJBaUNPWDBFUmpvSjM1UjdnZUxVMF93Tw?oc=5",
+      "summary": "실거주 1주택 종부세 공제 14억·미래대응기금 신설‥국회 통과에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "[속보] 김정은, 베이징 북 대사관서 출발...인민대회당 방향 이동",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsTV9laFJfRjVSb0ZkVHpRQXNlbDA4cXlKWWlUTmJScU9sU1kzYXhfSGxqVTFtOU9TNDExM3A0bktBSVJZVzk1eEZaSV9vdE1YcW15N0RmOTYzWnF1ZmVKakJwSXZyWnUxWGdod2JSWQ?oc=5",
-      "summary": "[속보] 김정은, 베이징 북 대사관서 출발...인민대회당 방향 이동에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "“친절에도 복리 효과 있다”…‘오마하의 현인’ 워런 버핏 잠들다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CTjJQaGJDVFZfMlh0TFhGOTlZS3ZKX2VFUjBxVS0yNktxcEVoQ2taN3JlZWs0SXpEQUF6bUxVY0tmTWhzM2Z3ZTJIQmg5eGtKbzhsMFNuRWFpZW1RWjdmb2pqX0Zxd2c?oc=5",
+      "summary": "“친절에도 복리 효과 있다”…‘오마하의 현인’ 워런 버핏 잠들다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "코스닥 상장사 임원, M&A 정보 유출…11명 200억대 부당이득 혐의",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oWWxOdkNWaGNiOGFNTlNuWi1hSXcxNzE3b2sxOHg5SS1FM2NXTDFtMWlmNERTalpQd2xEVmo1UDNLajJNTm5xOHdBYWY0YjdmaU9fZVNaTDJoX1VlemJORU1sRUpFYmN1VnkwTE5UTEo?oc=5",
-      "summary": "코스닥 상장사 임원, M&A 정보 유출…11명 200억대 부당이득 혐의에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "\"외인 6조 폭풍매수\" 코스피 올라탈 때?...젠슨 황·美 고용 '변수'",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9USFpsWTllWWVwc0J5cnpEQ2llUF9yZU84YTMwTlptZXdfakhncjYzNE1sdFVyVjd4QWI5Ni1XakJwMnhady1XQzlsRnFOZWFXZ2M2cDA1WmtlaXdkM2NlY0xKeUFFWnZy0gFuQVVfeXFMTm1WclVtNDNxWEpkeUhzUURlTk9wQ0ZybGdvOXduemVDMHVDLXhzM2RzU29GZHhEb3lTQ2lvTmhMMnhkNWdtNDhOZzBvaDBQYW1sQWRLUTdrcnEyM2tpdjhXRmxrT2pzakdmNzVXNnc?oc=5",
+      "summary": "\"외인 6조 폭풍매수\" 코스피 올라탈 때?...젠슨 황·美 고용 '변수'에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "[단독] 더와이즈, 홈플러스 ‘버틸 돈’ 3000억 추가해 총 1.2兆 조달 추진",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWnZEUWxZdG8wa1gzQ0RxZG1Xd0NNNVl0MnpTTjZyS01lS3hKSHVwaktzX1pBMlljbURCQWZaM2ZZaDNXX0ZzSWRhdUM1Sk1XMVR0UkNPbjlIbHUwRzFzcnJoTlpDX0cxM0RvX0pXaUkyLW9FREZQZG83enVJS3JFS1oyRkZ2cEJGMnfSAZ4BQVVfeXFMT0lhNXk4amZLR0JjaFpoM2gwTWU5czNnOVE5dklIenU2SVFKV25OaGJDSDFuamZaNkdWdUhwS1ljZW83d2VWVGxYZEx4NWk3LTlGV1pISDlnbDlwMEZ5d0R3a05WZzZpRUNCWVNKdjRVVk1vd0w2Z3RoS0dpaERlTGFja0JEY296SFdQR3FkNFdnWDBxZGJSZE12NFlhTGc?oc=5",
-      "summary": "[단독] 더와이즈, 홈플러스 ‘버틸 돈’ 3000억 추가해 총 1.2兆 조달 추진에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "경찰, ‘심야 소집 갑질’ 이해욱 DL그룹 회장 수사 착수…강서서 배당",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYW1uZlRpNE4wMHlQNnNWb1AwcUN1UnQ2WnJaWmwyVjNDSVFYb3BOVENXT2FPaE40cC1VTVhmUWtSV0JveUM2NUU3allQd0wwTUg5OHphc1JuV0Rmc0NkTjRpY0gtcHpZUFRqcGZXS3NYXzVkdnNLd1Q4elMtOUxBd0JGQUtqUFFCdmfSAZ4BQVVfeXFMTTdlSWlWRnRwMjYyWVpMTFZYQlhEeHpsczQ2a19EVTljcVlfbEc0d2hxNUZFMmxyYnJQRldwaUM1WTBYb1h6TVhobnZ2LTVUM0FSbldBeGNVelZuMzZmSURONElTYXZLdzVONHJtdzNwOXlybm1OdGczaWllOHR1Y3Z5Y1IwaUZrQ0RzY1FBYWhsdG1jZWU3YWVZOVJYY0E?oc=5",
+      "summary": "경찰, ‘심야 소집 갑질’ 이해욱 DL그룹 회장 수사 착수…강서서 배당에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "AI칩 하나에 HBM 24개까지…삼전닉스, 커지는 성장판",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XOXQ5SzBJM1Zha3d0Y0NLSmZSTW5Qa3hRc1pfZG9PejhVQjVtckhhMzRnZFRGY2VvOVQwcHF2OGk4R2dGY0l0dkpFbzZMNEs2QWZBaWhPaDhDNnFRd21xS0R6SFcwcXhZZkdVQdIBckFVX3lxTE1DbkxxTHRKUUVMek5DWlN4eE1mWHhoajFsN1U1NC1taDNoRFBGaU1Nc2dOU0k4ekx4dlFIaGM3eGJ4NHpkNnk2em9hemdVUjdfNHJPdjFfczJHamJMdmZELUZheHBpOUNXQzBEZXhpMlE0QQ?oc=5",
-      "summary": "AI칩 하나에 HBM 24개까지…삼전닉스, 커지는 성장판에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "전기차 세액공제 도입…중국산 배터리·중국계 전기차도 혜택?",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YTGRzWkxqYl9CUVl1SUZRemRzc05PMk9PZDFXSGxFYTM0WEJWTjEzdl91cC1yamRjMDJzT2I1ZmV3TlZ6V3hmT09FbVBwX0k4SHBjbFBYZFhSQ1dVX19rZnJtTFF0Zw?oc=5",
+      "summary": "전기차 세액공제 도입…중국산 배터리·중국계 전기차도 혜택?에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "증시 회복하는데 주식 팔아치우는 개미들...나흘 동안 7조원 내던졌다",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb3h6Z1NCTHhJd2hiMVo5ZHBCN1VwTVVuS052OXdkeEh6ajBZdE9ScC15U2tDUEhLRHgyWnJ2bUdXSFNzRDBmMGVpVGVuTnBYUl9pV2RNWFhoU2RDZGFuTVdMT1VKam00aDNWVktGZW5CRzhqY1h2QXIzZkd4blFEQw?oc=5",
-      "summary": "증시 회복하는데 주식 팔아치우는 개미들...나흘 동안 7조원 내던졌다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "실탄 채운 증안펀드, 증시도 '화답'…후속 논의에 관심",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1eS01MmFVMFBNWlUxSHZ4OXBjNkJUSEJIXzNFNFQ0ckpqZ2VWWWlkOTYzT1BqU0dGZ1RESWdmWVFfRTJCV0d0WGFIMEpYTkpsZGQ1MU81VTgtbVY1amxJNUFEeURDNm1TSnA1V1A1R08?oc=5",
+      "summary": "실탄 채운 증안펀드, 증시도 '화답'…후속 논의에 관심에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "NYT “엔비디아, ‘거래금지’ 메가스피드에 칩 판매”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PZGR1c1JtenlfY0I1anpaeU5KSjdfazdjR2xZd19LT243MllGSF9haEdEamVqRm1vYjl3OTRidFY3Q2pPQXNVNkluWGZfSmdWV2tJOVo3YjFlSHM?oc=5",
-      "summary": "NYT “엔비디아, ‘거래금지’ 메가스피드에 칩 판매”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "마운자로 해외 장기 처방 제동? 도쿄 현지 의원 카톡 접수 중단",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGUGFYWTJpNGxrR1pJV3dJWnk4ZElGSTBFWThMRGlNeTh6Qk1mRzQ0SWtzckV5dHc5RmVWMl9Jc0R6d2JlYjlKNTBtLTRrcVJFaXdzNHduMFY1ZkQtS1NHV0dPaHpLemV6UTVZSjQ1WGI?oc=5",
+      "summary": "마운자로 해외 장기 처방 제동? 도쿄 현지 의원 카톡 접수 중단에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "젠슨 황, 청문회 앞두고 '중국 스파이 의혹 인물에 민감 정보 제공하지 않았다'",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxM0cwLXp5bmxRNnU3SnVsT2VZcUVTWW81b0g2amE0SVlyUm1NcnNyZTVsNXdERGpYWGVLYVN1RXV4Ymk4a3N4T3VZUWQ4aFRHT185MG9NYjN0Y3BJdlHSAWNBVV95cUxQazJFUmRHSzdqbnJBYkRjOGhXN1JxZ1NLUllMa0MyNDUwVjV0OXV0RjNCeDR1WFFwTW9yamo1MHRDV1lYN2Y5VmE2ZTcyV1VMRE5obXRmSDl0VDFaWUhKaGpyd0k?oc=5",
-      "summary": "젠슨 황, 청문회 앞두고 '중국 스파이 의혹 인물에 민감 정보 제공하지 않았다'에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "11월 소비자물가 2.7%↑…3개월 연속 둔화",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tVko4a01uRDhSWlpCRi04WVBJVGF4b2kyOVhjczBHQkcyTUNyUmpMcFBDeFQxdDhGX2ZnTzdwbllVWVU1bWgtaXNvWE4xc281RVdPTzVURUF5dVpES1lNWVRRVnJnc3poRl9jZA?oc=5",
+      "summary": "11월 소비자물가 2.7%↑…3개월 연속 둔화에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "11월 수출 역대 최대!",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zaDhwUjBzb0Nqek81cGRVTVRQcnlYQkpVME50bHNmVV90VWlNX00tRHRZVlpWa1p4M21QYmtSRXpxZU5mU3NZMFRGb3dXelByZXd2aXpVZ0pNUUJzcUFfUzdiTXpqTFF6aV9KN0d3?oc=5",
-      "summary": "11월 수출 역대 최대!에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "세 낀 도심아파트도 공공매입임대로…전월세난 숨통 틔울까",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MS2JHX0o2bDZDcFZZV1pEQkNFSmpkVDRZbGVhakVBUUtUeUFTUlFTNm9KVURIVUNrc01jd0NaQUNRSGc0YlJuU2JmMnJwaTBwWnc3cEJIV0s5OHFuNVd1aHZWdkNiMENVanpfdGxmdEEwQQ?oc=5",
+      "summary": "세 낀 도심아파트도 공공매입임대로…전월세난 숨통 틔울까에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-04 19:55 KST",
+  "updated_at": "2026-12-05 01:28 KST",
   "indices": {
     "summary": [
       {
         "name": "S&P 500",
-        "price": "7,405.98",
-        "change": 4.72,
-        "change_pct": "+0.06"
+        "price": "7,325.90",
+        "change": -80.08,
+        "change_pct": "-1.08"
       },
       {
         "name": "나스닥",
-        "price": "24,773.02",
-        "change": 84.01,
-        "change_pct": "+0.34"
+        "price": "24,278.86",
+        "change": -494.16,
+        "change_pct": "-1.99"
       },
       {
         "name": "다우 존스",
-        "price": "51,156.87",
-        "change": -100.45,
-        "change_pct": "-0.20"
+        "price": "51,109.17",
+        "change": -47.7,
+        "change_pct": "-0.09"
       },
       {
         "name": "코스피",
@@ -5299,6 +5299,13 @@
           "high": 7421.78,
           "low": 7345.47,
           "close": 7405.98
+        },
+        {
+          "time": "2026-12-04",
+          "open": 7351.69,
+          "high": 7372.14,
+          "low": 7302.13,
+          "close": 7325.9
         }
       ],
       "나스닥": [
@@ -10572,6 +10579,13 @@
           "high": 24865.43,
           "low": 24506.61,
           "close": 24773.02
+        },
+        {
+          "time": "2026-12-04",
+          "open": 24379.66,
+          "high": 24531.22,
+          "low": 24116.41,
+          "close": 24278.86
         }
       ],
       "다우 존스": [
@@ -15845,6 +15859,13 @@
           "high": 51245.97,
           "low": 50736.04,
           "close": 51156.87
+        },
+        {
+          "time": "2026-12-04",
+          "open": 51143.43,
+          "high": 51372.54,
+          "low": 51058.51,
+          "close": 51109.17
         }
       ],
       "코스피": [
@@ -16275,21 +16296,21 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,322.58 원",
-        "change": -3.0,
-        "change_str": "-3.00원"
+        "value": "1,317.79 원",
+        "change": -7.79,
+        "change_str": "-7.79원"
       },
       {
         "name": "미국채 10년물 금리",
-        "value": "5.08 %",
-        "change": 0.0,
-        "change_str": "+0.00%"
+        "value": "5.01 %",
+        "change": -0.07,
+        "change_str": "-0.07%"
       },
       {
         "name": "미국채 30년물 금리",
-        "value": "5.42 %",
-        "change": -0.01,
-        "change_str": "-0.01%"
+        "value": "5.36 %",
+        "change": -0.06,
+        "change_str": "-0.06%"
       }
     ],
     "series_dict": {
@@ -16556,14 +16577,10 @@
         },
         {
           "time": "2026-12-04",
-          "value": 1322.58
+          "value": 1317.79
         }
       ],
       "미국채 10년물 금리": [
-        {
-          "time": "2026-09-03",
-          "value": 4.76
-        },
         {
           "time": "2026-09-04",
           "value": 4.78
@@ -16815,13 +16832,13 @@
         {
           "time": "2026-12-03",
           "value": 5.08
+        },
+        {
+          "time": "2026-12-04",
+          "value": 5.01
         }
       ],
       "미국채 30년물 금리": [
-        {
-          "time": "2026-09-03",
-          "value": 5.24
-        },
         {
           "time": "2026-09-04",
           "value": 5.25
@@ -17073,60 +17090,64 @@
         {
           "time": "2026-12-03",
           "value": 5.42
+        },
+        {
+          "time": "2026-12-04",
+          "value": 5.36
         }
       ]
     }
   },
   "news": [
     {
-      "title": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wN20xUkkzUzYtc0xOMjhWbERjNGFFS0t6MXNWYlVmS0lUOXFOdHBEaFZGUzUtS2dncjVjU09NajRGS1UycEZzLVhDMVZ6a3NFajM5VHdmZ2JXQTNaRU13M1RsRHVGVVU?oc=5",
-      "summary": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "코인베이스 CEO, 양자컴퓨터 위협에 \"코드 레드\" 위기감 고조",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSb2h1eE9pMkNqUkxWZk43QVM4Vi00Y21rWlk0cEpsRVl1dUF5dkY5QkZ4bTg5ZVY3bE9tV2FyQXJ5SWExVmRrMU1YUWVGY1Z0VUNncXltVE5wc1loNGNBQjFwZ0JYZzdl0gFuQVVfeXFMTndGbmxmeDk2ek5MTHZodzJvNVZDY09qUTcyc0Z3X0FsRWFTektmY2pCZHRlc3hBS1lkTmJTd3B3b2tiblNQZVJjZTdJM29sSnZQakVSZGdJWDlKUUpvRHJSY3Y2dTZQbGxyT2dJaFE?oc=5",
+      "summary": "코인베이스 CEO, 양자컴퓨터 위협에 \"코드 레드\" 위기감 고조에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "백악관 아니라는데…\"비트코인 다 털린다고?\" 가상자산주 '패닉셀'",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qVW9sM0VhRW1oRnRvZ1BlQlZpX3NiNjRfcVhUWlJBak01Y01uOEU5Q3NDWWlIc1liWGdGNjRQLTVhU05qaFNTSGxLSndFM1JUbUxqZXdCaE1CalBqMXMxMUFsYUhDTzRZ0gFuQVVfeXFMTm94OHduSHdzVUIzNk41T092YVNPUlpkQkJfRFVMVC1wQkxwZ21KOV9WS0Y1TEwxVXl3SVNSZEM3aWVBSXpzQ05mWjJaY1BvUG5iVklReHVzRUMtbUs0V1ZVX1RaQ3BMbW9DVEEtN0E?oc=5",
-      "summary": "백악관 아니라는데…\"비트코인 다 털린다고?\" 가상자산주 '패닉셀'에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "트럼프도 젠슨 황 지지 철회?...정보위도 청문회 예고",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85NXZmVGE4ME9QNzQ1bzd6OHhVZU5xVGxSdE9VbFFtTU5heG9FdTdCYVU1aXA3S0lUcnVDRmh4Qk1SNDBaX3I3eDFwcHRDdXhkNlJSTW9kNFpiR2FKaFE?oc=5",
+      "summary": "트럼프도 젠슨 황 지지 철회?...정보위도 청문회 예고에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "청문회 출석 젠슨 황, '사임 요구' 의원들 질타에도 \"후계자 지명 안 해\"",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UNnFseFc5bWVVdEl2czAyeGxseEdaNm5WVVBGaTJxd0JCOElyTHF5YUlINVF3N0JUb05SOWo4RmlYRnZSc0JaWWE1bV9sbTF6UDBZX2hVMFhiMVZ0Q28tbmtscjdPdlQ2YnBVQmVITGVpRVZZ0gF0QVVfeXFMTXdYd2VBd3N4ODFyNFFnekNmNFFoakQ3QTBnY2tQYmNjQWtacE13WVh3MDZCckJiRGNsTko3Rl9mVEdZSzVsRExfY1VfT0pEdmltaDhRM1c3WmdkamtJQlk5RkQwN0ZwM0Ffai02QzhoY3J0UXA?oc=5",
-      "summary": "청문회 출석 젠슨 황, '사임 요구' 의원들 질타에도 \"후계자 지명 안 해\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "\"SK하이닉스, 미 뉴욕주 450억 달러 낸드 공장 계획 철회\"",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sUVpPVmZCM2lhZS1OTFB3SlZpWUQ0T3RvbUxuekNPNUIwNkdhbHdycjJiR2tpRG5DQ2pxQnY0YW1qZF9XdHVuOWVqdGVFTTc0eG0zamZYU015UVNPOXJHMFhBaGFfY1BCYUVnSEVtT2RNYk5w0gF0QVVfeXFMUEktZFgwTm5XT2JiMElBV0pmb3RwRmYtZjc0MFJlOEllM1BMOW83VXpmbjhrLVhqMDVzcTh6alltYi1NYWRjSjhEOVBSTWt0ZU84VjI1cURRek1LUGttMU1PX2xVb1lsYTdRcTEzb0dJYWEtVlg?oc=5",
+      "summary": "\"SK하이닉스, 미 뉴욕주 450억 달러 낸드 공장 계획 철회\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "‘평양 무인기’ 윤석열·김용현 나란히 30년→23년…여인형·김용대도 감형",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoVV8tSW9Xd2RyNTEtUmdSSmVDMWNBQ3o5MU94Y2NnT3V4MFlIZ214aElDRzdSOWFLbzhqYkRpUmw1QjBRcnQzQUJhZWRqSFVzSjhQRw?oc=5",
-      "summary": "‘평양 무인기’ 윤석열·김용현 나란히 30년→23년…여인형·김용대도 감형에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "오픈AI 실적 우려에 亞 증시 급락…나스닥 선물 '뚝'(상보)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fVlJkYi01ZDdvd1d5OWpoYlQ1V2dvZG13MEpiYlNPVWxGTURobXYydkxtU3FPOExuQ3pGMmg4UTd3SmxPWTFpSDRmNkYtUm0waVR4Y1NaV09fOEJMZzZCY2c1VUJkWC00b2lpOUdGNEw?oc=5",
+      "summary": "오픈AI 실적 우려에 亞 증시 급락…나스닥 선물 '뚝'(상보)에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "경찰, '심야소집 갑질 논란' DL그룹 회장 수사 착수‥고발인 조사",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IdWFyY2lqTlZPOWotR1VyNG1oejlQeEJDeG40Znd6bXMzeTNocWUtZjBLQWJQVGVmVHRydG1aWUpjVkxPZnBOUC1yMjhtQ0xOZDNJdlpPVnNIOVNXc0xJSUVSSWRxTjZSQnVvMlNvczRaa3lha2JR0gF3QVVfeXFMTTM2dmp4ZHdmTTI1MnVvYm9KQXI3WEdBeUZhbWFtVFIxTnViblJydEM5bjcyRjdocWFya0ZJUUVyS2luSTNqRDcyY2lsa3gxRWF5QVo0Zzc0S0RpRXVrdk5GYmstRG9PQnFxMGxzcDZLUEJQYVJuX2s?oc=5",
-      "summary": "경찰, '심야소집 갑질 논란' DL그룹 회장 수사 착수‥고발인 조사에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "[르포] 신작 게임에 13시간 밤샘 대기… 서브컬처 축제 ‘AGF 2026′ 가보니",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYmtPMnVvOVR1S040REs4akl3YXp0Zm44eTdXaFQxYVZnZnJyak5PWVVjNFo3Q3ZBbjhKdXRIVFBTRDhrY3NBU09zMHdaUy1Ec2R5UTNfaHE5bFJNYUdkTElvTWZ2WGxteURoMzl4NXp1UVU4SmphTzk1OE54NWs1SldB0gGWAUFVX3lxTE5ac21TejdKaEZSb1hqY2lRZkNHZGhyd3RJWkh5NHJDOUUtQVpaRHpLZG56RDYxMnNFb1pRQThja0lOWE1uQ1cycWxGWDF3LWRtbGJ0LWJrV29Pa0U5ajZWZ2M5Um5xTk1lOEtUalFWTWM1Nk1tbURyaTBweFNZN241VFpMVXhqc2w4Z3hDWXFpNzFDN1VhZw?oc=5",
+      "summary": "[르포] 신작 게임에 13시간 밤샘 대기… 서브컬처 축제 ‘AGF 2026′ 가보니에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "‘스시자로’ 되팔았다간…징역 5년 또는 벌금 5천만 원",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52WnhGNF9xaWV4TmhOOGNobjJfVDF2cU0yRjBfcTA1T2NmcGc5bUF5MHRYN2tkc0xOQnBPWWd1MVRhRjlvQ290NWxkcEk1bElhY2d1U1RDQjNTRVU3SDFJdjdxcTI4UQ?oc=5",
-      "summary": "‘스시자로’ 되팔았다간…징역 5년 또는 벌금 5천만 원에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkdqMzlfM283eVl4OUlCZ25QZDZPUVc5MDUyU3E3OVlheDA0NWFwdlc1SkFXMWRyM2lDTkVCMGxMWUlMZlUxcHFobUF0VkVIMkR0Ylo5V2pkRnVQUGhJMHRGYkN1eldCdG1WNmZjdDJweldLX05tQlJwOGpKVmJxRFVB?oc=5",
+      "summary": "비트코인 13% 넘게 폭락…AI의 암호체계 무력화 공포감에에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "영상 수출 1조 달러 달성 기념! 역대급 규모 드론쇼 (Feat. 뚝섬한강공원)",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVlI2dTNGOW9oWTMxaVJKLWFFMU9KQ284akhCVzRBci02c3VHNzExbEhNSEJ1VnVQWEpVTmJwaXBTWHlXcGNtX0hRZ2xobUpOX0ktSFVselpJdVZud2VaU2hoN1NPTURqc3NEeGtRN3hDWWdva1F4NzZfeVI1QVh4Um1feUR6YUg5SUE?oc=5",
-      "summary": "영상 수출 1조 달러 달성 기념. 역대급 규모 드론쇼 (Feat. 뚝섬한강공원)&nbsp;&nbsp;대한민국 정책브리핑[포토] 李대통령 무역의 날 기념식서 \"韓, 대체불가 무역강국으로 우뚝\"&nbsp;&nbsp;매일경제수출 1조달러 시대…삼성전자, 첫 ‘2000억불 수출의 탑’&nbsp;&nbsp;동아일보李 \"불합리한 규제 때문에 기업이 투자 미루는일 없게 할것\"&nbsp;&nbsp;조선일보수출 1조달러 유공자에 628점 포상…삼전닉스 부사장 금탑훈장(종합)&nbsp;&nbsp;연합뉴스."
+      "title": "미국 11월 ‘고용 충격’…예상 밖 6천 명 감소",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiOVBvMU1mT2d3T08wLUZ6dVY4NWNybVlmRHNITGZ2YzV0amVRWEIxR1p4cGI1MGJySHVBdDVRWjI5QmlTa29NSFRDS3p4bThBZC15ektVODRQMmM?oc=5",
+      "summary": "미국 11월 ‘고용 충격’…예상 밖 6천 명 감소에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "AI 암호체계 무력화 위협에 국내 보안株 줄줄이 폭등",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXFFYWlEZktacGdrajBCWkVRSjRmbi1QWTNxSnVpY3EwdkptWWpkVXVwRXowZmN4OFhfM25xUTRBOHVNR2o3SENKcEcxVWZMcXdOLThTSWdiWmFVVjlGODhRYUhITkxWeU9ta3I0eW1YanZCUUxDNmZBNDBUYm56VQ?oc=5",
-      "summary": "AI 암호체계 무력화 위협에 국내 보안株 줄줄이 폭등에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "수출 1조 달러 달성 기념 드론쇼",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTWp3eVAyU1dQZjdrYlJYekstZWltUXBZMThBZXlhUnRON2tXRHI5ZDAzU0tYUzlQeWlZRHAwTkhuX3hLN1RfUEdsR0FkTkpTLWtCS1pwYVEwWUFvcHdjWkVkUHlOTllUVlBKYWJQZ1pTcGxkZkF6alRRM0lac2h3U3ZQOUhET0t6WHlEdUVpZDhIcV9nTUxmcFBzczZxVUxmdHFhU19sbzgwWXd5M2plbHd3eVNNQ19GMHE0?oc=5",
+      "summary": "수출 1조 달러 달성 기념 드론쇼에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "AI 보안 경고에 엇갈린 뉴욕증시… 비트코인 2년 만에 최저",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXbjJ5YXpvdG9HcXMwUGItWEpNdXVxYkNBNUdEcDR4d0c2UlY1dGhTRkVKMklYT18xR19wR2ZLMTk4S21OV2lpdC1VVmwtZjROZTBsMHg5U2c?oc=5",
-      "summary": "AI 보안 경고에 엇갈린 뉴욕증시… 비트코인 2년 만에 최저에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "WSJ \"오픈AI 매출 두 달째 제자리…4분기 내부 목표 20% 미달\"",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43SndMZGtEb29sd241aFgtRUJpVkM0ZWg4QnR4ZnA5SFUtbDJWY2E5Zk1Ba2tfMkZDS2dNZ0JFUHc1bGt3M2VfSkloZUpHSmVuRGZxVmQ1SzRUdw?oc=5",
+      "summary": "WSJ \"오픈AI 매출 두 달째 제자리…4분기 내부 목표 20% 미달\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "강남은 확 꺾이고, \"전세 없다\" 외곽은 '생존 매수'...서울 집값 전망은",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XbHNVSG1EZGJaVkRhdF9JVUNXVXpTOVpsQUNtRGMybWRWd25jOWdPNDFZaUhHRmV4WVhtbDl4UTlkR3F1cUE4T09PREs4OGZOMUdfazYyenJhYk94bVJseEFNNTk4dHlJTlHSAW9BVV95cUxQaEFPaDhvLWFteWFoeVoyOGk3ZlBKVzNwQmo2SlltTkRnN3NoZGdscDhtX2pGY21RTGQwaHgzd3NQblVTeFZBVU9LSzU3NHZIalU4c200bU9WTmhxR2p4ZEtvWFhJblFQZ2JSM21ZUXM?oc=5",
-      "summary": "강남은 확 꺾이고, \"전세 없다\" 외곽은 '생존 매수'...서울 집값 전망은에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "정부, ‘AI 에이전트 장터’ 선보인다…AI 여행서비스도 출시",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVcjZLS29VRzREaXdqU3lYTWV6NW9EcEVObHJqX1RoMWh5dFVfQ1hrR0hjMXF1bkFNVlBMOTh1RVhEYzJkLVVQUkRieEJQM0kwd0ZxczdkUmJCd00?oc=5",
+      "summary": "정부, ‘AI 에이전트 장터’ 선보인다…AI 여행서비스도 출시에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

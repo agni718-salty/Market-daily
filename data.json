@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 06:03 KST",
+  "updated_at": "2026-12-08 16:24 KST",
   "indices": {
     "summary": [
       {
@@ -22,9 +22,9 @@
       },
       {
         "name": "코스피",
-        "price": "5,223.94",
-        "change": -17.61,
-        "change_pct": "-0.34"
+        "price": "5,328.41",
+        "change": 104.47,
+        "change_pct": "+2.00"
       }
     ],
     "candles_dict": {
@@ -15807,13 +15807,6 @@
       ],
       "코스피": [
         {
-          "time": "2026-09-09",
-          "open": 6972.87,
-          "high": 7112.48,
-          "low": 6968.06,
-          "close": 7051.64
-        },
-        {
           "time": "2026-09-10",
           "open": 7038.85,
           "high": 7072.79,
@@ -16225,6 +16218,13 @@
           "high": 5341.44,
           "low": 5128.12,
           "close": 5223.94
+        },
+        {
+          "time": "2026-12-08",
+          "open": 5113.64,
+          "high": 5328.41,
+          "low": 5105.98,
+          "close": 5328.41
         }
       ]
     }
@@ -16233,9 +16233,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,312.47 원",
-        "change": -3.92,
-        "change_str": "-3.92원"
+        "value": "1,319.85 원",
+        "change": 3.94,
+        "change_str": "+3.94원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16252,10 +16252,6 @@
     ],
     "series_dict": {
       "원/달러 환율": [
-        {
-          "time": "2026-09-07",
-          "value": 1345.06
-        },
         {
           "time": "2026-09-08",
           "value": 1343.57
@@ -16514,7 +16510,11 @@
         },
         {
           "time": "2026-12-07",
-          "value": 1312.47
+          "value": 1315.91
+        },
+        {
+          "time": "2026-12-08",
+          "value": 1319.85
         }
       ],
       "미국채 10년물 금리": [
@@ -17037,54 +17037,54 @@
   },
   "news": [
     {
-      "title": "랜섬웨어 공포에 멈춘 LG엔솔…39시간 만에 라인 10곳 재가동",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qNDFPNm0tUXFrWDlnTzNQNzJzZ1VxOVNJYXZoSU5BNWtSTkVvclA2eVhIQ3MwdVJCeERqSHJocHJiSE9wRnlDelZpb2pFcE9fUTlpa1hxSkE4aWN3MjV3cGJXbE01VGNES1E?oc=5",
-      "summary": "랜섬웨어 공포에 멈춘 LG엔솔…39시간 만에 라인 10곳 재가동에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "NHN페이코 해킹, 개인정보 570만건 유출…계좌·주민번호 등 포함",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sN3NmUzhLVXZ3Z0NwdjBnWmFta1Y0QXdtVTZLcVVqN1o1QUVianZwOU1ldVJ3Tlc4UkI0TTlkRDNXS01HeEZvSnFXOEVmaGJOekZveXdSZFcxalN3b190cWhEQ1VtX3M?oc=5",
+      "summary": "NHN페이코 해킹, 개인정보 570만건 유출…계좌·주민번호 등 포함에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "테슬라·스페이스X 합병무산…4천조대 '머스크 제국' 제동(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RUkwtakJTTjE3eTNOSjF1WmQ5b2wtN0Y1M1VjVXdoVG5kSVFDVDlzbjhxMkdQQnRGTWlETFJDNXdGX21wN1AwVGlSNkJLdzJNRU14SU9kQUQ0WFnSAWBBVV95cUxPbXdRUUdZYTFxc05hV3A0OWpCOUstTGs1d09fb2YySnBNRlpZMDlBa3FhdTJsZW5mMmh6ZnZEcTZpYUVtY1Z3Y2M0bUxRaVBlWXQ5Mk50VVRfMW1YTmRDQjk?oc=5",
-      "summary": "테슬라·스페이스X 합병무산…4천조대 '머스크 제국' 제동(종합)에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "테슬라·스페이스X 합병 무산…‘테라팹’ 불확실성에 삼성·SK 입지 커지나",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR21rMFU4SS1TNjlDYmx1cW1qVkRGcW1IcnQzSkVnU0EzYi16RHh6OFpDVEcyNHg5bHNUeFF6b01hX2tOLWQ2dlRESndXbnBucFk2OHlob3R3SHBGbGwyWk9kd25KZlNTbFMxYXhRNTQ4RlVGNDJyZG9hUy1zS1NucWIzTQ?oc=5",
+      "summary": "테슬라·스페이스X 합병 무산…‘테라팹’ 불확실성에 삼성·SK 입지 커지나에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "1년 만에 국민소득 5만달러 넘지만…체감경기는 '싸늘'",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoVnpFVmtoZW5TM3N6NXd3T2d5QVljRE5KdFpidjczdlAwX0pvVUtTUHBKUncxUlRBNzgzbmFoMDAyU19HRFdVWXZzR2ZaOFR5cnpLZ1RCQTlGdw?oc=5",
-      "summary": "1년 만에 국민소득 5만달러 넘지만…체감경기는 '싸늘'에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "2027년 외환시장, ‘상고하저’일까 ‘상저하고’일까",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQUhIWlFqMU03aGpDa3JaZTNEV0o4dnYtSFQ4ME5nY2tzVWJJUWNyX0dTM2VCRWZNdS10WVBmT25uNGd2RUZQS2JDVXNsclktaDktcm9ZQ2lSOFROV21VOWMyak84TzNyZU9FZmlTV1hLOTNNeVlZNURtbElPY0VsZXRfTDNSenZSYUo5UU1UazdwYnhwMXpCYmJzYlcyNHI5Vi1PS3V0ZUpIUDhiUnhCZFhtalQzSkphc0xrbHM0enRPX2E5T3RIN0U3Y25DSEtQeDNmSTZR?oc=5",
+      "summary": "2027년 외환시장, ‘상고하저’일까 ‘상저하고’일까에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "백악관 새 대변인도 젠슨 황 ‘감싸기’…의회는 ‘정조준’",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0eWVNeFhjXzJHZjUyTEJGLXBlWGRzdmtfUFJITUdfS3NlS0FtVXZ0eUZCVVZQWkQyM1gwMV81V05vTGRIek1IQ0VsLTQ1Z216dnlNNERqckRkckE?oc=5",
-      "summary": "백악관 새 대변인도 젠슨 황 ‘감싸기’…의회는 ‘정조준’에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "[속보] 민주당, 조희대 대법원장 탄핵안 9일 오전 발의…소추안 의총 보고 종료",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kbW1Ma0FHNEVYUmxnUWExWXdWMC1XV2twMUFnTXY0ZkdLV2tRX0k3Z2dKcEg0LVVzSk9CYnNmTENGNkpPUklJd0ZHRFNicmpob3E1VQ?oc=5",
+      "summary": "[속보] 민주당, 조희대 대법원장 탄핵안 9일 오전 발의…소추안 의총 보고 종료에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "미 국채가, FOMC 경계·AI 회사채 팽창 주시하며 강보합",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wUGd0YjhoQlFyS293RTZwWUNDMDNBTzFNanJhVFBRUGRxTUdkMVZpVVZfdU1vNExvRUlPM1lTbFcwTlVZTm1DUW5hSHRaaFR1T3Y4dDdqcWR1SUZ6ZVNtV0JKUHFJalNsVmUydGRubmg?oc=5",
-      "summary": "미 국채가, FOMC 경계·AI 회사채 팽창 주시하며 강보합에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "해킹당한 LG엔솔 공장 13곳 생산재개…내일 전체 정상화 전망",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fYWkxSzBRWUZsMEMyNks3MmprTmZxYVJKZnh6UndVZU1QbW1BcUxGSlM1bGxBUVZIR2NaZV9FeUROMEpvOGxialg4dGFCdzhwLUlEYWVlVUpFOUtaT0ljenF4N2ZkWmpRbUE?oc=5",
+      "summary": "해킹당한 LG엔솔 공장 13곳 생산재개…내일 전체 정상화 전망에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "미 국가안보국, AI 기업들에 \"암호 해독 연구 멈춰달라\"",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CSGtmOVBZcTlzV0h2emFBZjVqeUNNYlpMYjI3UXdzUGRleWYxYkZZQzdwSmlxTmx5OFhVZ3M1SzV0R25QaDJwNC02c2lWbGc3bmM1UQ?oc=5",
-      "summary": "미 국가안보국, AI 기업들에 \"암호 해독 연구 멈춰달라\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zd2pqU1p3YkZRQ01uN3BOWko1anNmSEFoRnJJWDZVbkNkcmtZTGVJSm1HaHBlRUlqaVY4dTRoR2hfTUpFUkpYMW1JZ0xveF9kY0ZpRUJFVHpOZGhUQ0JBWGUzV29LaURHbzBGbVZ4c0o?oc=5",
+      "summary": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "암호학 거장 “비트코인 붕괴 가능성 낮아...한국 2031년 전환 목표, 늦어” [인터뷰]",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DX2hNaTZ0a283Rmxzc1VfRXlCNmxab3BrdHpkX2hQZWlBVnRYb1pBeVZocURYQmNIclI4U1B1TWZicDdpVmRMLUNDM3ozUWh3YzRHMzlOa1JJSUNyeFhxMlNQVTZlYUdudGZvc2ZXUQ?oc=5",
-      "summary": "암호학 거장 “비트코인 붕괴 가능성 낮아...한국 2031년 전환 목표, 늦어” [인터뷰]에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "재정 넘어 연기금까지…李대통령, 성장자본 공급망 새 판 짠다",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1d1B5cW85V29OWFFjQU41NXJrel9RV0pzSEM1eklIdkNnaEZSbU5HOXVWTzM5MEJlZUx4OWxNWnpvdEVLZHlKMy1EaVFwSzZyTkNQT1dyeFpUeDU5LTk4Y2s5RWpEZUwwTUhVMmJDV1pvQQ?oc=5",
+      "summary": "재정 넘어 연기금까지…李대통령, 성장자본 공급망 새 판 짠다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "70명 채팅방에 나 빼고 모두 ‘바람잡이’… 노후자금 6억 다 털렸다",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXMtMFpxMEN6bUpIVEwzOXNvblczX1pCU09JSFVkM3Z5RlB0VXRvSnB2a0VmZmlwX09tTVZrdWpubjZIMkNkbG11emV4cWVtVHRHT3ZUOXdQZFg5MzNmVi1wSk9yVnVnMEptQ3VRNzlCWk9LV0tZY2xpeTRfN1VXMVBtRTFPdFdxc1JoQzBB?oc=5",
-      "summary": "70명 채팅방에 나 빼고 모두 ‘바람잡이’… 노후자금 6억 다 털렸다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "AI 투자 주도 경기 확장에도 소비 회복세는 약화",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OVTlpaUR6WEhzUUFWTGNDWXpQc3p0ajNWZmdRb3lFcGxCODMzaUNKSGVscjdUQ0xObVJjTUdMM2FyQUs0Nk1KQU0wVWZnaVotQ3dwSG1FcXRjeW1yRUNLYVJmakIyRGZVNjRtZDdwNDJrdmFa0gF0QVVfeXFMUE9KQ21GLXh3TlB0UjRGdHkxRzd4Mm05NkQ1d0RDNlpCRkdiZEVjRlF3OWFuTElneEMxZVQ2M0pTNTlnT0YycFczUmktVmprSXBJNzk5S2x4Y2lSVXZaWHZVQVpWZnlJc0tJM2Z6SU1jR0xfUkc?oc=5",
+      "summary": "AI 투자 주도 경기 확장에도 소비 회복세는 약화에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "삼성·SK 공장 배치 발표 임박…투자 지원 본격화",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GVUsxX1NudUZadWhwRHZiZFFXYkQwVDR5anF1RFY1WWp4dURRclhlMFFCcDdLaE05b0theVRIbllWWlBNQXRKYlRaN0hrVm10S1dmclc0dXQ4MEZKb3NqNQ?oc=5",
-      "summary": "삼성·SK 공장 배치 발표 임박…투자 지원 본격화에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "'이러다가 제조업 뿌리째 뽑힐라'…생각보다 심각한 상황",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQVjdLd3lKdnp6OHlQT0Z5M2w5YjFsbVh1X010OWxMRzdxVGxRemk3ZC1QVHNLeXFWTzBhMEI0ZTZfWDNBb3VUbEg2Nlo1bk9icEVlb3drUG1MQQ?oc=5",
+      "summary": "'이러다가 제조업 뿌리째 뽑힐라'…생각보다 심각한 상황에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3FaQnlBSGVFR21LNXJ1NGxRZU9NUWUyeXZSQVFPeGFCVkFjUzR2ZV9aM19qcG9TWTRndFZOYzJ6RFZIZ2g1RlRuYzlVM1JSQlFjX0R4NXJnOWVxcGfSAWNBVV95cUxQczl5VXFpaWxGLWZJNldfNXFlVUpSN0hHMFJDa1ZzN3N3eFQ4R0RCZ0hDeVd3dVE2OUhyNnFWSVphaWlpdGtYVG5JODVyUXRrT2pWYzZtc3BUQ1REUldVcHpsMlU?oc=5",
-      "summary": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "R&D 비중 OECD 2위·삼극특허 3위…생산성은 여전히 '평균 이하'",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14bjlhb2pqOG9WeGhHdU9lOUtlOElXdkRRaWV5bjhITWxVLXVWRGpoUUZUdm56VV9JbFhjT2d2VDdwNkxEQUgzdWZzZTdwdw?oc=5",
+      "summary": "R&D 비중 OECD 2위·삼극특허 3위…생산성은 여전히 '평균 이하'에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

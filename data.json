@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 07:48 KST",
+  "updated_at": "2026-12-10 19:09 KST",
   "indices": {
     "summary": [
       {
@@ -22,9 +22,9 @@
       },
       {
         "name": "코스피",
-        "price": "5,260.88",
-        "change": -67.53,
-        "change_pct": "-1.27"
+        "price": "5,351.09",
+        "change": 90.21,
+        "change_pct": "+1.71"
       }
     ],
     "candles_dict": {
@@ -15828,13 +15828,6 @@
       ],
       "코스피": [
         {
-          "time": "2026-09-11",
-          "open": 6802.5,
-          "high": 6948.83,
-          "low": 6802.5,
-          "close": 6909.91
-        },
-        {
           "time": "2026-09-14",
           "open": 6692.61,
           "high": 6773.97,
@@ -16246,6 +16239,13 @@
           "high": 5309.76,
           "low": 5227.81,
           "close": 5260.88
+        },
+        {
+          "time": "2026-12-10",
+          "open": 5424.23,
+          "high": 5445.97,
+          "low": 5292.49,
+          "close": 5351.09
         }
       ]
     }
@@ -16254,9 +16254,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,317.72 원",
-        "change": 6.01,
-        "change_str": "+6.01원"
+        "value": "1,321.36 원",
+        "change": 4.1,
+        "change_str": "+4.10원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16273,10 +16273,6 @@
     ],
     "series_dict": {
       "원/달러 환율": [
-        {
-          "time": "2026-09-09",
-          "value": 1339.21
-        },
         {
           "time": "2026-09-10",
           "value": 1339.17
@@ -16535,7 +16531,11 @@
         },
         {
           "time": "2026-12-09",
-          "value": 1317.72
+          "value": 1317.26
+        },
+        {
+          "time": "2026-12-10",
+          "value": 1321.36
         }
       ],
       "미국채 10년물 금리": [
@@ -17066,54 +17066,54 @@
   },
   "news": [
     {
-      "title": "[속보] 미국 연준, 기준금리 4.00~4.25%로 0.25%p 인상‥내년 두 차례 추가 인상 시사",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5",
-      "summary": "[속보] 미국 연준, 기준금리 4.00~4.25%로 0.25%p 인상‥내년 두 차례 추가 인상 시사에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "KB부동산 \"서울 아파트값 상승 폭 둔화…강남 3구·한강벨트 주춤\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zbHRpTzFhOUlKM1A1Z0RnUnh4bDRkYU9zbDZ4Z0wwcFByUEYtNnN6WXFudFlaaGowMWFtcjNZQlRvYmNwUGdxa3BZMTZxbUk5a3l0cWNMdmJsUG9qYUNRWDdWaWZSQWszSGI2bk9yemw?oc=5",
+      "summary": "KB부동산 \"서울 아파트값 상승 폭 둔화…강남 3구·한강벨트 주춤\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "[뉴욕증시] 매파적 연준에 휘청…막판 반도체 매수세에 필리 3.3%↑",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvT1QwZ3VoX3oyRlFNOHk2ZjRTSllxRWJRODd2dEptdXJFdXdaVm9VMmJ6b3dDZmxVNmQzUHA0QnZXUkVyb2Z5SzRqRXRMdVZRdHhDUFZVVnAtcGZ0czI1MTV0M1JFX2RCOHJkT0p0YWY?oc=5",
-      "summary": "[뉴욕증시] 매파적 연준에 휘청…막판 반도체 매수세에 필리 3.3%↑에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OdEY4OXV4V3hpQmRLdTZDeFBFa2E4SGtyXzRtNS1POTlHTno0bGhoemstY3l5elpHalVVaUR0Z2ZDT0ZDejNjWHNQcnRVMk1oek9BZGJEYS1NczllYzBzbDY0ZjJsckpncE4weVRUTQ?oc=5",
+      "summary": "[속보] 미국 기준금리 인상에도 반등...코스피 1.7% 상승에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "반도체 넘어 냉각까지 ‘19조 빅딜’…삼성, AI 생태계 선점 승부수",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zUjVWQVFHUVJBTHZUTFUwUW4zRlZTNjUxUEZKcHBXU0FRYVUzOVNnakppMGRRcDJvZENZUVhDanFIYVZKYkxIUmgxS1dRRkdOYlNieA?oc=5",
-      "summary": "반도체 넘어 냉각까지 ‘19조 빅딜’…삼성, AI 생태계 선점 승부수에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "반도체로 번 추정 이익 360조, 두 기업 곳간에 잠겨있다",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aSm5PRncwd1FSUlJjSDViWllsR0xjYUU5cnFvZEsxbE1yS2FrWFdsWUI2SlY2LVFtTGozcE80bGFnMUpDQktTdlF5Mmc3Qkt1UlZCU3BONVpVQ0tQdGJXVjRpRmg0RTZ3RXZqd01mZnl6Zw?oc=5",
+      "summary": "반도체로 번 추정 이익 360조, 두 기업 곳간에 잠겨있다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "美 11월 기존주택 판매 전월比 6.2% 감소…모기지금리 영향",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ETmRzeEJkZ19zbkxLbS15TDE2WjZ0Y1dJbjhmSUk0QTNmQmJxSldpV3F0WTRPM2psUzMzOFJBUjB2MlVsTTJJNEREYUhHcmVGMVV4cGlETkoyc0VRRE5QbnJrSEpERDN4SkdZOF9TYVk?oc=5",
-      "summary": "美 11월 기존주택 판매 전월比 6.2% 감소…모기지금리 영향에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "AMRO, 내년 韓성장률 전망치 2.7→4.0%…\"6개월 전보다 증시 하방위험 줄어\"(종합)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zalMzMzJIbUVIWkpPaGJMdlJpaWNSWnhSczE5b0xYVDBFXy1vNFBWcjlKLWRJM0ZvRllrZlRhMjZmSzU1YVlUMGMxQWZqUDZyRmM5Wm5iWGduQjJwOElwVkk3cS10ei1KQmtHRE9MYTU?oc=5",
+      "summary": "AMRO, 내년 韓성장률 전망치 2.7→4.0%…\"6개월 전보다 증시 하방위험 줄어\"(종합)에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "코스피, 미국 FOMC 앞두고 1%대 하락 마감",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpZktDQkM3ZmxsUS1ydjQ4T2RwQVkyWW1XVl9ld203Z29VaU5lbVEzdTBqenFFLV9oOU1aR05JbFpvVFNial9TVWNSNUNCR19FY2pzcGxxZWIyZ3l0ZlBwb2o3TTJrWnZEUHZrY2I0OA?oc=5",
-      "summary": "코스피, 미국 FOMC 앞두고 1%대 하락 마감에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "금융 당국, 고액 주담대 문턱 높인다‥위험 가중치 최대 4배 적용",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzN04zOTE0aUxza3RKdjMtd1k1ZDM0Q0J5YUh0cnBnV3BIWENUaDZhMExsM1hEZHNsMWoyRWYyalV5cVRRczVBSHdvbDRpMTRpSG1hZUJEUklzSzEyMTh6V2NqSkZtQ2hQRFNZalpOQ1BsN3Yt0gF0QVVfeXFMTUJEa25aUVBrd1lnRlhsV3FDZFNwRm1UQTYwQk1LWWo2c1BJX05paDljUXBVSDBiLVEzTUdOTXdnSkFHNkFpajJTOEF5V0h4ZXJXQWpVZ2hKeFRaRlJiYnpFcUxidUViRndPNkJjLUdiZTRZcUk?oc=5",
+      "summary": "금융 당국, 고액 주담대 문턱 높인다‥위험 가중치 최대 4배 적용에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "미 국무 “엔비디아 반도체 중국 밀반출, 철저히 조사”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82NUpDZmsyMWxFczl4UzEzdWRsQVlkZG1FYkJNX3VfamRIek1wNFVTWGtvcEozSnpzU3lXdFduY3hJUHRfaGIzcVRNQXd2Q0FwalBESUNFUXh2eGc?oc=5",
-      "summary": "미 국무 “엔비디아 반도체 중국 밀반출, 철저히 조사”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MTkQzbWM3TDg4Y2dEVlBSeVc1LU1Ka0xXNF84RWN6UlU3Z2sxMlZac1BSamVnQkhxRGdZOVh5VVU5Tm9nMkdNT1VkRTMxMVJMUGwxZ1pzSTE?oc=5",
+      "summary": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "EU, 한국 자동차 부품 등 ‘유럽산’ 인정에 이견…합의 불발",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wNGY0cm9GcGZtSW1DQWdkcjJlY1k1bUJqcFRCY3FCcmRrSzhEcFZyNzkydlRlUHJIMnVhN19mUUhlWUlvTEJGMGcwUlIwNzZOVExvZ1Jlc1Z6cVU?oc=5",
-      "summary": "EU, 한국 자동차 부품 등 ‘유럽산’ 인정에 이견…합의 불발에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "알바생 영상에 '1900만뷰' 터지자…이삭토스트 7000만원 쐈다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85M2RhcDFXc250eFIzemJSQWYwZnBPTEdVZXdUeW5qUU9EQ0tkd1FfZjY2SjlqOXBmNDItTHgyYkVEMW5lUWVpT0NCaml4VXc1R2daanFFUDRrQQ?oc=5",
+      "summary": "알바생 영상에 '1900만뷰' 터지자…이삭토스트 7000만원 쐈다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "미국 임상 3상 두차례 실패 코오롱티슈진 카드는",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ub0J1cVAyd1lFTDhmaDMxYWdMZ2JNMERVWDh5M09DdnluS1hUaUVIZTZRcHROVl9ZZzRjWDlzb25oeWxSelNyeVpMU1g1c0NLX1RvZU9nbVRYX2dHamFpN19Lbw?oc=5",
-      "summary": "미국 임상 3상 두차례 실패 코오롱티슈진 카드는에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "국민펀드 40조로 확대…3차 프로젝트에 피지컬AI·핵심광물 '낙점",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4bU9RLTR2N0F2SzBqWmtLQ2FDb28zOENMTkNhWEwyTHJYWVdZR0ZZcEFqZkZ4Tzg2RkhiOUFKd3hMejdDWERBc2tUdzhRdHk4Smtwc1kzMWdreGRVWGw3NGtFRV9zdEVzdHJwajNOaWg?oc=5",
+      "summary": "국민펀드 40조로 확대…3차 프로젝트에 피지컬AI·핵심광물 '낙점에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "LG엔솔 \"사이버공격으로 중단됐던 글로벌 생산시설 15곳 모두 재가동\"",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SWmtzOWkteHFldFk2QU5ZbEhuZTlTZVdlNklLX0czblUzbWJab01WWGl5RDdqV2JRS1R1YWJBTVYwcmRtWXFQeVVGV3l1WHVRbzQyYXJGVFhsbEpkYzJ1TXNPMEJxYUd0T1RSeFhVX3JGdE0z0gF0QVVfeXFMTXFJcjRPRDRGTl93T0lVZ2Z3QW9TbklPMGlBdjZGaXJyS21nTTljcUpqQ25wTk50UjNSQnVQS0hMMk5kdGZUU3F6cVJGQ2Qta0o0eVd1dFBYNTdDcVl4bjVucURicWVxdXRHRy0xelhQV1VMRTE?oc=5",
-      "summary": "LG엔솔 \"사이버공격으로 중단됐던 글로벌 생산시설 15곳 모두 재가동\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "젠슨 황 연봉 1달러로 삭감…2500억원 주식 보상 권리도 몰수",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVU0JaMmZ3aXNtbUNFd2tUTkliMGZhaThLTXRlR1BUQk5JWlpnbjdDTEhHTXF1eHVtcFFiVC1kdGdvZmtmLUNyd3JzbnVEbnZwUU1jNElMM3hRUWNmb2VWVE56bjBCUEswQ1dYUEs0Yw?oc=5",
+      "summary": "젠슨 황 연봉 1달러로 삭감…2500억원 주식 보상 권리도 몰수에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "국방부 “AI·우주·유무인전투체계 중심으로 미래 군사력 건설”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14YmNkVGlyZlJPYTVkY0ZRUG9NM1gyVGJwajlmT2cyZ2FiTEZ1QkZ2R2d1dEkwYmZEdGJxM3FaNVBzTEhIYmNOU1Q2dG1BX0phaUpLSXlmV25FOWs?oc=5",
-      "summary": "국방부 “AI·우주·유무인전투체계 중심으로 미래 군사력 건설”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "미 상원 차기 은행위원장, AI 기업에 ‘초강력 규제’ 예고",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DYm03dWJYcnM2bjZoRzVNS3ZITEpob0FLa19DQWRsUWtEa2JlaDdiZm5reTFjdGJ4QktoaWZLY2FuRnJndXljSEFGdXFyNWxneHBZa19BdC1pZ3c?oc=5",
+      "summary": "미 상원 차기 은행위원장, AI 기업에 ‘초강력 규제’ 예고에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

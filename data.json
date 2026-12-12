@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-11 20:22 KST",
+  "updated_at": "2026-12-12 09:53 KST",
   "indices": {
     "summary": [
       {
         "name": "S&P 500",
-        "price": "7,046.57",
-        "change": -211.5,
-        "change_pct": "-2.91"
+        "price": "7,066.17",
+        "change": 19.6,
+        "change_pct": "+0.28"
       },
       {
         "name": "나스닥",
-        "price": "23,334.34",
-        "change": -729.04,
-        "change_pct": "-3.03"
+        "price": "23,587.96",
+        "change": 253.62,
+        "change_pct": "+1.09"
       },
       {
         "name": "다우 존스",
-        "price": "49,148.59",
-        "change": -1586.58,
-        "change_pct": "-3.13"
+        "price": "48,993.88",
+        "change": -154.71,
+        "change_pct": "-0.31"
       },
       {
         "name": "코스피",
@@ -29,13 +29,6 @@
     ],
     "candles_dict": {
       "S&P 500": [
-        {
-          "time": "2023-12-11",
-          "open": 4593.39,
-          "high": 4623.71,
-          "low": 4593.39,
-          "close": 4622.44
-        },
         {
           "time": "2023-12-12",
           "open": 4618.3,
@@ -5299,16 +5292,16 @@
           "high": 7266.13,
           "low": 7038.67,
           "close": 7046.57
+        },
+        {
+          "time": "2026-12-11",
+          "open": 7035.73,
+          "high": 7124.74,
+          "low": 7029.13,
+          "close": 7066.17
         }
       ],
       "나스닥": [
-        {
-          "time": "2023-12-11",
-          "open": 14340.13,
-          "high": 14436.08,
-          "low": 14324.57,
-          "close": 14432.49
-        },
         {
           "time": "2023-12-12",
           "open": 14423.01,
@@ -10572,16 +10565,16 @@
           "high": 24194.92,
           "low": 23303.29,
           "close": 23334.34
+        },
+        {
+          "time": "2026-12-11",
+          "open": 23358.51,
+          "high": 23717.38,
+          "low": 23278.07,
+          "close": 23587.96
         }
       ],
       "다우 존스": [
-        {
-          "time": "2023-12-11",
-          "open": 36254.33,
-          "high": 36416.18,
-          "low": 36231.19,
-          "close": 36404.93
-        },
         {
           "time": "2023-12-12",
           "open": 36442.1,
@@ -15845,6 +15838,13 @@
           "high": 50480.35,
           "low": 49106.27,
           "close": 49148.59
+        },
+        {
+          "time": "2026-12-11",
+          "open": 48968.95,
+          "high": 49501.76,
+          "low": 48968.95,
+          "close": 48993.88
         }
       ],
       "코스피": [
@@ -16275,29 +16275,25 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,323.74 원",
-        "change": 6.64,
-        "change_str": "+6.64원"
+        "value": "1,325.91 원",
+        "change": 8.81,
+        "change_str": "+8.81원"
       },
       {
         "name": "미국채 10년물 금리",
-        "value": "4.93 %",
-        "change": -0.01,
-        "change_str": "-0.01%"
+        "value": "4.88 %",
+        "change": -0.05,
+        "change_str": "-0.05%"
       },
       {
         "name": "미국채 30년물 금리",
-        "value": "5.30 %",
-        "change": -0.01,
-        "change_str": "-0.01%"
+        "value": "5.27 %",
+        "change": -0.04,
+        "change_str": "-0.04%"
       }
     ],
     "series_dict": {
       "원/달러 환율": [
-        {
-          "time": "2026-09-11",
-          "value": 1348.17
-        },
         {
           "time": "2026-09-14",
           "value": 1344.64
@@ -16556,14 +16552,10 @@
         },
         {
           "time": "2026-12-11",
-          "value": 1323.74
+          "value": 1325.91
         }
       ],
       "미국채 10년물 금리": [
-        {
-          "time": "2026-09-10",
-          "value": 4.94
-        },
         {
           "time": "2026-09-11",
           "value": 4.97
@@ -16819,13 +16811,13 @@
         {
           "time": "2026-12-10",
           "value": 4.93
+        },
+        {
+          "time": "2026-12-11",
+          "value": 4.88
         }
       ],
       "미국채 30년물 금리": [
-        {
-          "time": "2026-09-10",
-          "value": 5.36
-        },
         {
           "time": "2026-09-11",
           "value": 5.35
@@ -17081,60 +17073,64 @@
         {
           "time": "2026-12-10",
           "value": 5.3
+        },
+        {
+          "time": "2026-12-11",
+          "value": 5.27
         }
       ]
     }
   },
   "news": [
     {
+      "title": "연준 월러·쿡, 추가 인상 한목소리…\"1월도 올리면 빅스텝 효과\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wYlctV1ZOVGNIZzFtMGR2MDRYRmxmLTNVYmJfOWJxQ3Q3bjlOTUdNY19iOTVialNFLUJ4OTVVWjNfWVl6djc5V2tUMS0yYUdxN09Gb1pSSGNGeGUzRE9NSm9iWGRDdXcxYklLazJjWEM?oc=5",
+      "summary": "연준 월러·쿡, 추가 인상 한목소리…\"1월도 올리면 빅스텝 효과\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
       "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TRnlXb0wwNWFCRC1nb242TE5SYmE4SG9HWkdHOEhvclROMkRVWkFzNXZCZzJRNEFvdTY1Sjc2SFV3b0NmNXdCQ1FtWTUzVURPTW40SmlwSGtrR1U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YVURwNXI1NGxWMDQ0UWZ3R2ZzamF5Q25JMTNyTmN6VlptZTUzZXVPRDdLZmxYREp5ZDBRT2NIWTBzWklkWDl0d002bkxrNmtkcXRkVUFPU3paeWM?oc=5",
       "summary": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "\"AI가 암호 뚫는다\" 빅테크들의 경고…웃음 짓는 국내 기업은",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObWhaYmNGYTBoVjZfVC1BSVJwSnlVbGQ0MlRidmZIOUZnU1NoV1F3ekNaaUYzR2ZpWmt1TjlmaVhMZlFEdGgyclR3cjd0MDdRVFJSdEVBMDNIelROSDBsS3Q3NUVxOUhURkxMcnBid0FCSXdUdGF1OGRfMU9OZnVCYg?oc=5",
-      "summary": "\"AI가 암호 뚫는다\" 빅테크들의 경고…웃음 짓는 국내 기업은에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "‘이해욱 갑질’ 제보 46건…“지하주차장 책상 놓고 근무” “개XX야”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FLVVHb1M0c1g2WW5uVFVSTTYzYlo1WW41eEVvSnBaTlNVQ2FwajJrN3JtZUFtMlFwNWZueGdZdmZtQlhvVTg1TF9TaDZPcEQwZXdlM3RfbE1BOGlIRGNLMTI2WXI?oc=5",
+      "summary": "‘이해욱 갑질’ 제보 46건…“지하주차장 책상 놓고 근무” “개XX야”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "DL이앤씨노조, 사내 갑질 제보 공개‥\"이건 빙산의 일각\"",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdXNpWlUyUUtNZ05Kb1NVMXpwUW9BdXN6N3BYUDQ3SWhEeUpmUUpOZ1VOSVNhWjYybHRfSkhpeFQwYXYtdGVmaWZHeGhSTHVfanJta2FhdzZhNFhRamYwRWtlRko0QWhnV1ZnLUJiZHo0QmI0NHdn0gF3QVVfeXFMTW9wU1FuWF8wS3BNdkVHcTRWUVE1MzZvUXVjdGMtbDZqNE52MGE0OVg5XzJEY2hGZU1qdkVpQ1A3NHNHZHNFWUpuVmpKSnVPOTJVTjBydEExdUpxX25zNGxlNlhNQTkyUENycTVZTndLblFWQW9tMXM?oc=5",
-      "summary": "DL이앤씨노조, 사내 갑질 제보 공개‥\"이건 빙산의 일각\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "GPT‑6.3 Astra 소개",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oWjRyeWdhUTJSUTFzZFN6SkxScXN1aU44X05BQ3VheHZYeldKendCUUp5MTRRQnB3WnBHeXd4QXlla1lwMGVscG45VHQzOV9wUjFRQVU1UDlNRjFRQ3lxcXFUUTdJb1Bi?oc=5",
+      "summary": "GPT‑6.3 Astra 소개에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "60조원 수주에도 공사 중단, 돈줄 마른 AI 데이터센터…산업 전반 ‘경고등’",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yc0dXcnlaTExQc18xT3V3REF3REJzWFlSRHgtNmJvaFBnY0hOS3VNVGFJT2tObFBKeTlPZkp0T0dqaVNYTmhacWZGOVNRVk5MWUlvSmg5ODdyQQ?oc=5",
-      "summary": "60조원 수주에도 공사 중단, 돈줄 마른 AI 데이터센터…산업 전반 ‘경고등’에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "젠슨 황, 하원 정보위서도 \"기억 안 나\"…'방첩 재앙' 비판",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40R1BDNXFPLWczT2otelppRS1laGxmZHp2RHJTRktfSmhsckFSbEczam9BdG1aS3FXenFQamlhSjJvV2ZHM1VyOGdSQmdVRS1vZHNYMURZVTI?oc=5",
+      "summary": "젠슨 황, 하원 정보위서도 \"기억 안 나\"…'방첩 재앙' 비판에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "李대통령, 체코 부총리에 \"협력 관계 확대·심화\"…원전 넘어 첨단산업으로",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wUi1IUjgxV21LT3RyWXRWS2xfM2lfbVdUcWhMY0FuTFJ3cWduUHU4SFNiVWJSd2YycDNiUjJSSE5KY2laTnhRWGhJZUNCMHQtOFB4OU85Q0sxeHhNbHRLQURFV2pMazhmWmlMTmtLWHQ?oc=5",
-      "summary": "李대통령, 체코 부총리에 \"협력 관계 확대·심화\"…원전 넘어 첨단산업으로에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "현대차 울산공장서 50대 직원 끼임 사고…병원 치료 중",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12ZnI2TEItQ1Y0Q1Jkc1UwWm8zakFWQmc5MHAyMTBsYnoya2ZxRmh0VEVmS3BMenAwVzduS0gtWnp5b3BUZ3FET01Qa0xjYVNVNEhXemxPUVR0LUU?oc=5",
-      "summary": "현대차 울산공장서 50대 직원 끼임 사고…병원 치료 중에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "네타냐후 퇴진에 국제유가 6% 안팎 급락‥8월 초 이후 최저",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UWllkUkdKR1RJS1hjUHlrX2xFY2FjNGZqWHFzdXJjbU9DaDdHZUlKQk9DUXZTc3MzZFpVVHd2SjNNR0F3bEJWWDloNWdDQnlxSXEyQXdMWFVhcGxDX25wWGZ3aUxBMS14cktGRFVMRG1nRFcxMFHSAXZBVV95cUxONDNrYXhldERpOGZaQkJXeENHSW1VVXdEOG56cmJiZTh1eUxmczJwM0JuaExPUkljNGhxNkhfMjctbjM4d0xsWWFmSUZUd245dnVjSFpoZzMwYlJyQ3Fad1p5bHVaaktFR3JOT1JNcy1lX2RaLVNn?oc=5",
+      "summary": "네타냐후 퇴진에 국제유가 6% 안팎 급락‥8월 초 이후 최저에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
       "title": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTnJPTGZ3dy0xcXh3SndBU08zR3J4U3QzMWcyczVQVzFvYkRncjhuYXB6ck14ckNCYlhONk9iTzBNZHJjeGlrQkdWdVhVZVlFckIzbzYtbHVXeGFzSVJGS3FtX0dlM0pFR2RYeS1NMmNDQV9hR0VlUWMybnVscnpCeUh1RDlVc213Z0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yS3AwaW9kUWFUY2FKVTZsMWo4VDBBbkdGbklLYkZyd1NSRmI1bXEyX001SWZEWnphSzYzd3gwUXJjZjFVNGtTNjBLSmt2MTVaUm5CSXk3c2hNSXBWVU00bnRfc2JSVndTQlBMbg?oc=5",
       "summary": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "코스트코 CEO \"11월 IT 대란 때 소비자들 패닉 바잉…1천300달러 안마의자도 팔려\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RbzNndXdNQUw0LXpJZVViemUzaGhpYUZmRHItNXN1MWtRcU5pZC15ODlHc1hsT29Uc0ZiVW1HVlNFUGl4X1Y0OXl3MWg3dUR5cnRycU9sSzBLdnl6QVg4R0ltRTFVc3pOWWxZTVZpUEzSAXRBVV95cUxPVFFheC1DXzZaejJXQ2FtSkcxd1BFVGc0eVYtdENiaVlqS3BkclU0R2F4MXB5X1B5aV80WjVPamhsYmVWUWtRdnNPaXg1TXpIbmVhTml5bU1xUEEwWXd5eHdmV0NKODJuNFRBOXBQMi1DTEFZTQ?oc=5",
-      "summary": "코스트코 CEO \"11월 IT 대란 때 소비자들 패닉 바잉…1천300달러 안마의자도 팔려\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "뉴욕증시, 혼조 마감...유가급락 속 기술주 반발매수 나스닥 1.1%↑",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDdE9IcmNMczZFN3V0TXJ0ZG95cXV5eVd2Y1RGNFBHdVV5WC1WcGVtUGw1azFMdFBYNDNYVHV2RTVrdXdiWWNYSHVYSi11ZTdJUHg3cg?oc=5",
+      "summary": "뉴욕증시, 혼조 마감...유가급락 속 기술주 반발매수 나스닥 1.1%↑에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "열흘 새 세 번 의회 불려 나온 젠슨 황‥여야 의원들 질타",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52U195a2NWQXBCc3ZSTnZBeTlRN1RHTVBpTU8zTVdhODBYZ3lWRjRncEpRTWhxS3NUNHhPN0VOUExyc2hGVDBPNUljcVFrUkkwaVl4TVQ1dUR5bjhJM29aZDZPZGlzOU9nVzFnN2QzTmRNRnZ50gF0QVVfeXFMTXF1YnczMHhESDA5T3JmV3loUHlic21td3paUUc4ejFwcmhLdEZTNWljYWNON2pzN1pWOWpSek41d2V4Q3hiRWU2X3Vuc1Y5a2hma0FkRzZTWjZaNVQtS1QxSWE4ZTZFdnprNUI5NUV5b3hwcko?oc=5",
-      "summary": "열흘 새 세 번 의회 불려 나온 젠슨 황‥여야 의원들 질타에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "빌 게이츠 \"AI 해킹 매주 터질 것…백악관의 젠슨 황 개입 이례적\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41UldCamNqTVhiVDNWNHk5c3VKRnJlUWwtRWdZWllfczM2RnpYRDF5MlRHTWctS1VibWpqTllmVVAxSWhpUEpPSU8ybkIyRXN5NmJJNVJ2cnlvbnpuaWhCN2oyMzR4ZzJmX0NENkpWalo?oc=5",
+      "summary": "빌 게이츠 \"AI 해킹 매주 터질 것…백악관의 젠슨 황 개입 이례적\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "CU 고객센터 개인정보 497건 유출…“멤버십 정보는 피해 없어”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PRlo3VFRNN0NZMmVKYXpCeGIteGI4eTl5TVY3SEZZd21KSVp2VktpWmhPYU5zWFdaLTBtb2tMd3p3OTZNSkhWSGFCdmdWTU5BemdITDJJc2RPZjQ?oc=5",
-      "summary": "CU 고객센터 개인정보 497건 유출…“멤버십 정보는 피해 없어”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "미 텍사스 AI 프로젝트 18개 지연…데이터센터 우려 확산",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5heWpzaklQaUQ3bUx4eVR4end0MDhDZ1R3RC1IOTlNTVhtTWtEWVVlUnBseVEtVURzVjZrWEU1WnQ0SEpTUktYeGdnSmQ1WUNza1lrZmFRdWNQYjQ?oc=5",
+      "summary": "미 텍사스 AI 프로젝트 18개 지연…데이터센터 우려 확산에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

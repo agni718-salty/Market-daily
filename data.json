@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 09:53 KST",
+  "updated_at": "2026-12-12 20:42 KST",
   "indices": {
     "summary": [
       {
@@ -16275,9 +16275,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,325.91 원",
-        "change": 8.81,
-        "change_str": "+8.81원"
+        "value": "1,323.70 원",
+        "change": -2.21,
+        "change_str": "-2.21원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16553,6 +16553,10 @@
         {
           "time": "2026-12-11",
           "value": 1325.91
+        },
+        {
+          "time": "2026-12-12",
+          "value": 1323.7
         }
       ],
       "미국채 10년물 금리": [
@@ -17083,54 +17087,54 @@
   },
   "news": [
     {
-      "title": "연준 월러·쿡, 추가 인상 한목소리…\"1월도 올리면 빅스텝 효과\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wYlctV1ZOVGNIZzFtMGR2MDRYRmxmLTNVYmJfOWJxQ3Q3bjlOTUdNY19iOTVialNFLUJ4OTVVWjNfWVl6djc5V2tUMS0yYUdxN09Gb1pSSGNGeGUzRE9NSm9iWGRDdXcxYklLazJjWEM?oc=5",
-      "summary": "연준 월러·쿡, 추가 인상 한목소리…\"1월도 올리면 빅스텝 효과\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "풀무원도 고객 개인정보 유출‥공동 현관 비밀번호까지 털려",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CUnNoRTFVRGxHaURJNWYxTmR1TzQ3RlFfZXhpV09GWVVBQUQzekIzUGtsVmN1Y3hRLWdnYXRNMExBci1wM2Z4Vy1td0FlY0VKVUNsZ2dKb3c3UlJ6Sld3d0FjVFBfaC16MVU0S3QybWF1TkVzSVHSAXZBVV95cUxPclUtZjlBY0RRRUo3UUt4QW1iQWdTLTdBUE1FUUJJbjd6S09sMEdKaXZQbll2VElsYTl5dURkaDdUaXpNMFBpLWpfZDBjYmp4ZmFlQldyQ2JvaUd3RDZkZjl4UHVEODV2enZjV1VqdTdsM2p1Q0dR?oc=5",
+      "summary": "풀무원도 고객 개인정보 유출‥공동 현관 비밀번호까지 털려에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YVURwNXI1NGxWMDQ0UWZ3R2ZzamF5Q25JMTNyTmN6VlptZTUzZXVPRDdLZmxYREp5ZDBRT2NIWTBzWklkWDl0d002bkxrNmtkcXRkVUFPU3paeWM?oc=5",
-      "summary": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "\"앤트로픽이 막으면 중국이 멈추겠나\" 암호학자들 공개서한",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51cE9yOVRJcHYxRThTLTR5YU9YYlNrNUt6Y1VRY3JTZEYtS3EyUmplQXBvYnR6bkNyTklwY1RIRV9NdW5aWXpCbWJndnE2d011VTRPVUhidVVMQTTSAWBBVV95cUxOalFlTHFwdi1FcU5tQWE2OGtZOFFjM0NFOVlpUVNHLVhPdXVPdWROSDB3ajBYb0dfU29WeWhVdWVKOXd6ZGVMcmV3TEQ1S09xdFJyVENFdXNLUWlucHZ6YUg?oc=5",
+      "summary": "\"앤트로픽이 막으면 중국이 멈추겠나\" 암호학자들 공개서한에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "‘이해욱 갑질’ 제보 46건…“지하주차장 책상 놓고 근무” “개XX야”",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FLVVHb1M0c1g2WW5uVFVSTTYzYlo1WW41eEVvSnBaTlNVQ2FwajJrN3JtZUFtMlFwNWZueGdZdmZtQlhvVTg1TF9TaDZPcEQwZXdlM3RfbE1BOGlIRGNLMTI2WXI?oc=5",
-      "summary": "‘이해욱 갑질’ 제보 46건…“지하주차장 책상 놓고 근무” “개XX야”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "미국 야간 거래 첫주 53조 원...반도체·레버리지 ETF 쏠림",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMSEVPT2VxMVotWVBOTlU4V2kyR2FhNjNBZ2FOTlJMMGJQdjk2UkM1X2kxakljSWlSSWNIX3YwdGhnVWJpdGs1YUxjNDJCMmhIdUFodUphVUVmeFFIaXc?oc=5",
+      "summary": "미국 야간 거래 첫주 53조 원...반도체·레버리지 ETF 쏠림에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "GPT‑6.3 Astra 소개",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oWjRyeWdhUTJSUTFzZFN6SkxScXN1aU44X05BQ3VheHZYeldKendCUUp5MTRRQnB3WnBHeXd4QXlla1lwMGVscG45VHQzOV9wUjFRQVU1UDlNRjFRQ3lxcXFUUTdJb1Bi?oc=5",
-      "summary": "GPT‑6.3 Astra 소개에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "비트코인, 사상 첫 10주 연속 하락 위기…이번주말 고비",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1d1hQWTNyM3R3ZEc0MG15cEQ3eDExZkwxTGN3Umt1ZmJuVHdVMjRicFZBa3lLZTVXUFQtUjZ0cHBNS3kxNC1TUjFDTl95RzNkcjQ2YnBn?oc=5",
+      "summary": "비트코인, 사상 첫 10주 연속 하락 위기…이번주말 고비에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "젠슨 황, 하원 정보위서도 \"기억 안 나\"…'방첩 재앙' 비판",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40R1BDNXFPLWczT2otelppRS1laGxmZHp2RHJTRktfSmhsckFSbEczam9BdG1aS3FXenFQamlhSjJvV2ZHM1VyOGdSQmdVRS1vZHNYMURZVTI?oc=5",
-      "summary": "젠슨 황, 하원 정보위서도 \"기억 안 나\"…'방첩 재앙' 비판에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "\"강남불패도 흔들린다\"…전문가가 내다본 내년 부동산 위험 지역은?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0Q3JyalQwTTluRGd1YklvcDNyQkZoWmVIVk9ad215WXQwMTdxZ0NlRHRRMUNCMTBtakx5UW5kcE9hdUt4a0MwYU1VY21jOG0xT3o4UGxnWGFXemkxQnhRY3RSd2VSNk81d1HSAW9BVV95cUxOYzBjMUZvSXYyZlQ5bVJtZ2JkVVJYYXRhV3RyN3FPNUcyOUxtM2dHeXRJaGtVUnhvbG53Z3hNbzZrRFBpaWhyZk1qempUaGprSV9wNGl6dzBETWdlam5ad2g2TDQwaWY4UUNtNE9VSWM?oc=5",
+      "summary": "\"강남불패도 흔들린다\"…전문가가 내다본 내년 부동산 위험 지역은?에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "네타냐후 퇴진에 국제유가 6% 안팎 급락‥8월 초 이후 최저",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UWllkUkdKR1RJS1hjUHlrX2xFY2FjNGZqWHFzdXJjbU9DaDdHZUlKQk9DUXZTc3MzZFpVVHd2SjNNR0F3bEJWWDloNWdDQnlxSXEyQXdMWFVhcGxDX25wWGZ3aUxBMS14cktGRFVMRG1nRFcxMFHSAXZBVV95cUxONDNrYXhldERpOGZaQkJXeENHSW1VVXdEOG56cmJiZTh1eUxmczJwM0JuaExPUkljNGhxNkhfMjctbjM4d0xsWWFmSUZUd245dnVjSFpoZzMwYlJyQ3Fad1p5bHVaaktFR3JOT1JNcy1lX2RaLVNn?oc=5",
-      "summary": "네타냐후 퇴진에 국제유가 6% 안팎 급락‥8월 초 이후 최저에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "DL이앤씨 ‘한밤 소집’ 이전엔 현실판 김 부장 있었다",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51RVhuRjNQZVdjVmljQk45WHdmbmNOU0stYmEycnZOMzlGS2lodUkzc204TGdhZ09MR3RScU1aanU2cW0xU0tJTWxPZDRZdzFnWURnaHF3bE9yNkk?oc=5",
+      "summary": "DL이앤씨 ‘한밤 소집’ 이전엔 현실판 김 부장 있었다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yS3AwaW9kUWFUY2FKVTZsMWo4VDBBbkdGbklLYkZyd1NSRmI1bXEyX001SWZEWnphSzYzd3gwUXJjZjFVNGtTNjBLSmt2MTVaUm5CSXk3c2hNSXBWVU00bnRfc2JSVndTQlBMbg?oc=5",
-      "summary": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "휘발유값 30주 연속 하락‥석유 최고가격 6개월 만에 60원 인하",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGa2VuWFBSNDNlMFpFdTRNR25vZHlKUzkzRUFjcVR6dHRuRnpzWVhaS3Z5OEVCZ0lTYmQ0SFNFczBTRFV6V3lfQS1LSk5jU1VlOWdwNlBGY04zcDZxYkhsVVQ4Mi1vckRMX2lKVUhvdHF5T0dVMGfSAXZBVV95cUxON2VTNUNhYkpkRG5SYjJDbzVMNDdZMUlsQnphbHRzZFZaLUZ1REU3U0l6dGFMUzNfQXpyczdrMFFhUjdQZzZxa0JhVmdyTGdpa0RYeWV1U0c5ZTN5V0plOU55blRxVU5FY2N3dzlURkZzdFg5dHRR?oc=5",
+      "summary": "휘발유값 30주 연속 하락‥석유 최고가격 6개월 만에 60원 인하에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "뉴욕증시, 혼조 마감...유가급락 속 기술주 반발매수 나스닥 1.1%↑",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDdE9IcmNMczZFN3V0TXJ0ZG95cXV5eVd2Y1RGNFBHdVV5WC1WcGVtUGw1azFMdFBYNDNYVHV2RTVrdXdiWWNYSHVYSi11ZTdJUHg3cg?oc=5",
-      "summary": "뉴욕증시, 혼조 마감...유가급락 속 기술주 반발매수 나스닥 1.1%↑에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "우회 칩 단속 강화에 흔들리는 중국 AI 내년 YMCT 상장 운명은",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5b2J4OVhyMHJzR0hmRXRSSmdYRzR2MzVTcS1LdlVNM3pueW5yT25Yel9ZVXBFaUNxWHJWTmY2OFplZV9GMllvRUNkZjZBdVh3S1ZWdENQQmdNRzF3YmVJNmF6N2dYTkptVkNnZmthMVLSAXRBVV95cUxQeEdXVVNVQkMxOU1iS3hFVjJMMnhXanhtWTRaQV9wdXBIZEQ2U3VrREFqQkdMWXNnSFVLWG9TQUdYTGE0bmZrckFQSUZ0TE9ZV0pIVWVyS0p2RWRxejVKOFdKYmFRb0hUZDFlU0dwYm1RVEoyRA?oc=5",
+      "summary": "우회 칩 단속 강화에 흔들리는 중국 AI 내년 YMCT 상장 운명은에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "빌 게이츠 \"AI 해킹 매주 터질 것…백악관의 젠슨 황 개입 이례적\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41UldCamNqTVhiVDNWNHk5c3VKRnJlUWwtRWdZWllfczM2RnpYRDF5MlRHTWctS1VibWpqTllmVVAxSWhpUEpPSU8ybkIyRXN5NmJJNVJ2cnlvbnpuaWhCN2oyMzR4ZzJmX0NENkpWalo?oc=5",
-      "summary": "빌 게이츠 \"AI 해킹 매주 터질 것…백악관의 젠슨 황 개입 이례적\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "중동 긴장 완화에 수요 둔화 우려까지…국제유가 6%↓",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTHlhMEc4aVhycUtHVEhEWDlEYlZFQUVYUlU2LTY3cmlQTEc1OEZkblZhX2poOXNhR1VVbkMzQnhpNGN2QTFCc3BibHFTS0dlYTE3SUt0d1F4eUxCY0lHQmpaU1Q1dGtwd1hzZk1FZUtxZFVRWWgtX0pNSGRMY2t3OG9UNFUycElLa3RoLTB1S3Y2WW5Lb2dmbGJPQTZDd9IBsgFBVV95cUxOX3d6MlZjQW5FVEZNbGJJWEpnMWFVNWtSTVdIN0txV05BbEhnZWd1eGd5VGxYSGlVMm93SzN2LVJGbkFYM2JCeE5hMHFQSXRHWFgtWF9wU0Z5a3FBUGxvZzVqMEZ4c2lpYllKclFteHJoVlJxTXp6WjlFRElqNlZZR0xXRDVRQldWR2VqbS1za2NoYTRVSkxvZnlsX1FoeFZ3T1JiaElHOTlPNHdkbU5iUVJB?oc=5",
+      "summary": "중동 긴장 완화에 수요 둔화 우려까지…국제유가 6%↓에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "미 텍사스 AI 프로젝트 18개 지연…데이터센터 우려 확산",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5heWpzaklQaUQ3bUx4eVR4end0MDhDZ1R3RC1IOTlNTVhtTWtEWVVlUnBseVEtVURzVjZrWEU1WnQ0SEpTUktYeGdnSmQ1WUNza1lrZmFRdWNQYjQ?oc=5",
-      "summary": "미 텍사스 AI 프로젝트 18개 지연…데이터센터 우려 확산에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "사이버 위협 얼마나 크길래…미 국장 지명자 \"경험 못 한 수준\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rQzVaaU11Z05LNUZOeUp0eG0xeF9HZVo0Wm9vZDBjbFhMWEY2UzAzZXhycjhsS3F6M1BBeUYyZmN1LTRmN1NwZGtuajhnTUhoME5LSlFxYVpFb2J6ZEk1SHFqWTVMMTQ?oc=5",
+      "summary": "사이버 위협 얼마나 크길래…미 국장 지명자 \"경험 못 한 수준\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

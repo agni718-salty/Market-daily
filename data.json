@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 18:25 KST",
+  "updated_at": "2026-12-14 08:15 KST",
   "indices": {
     "summary": [
       {
@@ -16275,9 +16275,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,323.70 원",
-        "change": -2.21,
-        "change_str": "-2.21원"
+        "value": "1,324.97 원",
+        "change": -0.94,
+        "change_str": "-0.94원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16556,7 +16556,7 @@
         },
         {
           "time": "2026-12-13",
-          "value": 1323.7
+          "value": 1324.97
         }
       ],
       "미국채 10년물 금리": [
@@ -17087,54 +17087,54 @@
   },
   "news": [
     {
-      "title": "미국 덮친 IT 장애에 사재기·여행 취소···사이버 공격도 재난 변수로",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EeUxTWTF3VnM2VUs2NzNURVFMcmhkb2x6SFl1NmtOUGhQYWRuZVZsby1jUWRiMEVGaDI4QWN2S1JISHh4dmRyQ2tRbUJZOUdITk9URmg3Ui1SZw?oc=5",
-      "summary": "미국 덮친 IT 장애에 사재기·여행 취소···사이버 공격도 재난 변수로에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "서울 아파트값 하락 전환…강원 부동산 시장 ‘영향’",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IUEFTS3dCdGhCNlY5SXhJTVJuaHNJR1A5TTJHRmlRZGFOeWZobEZpN0EzdXVISmtsYXZfWC1YNHlQRFZmSTh0cUNrZVduRUtIcms4V1lXaUNDLWM?oc=5",
+      "summary": "서울 아파트값 하락 전환…강원 부동산 시장 ‘영향’에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "[기획]불 붙은 ‘AI 비서’ 경쟁…개인정보 침해·권한 남용 등 부작용 우려",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LWXlYOTQxTTNlTHQ4R2ZURzZZSFdZdWUyTExEVFdBbklqcHJyOGR0R2RwNDVKZmZNQ1hpVkZYRXVsRUxHYmd6V0l5Rkw0d0lxQVdWcXh3NWZvNWxXbVNMa1JzUEw?oc=5",
-      "summary": "[기획]불 붙은 ‘AI 비서’ 경쟁…개인정보 침해·권한 남용 등 부작용 우려에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "한국, 재산 세수 비중 3년 연속 OECD 1위…‘세금 편식’ 여전",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QMmxGNk8yZzRReFBQU0dKV3R1VW15bEFDYUFxMzRiTVdYVWs1dzRxc1NfaVZvdFNJcXVWdngwVUUtMS02MzdNV1Y1RHU4WXhaVEo0OUJDeWg5QQ?oc=5",
+      "summary": "한국, 재산 세수 비중 3년 연속 OECD 1위…‘세금 편식’ 여전에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "실질 소매판매 5년만에 최대 증가…차 부진에 회복세는 둔화",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGMzdxaHM0Vml4dGxRcW1HdHRJYjA5SElYVDY4QThMVjdobGJUbWR5dHZiUFkwWEhBYXhqT0VpcXRiUDhCM1hjUTdZZGtNS0pEd0dPMXEycURmbVXSAWBBVV95cUxPOG9VMWZycVpJLXJzN2JkNHhnZHk3b01vTG1CQzFCUlg4aERsb0kyOHRLZXkwQzVlN0JCdVhZSE0wMnoyQmFkYVFlZHZyNktMOUU0WkRnamdkZ1lNTGVmRDk?oc=5",
-      "summary": "실질 소매판매 5년만에 최대 증가…차 부진에 회복세는 둔화에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "\"장사법은 딴판인데\"…불황에도 손님 몰리더니 나란히 일냈다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54bGdaVVpwWmZoSzJ1M3NsSUJQbjd4QWx1ZU9qOTZPOUNBWElxbDBRZDZZQV9mSThaYWlDaVV2c2x4Um9Fb0ZYa0pUTm1SWjZCYTh4ODV6Xzd3QQ?oc=5",
+      "summary": "\"장사법은 딴판인데\"…불황에도 손님 몰리더니 나란히 일냈다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "[단독] 부산 데이터센터 증설하려다 제동 걸린 MS…일본행 검토",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10eEdOMHRJY3FaSktFNUpRenE2OURFaXcwMGxFNUg0Zmw3VnFiMmFhRGVXS2R2UTdibHZfUU5TM1VwVkw3ajA1ZEU4TXdlVmFFU1B0M3NOX1F0dw?oc=5",
-      "summary": "[단독] 부산 데이터센터 증설하려다 제동 걸린 MS…일본행 검토에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "젠슨 황의 연인 ‘앨리스 황’…메가스피드 퇴사 후에도 막후 경영",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XYXRVRG9hQnVfd0YtczI3TC1wZm1pbEk1cG1nR3EyVGZsdjJ5QmNGTGQxRUl5MFlKeS1uX2VtdDZJRXhpRVY3UFdfalE4eFkt?oc=5",
+      "summary": "젠슨 황의 연인 ‘앨리스 황’…메가스피드 퇴사 후에도 막후 경영에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "저PBR 기업 주가 평균 5% 올랐는데…주주환원 기업은 16% '쑥'",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMNThpTzJ4OFRLUTR0bWJmOUFta0k0R3N4ZGgxNnhrN0FCXy1jTGlETS1kLXh3eGdMa3lNbVQ4X0VKc0hGTFBacWgwNmt1Z0JjOEFwS1lqcTJwWDVFclhn?oc=5",
-      "summary": "저PBR 기업 주가 평균 5% 올랐는데…주주환원 기업은 16% '쑥'에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "쏙 사라진 내년 1만피 전망 … 그래도 '바·로·반·전' 주목",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PRWtlel9BaW1HVGFmblJNakQ2aFZrZjkzYWpfZmxjM2wtVzRrT0Q4ekJuel9nSTBZOXlNdldoV1ZHcm5NM1lzcWZLV1RkTEN5RkE?oc=5",
+      "summary": "쏙 사라진 내년 1만피 전망 … 그래도 '바·로·반·전' 주목에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "삼성전자, 리벨리온에 3000억원 규모 지분 투자 검토",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbi1uZWtQWF95OU4yQ0VmUnRDeXZXekpWaVl6MjFJUmVhaHRxT1VEd2pxNGlMUHZXRXBMOWJlakdhVGxmWHk1QlJlcDRoRFJwMjhhOGxlVW5MWkg0MmdEWDlVM0wwMWk3X2h3MG9IbGdNTVN0TGVibHJEREpleHVaMFpR0gGWAUFVX3lxTFB2bTN3VFdycVMzYmJ4R3NNRFN4el9JY21memRVblNrVXFPdFdDQVlqMkYzazd4WDNoTDQtVzV3NlE4MjMzX0pVcE03Q1NNelNZMlRTTnV2dlJ0eU9IVUZlSko1MXFFM3VkdGI4S2FhX0dlclVuNDNoY2owWEFHRlU5TzBkRThOT2JlYncxQmFueDYtY1dFZw?oc=5",
-      "summary": "삼성전자, 리벨리온에 3000억원 규모 지분 투자 검토에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "美 무역대표 \"베트남이 미 공산품·농산물 관세 대폭 폐지\"",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uWm9Qa1g2V3lNajA2cnpheUh6Mjl0R0RUTk1RN0E5cUhKRFdxRUYzNFY0RmJ0SHVuMmR1ei1sMENqU2g5Q0tfZTVUQTRpQU5VOVBBQ182ZWY?oc=5",
+      "summary": "美 무역대표 \"베트남이 미 공산품·농산물 관세 대폭 폐지\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "\"일본은 신입 채용 선호\"…취업난에 눈돌리는 한국 청년들",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoa1p4cEhLRlRiU0h1Mmh1LVlkZWM0SlFHRlUtcDUteUFvT2NjUUowT3QzLWhaczV2RU1OMjVGaWkyeHFwY1lsZTBZV05wU3ZHVmJnSUxFb0tYRE5qV04tRHpjSkZaZ1hmSzh5V0Rta2Z1RUdM?oc=5",
-      "summary": "\"일본은 신입 채용 선호\"…취업난에 눈돌리는 한국 청년들에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "내년 서울 입주 물량 줄고 이주 수요 몰려…전세시장 ‘불균형’",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCWDhIdFZheFlPdDB2X21rSkxCcmdOT2ZfVFVoSHBwYVdQUXY2c2RQRXZaX1JzN1FrdGpEZzBIOXd4NDNyU2lsTW8zUWxTYlY2d1FaUVBCeV9DTXdGN21SdmF2VEFDYU02?oc=5",
+      "summary": "내년 서울 입주 물량 줄고 이주 수요 몰려…전세시장 ‘불균형’에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "직장인 5명 중 1명 \"회사서 희망퇴직·권고사직 추진 중\"",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QQVFBVWRpYlJTZXZyc1V1NENrd1c0WERNbHJ2WHppWmRNWGY2dGJLanJ5T2l3MlI1QnJUVVBVZ01vOHV0QW1ZUF8tcUlQeWJwQXFqVng5Y0JKNDV1c2VNdzd3UVI2VkhTRnc?oc=5",
-      "summary": "직장인 5명 중 1명 \"회사서 희망퇴직·권고사직 추진 중\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "'AI 해킹 대재앙'이 벌어진다면? … 대비 방법은?",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUNXRDN1g5MlZSdzZvUVBRT2dfbE5jNkl1Y3ZSVFBfd3ZQTUhGYk8yQTA4ODBkbjl5bmFRVDZuWFN5T3MtUnBJajRFem1YWVU2UzdWZ095SWRtVkZDR1HSAWNBVV95cUxPUDAwRHZMbm1JeThISTJNcjY2OTcxcGxJRE1kSkFsZUtxS25fcTN6MUtOcnZpMDhBYmsxMDNOcWVId3RjMGZYbnN2Z01WN3pJT2RBM3U0d0ZYdEFnNHREU0hGLUE?oc=5",
+      "summary": "'AI 해킹 대재앙'이 벌어진다면? … 대비 방법은?에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "밴스, ‘경제 포퓰리즘’ 승부수 “공산주의자보다 불평등 먼저 해결을”",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGo5N2ZoUWlWVkwtYW9sV3NhZkEtcFBuc1MyUEdlbmNjOUU4ajR2OWJaaGJncmU4ZjZOUjVibkowSXFnRHc2RVduTlo4Y2UwcWk4dnFGMlFHcG5sd3hyN1lUNWJhZTNRMndmLU9sUmxMTFRKR2JDTVlQWWVjR2kwb0hR?oc=5",
-      "summary": "밴스, ‘경제 포퓰리즘’ 승부수 “공산주의자보다 불평등 먼저 해결을”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "내년 국민연금 보험료율 10%로 인상…내 월급서 얼마나 더 빠질까",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OTm5Ocmp2dmlseUp2ZFZGYkpWbk1xSFVaYkpXS2RvVEszbUdYUEtfb3NfU0xPYVItVFpUSU1GRmJEOXliaFNhRWZmSXEzQWJYUmZUdlhJTTRjMVU?oc=5",
+      "summary": "내년 국민연금 보험료율 10%로 인상…내 월급서 얼마나 더 빠질까에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "[일문일답] 국토장관 \"중국산 테슬라 FSD, 자료 받아야 안전성 검토\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MTUo4WXA5ZVFHamJGcWc2VnNGWXpsZzNjek5EQTVnTHJTUm5YRVZMVllvWkFYYkdMYUZBZ0xnUmhnWE1iZmI1UU9yYlhGeVdvU3JRX3BPeTNHb1HSAWBBVV95cUxNLUx1VUkxWHJ2Y1dhZ042dnQ4WDI0UDlxOUZ3ZWZZaUhjWk5iZDJuaE96YmJYeDlnTU4zdGhGalhJYmxLVXl5MlhUM252ODA5RXNYbkxCZG52LUxFUjFKSks?oc=5",
-      "summary": "[일문일답] 국토장관 \"중국산 테슬라 FSD, 자료 받아야 안전성 검토\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "꿈쩍 않는 DL 회장…“브레이크 고장난 오너경영이 리스크 키워”",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LM1ZuQ2RPRFNrRG1jV0w2YVI2S05EbmdxWTZMMXczbnQwSU0wQUxfbVZMdGNWc0RlMm5xUUxSZEdxcE00ZkJhSHB1akJrX2I5YUhRR0tKSHI3NDluU0pyWTJSamxvdjd2WDNDeFZwWGhTYTg?oc=5",
+      "summary": "꿈쩍 않는 DL 회장…“브레이크 고장난 오너경영이 리스크 키워”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

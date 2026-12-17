@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-17 11:01 KST",
+  "updated_at": "2026-12-17 23:41 KST",
   "indices": {
     "summary": [
       {
         "name": "S&P 500",
-        "price": "6,974.08",
-        "change": 80.62,
-        "change_pct": "+1.17"
+        "price": "7,086.81",
+        "change": 112.73,
+        "change_pct": "+1.62"
       },
       {
         "name": "나스닥",
-        "price": "23,448.50",
-        "change": 342.07,
-        "change_pct": "+1.48"
+        "price": "23,976.34",
+        "change": 527.84,
+        "change_pct": "+2.25"
       },
       {
         "name": "다우 존스",
-        "price": "47,916.42",
-        "change": 202.91,
-        "change_pct": "+0.43"
+        "price": "48,324.78",
+        "change": 408.36,
+        "change_pct": "+0.85"
       },
       {
         "name": "코스피",
-        "price": "5,144.16",
-        "change": 104.47,
-        "change_pct": "+2.07"
+        "price": "5,153.66",
+        "change": 113.97,
+        "change_pct": "+2.26"
       }
     ],
     "candles_dict": {
@@ -5292,6 +5292,13 @@
           "high": 6993.77,
           "low": 6885.91,
           "close": 6974.08
+        },
+        {
+          "time": "2026-12-17",
+          "open": 7055.47,
+          "high": 7088.76,
+          "low": 7055.47,
+          "close": 7086.81
         }
       ],
       "나스닥": [
@@ -10554,10 +10561,17 @@
         },
         {
           "time": "2026-12-16",
-          "open": 23349.54,
+          "open": 23349.53,
           "high": 23543.52,
           "low": 23045.12,
           "close": 23448.5
+        },
+        {
+          "time": "2026-12-17",
+          "open": 23881.12,
+          "high": 23985.54,
+          "low": 23860.51,
+          "close": 23976.34
         }
       ],
       "다우 존스": [
@@ -15824,6 +15838,13 @@
           "high": 48094.78,
           "low": 47513.97,
           "close": 47916.42
+        },
+        {
+          "time": "2026-12-17",
+          "open": 48230.27,
+          "high": 48342.86,
+          "low": 48154.67,
+          "close": 48324.78
         }
       ],
       "코스피": [
@@ -16245,7 +16266,7 @@
           "open": 5192.3,
           "high": 5192.3,
           "low": 5103.24,
-          "close": 5144.16
+          "close": 5153.66
         }
       ]
     }
@@ -16254,19 +16275,19 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,351.65 원",
-        "change": 10.76,
-        "change_str": "+10.76원"
+        "value": "1,345.54 원",
+        "change": 4.65,
+        "change_str": "+4.65원"
       },
       {
         "name": "미국채 10년물 금리",
-        "value": "4.89 %",
+        "value": "4.95 %",
         "change": 0.06,
         "change_str": "+0.06%"
       },
       {
         "name": "미국채 30년물 금리",
-        "value": "5.30 %",
+        "value": "5.35 %",
         "change": 0.05,
         "change_str": "+0.05%"
       }
@@ -16535,14 +16556,10 @@
         },
         {
           "time": "2026-12-17",
-          "value": 1351.65
+          "value": 1345.54
         }
       ],
       "미국채 10년물 금리": [
-        {
-          "time": "2026-09-16",
-          "value": 5.01
-        },
         {
           "time": "2026-09-17",
           "value": 4.95
@@ -16798,13 +16815,13 @@
         {
           "time": "2026-12-16",
           "value": 4.89
+        },
+        {
+          "time": "2026-12-17",
+          "value": 4.95
         }
       ],
       "미국채 30년물 금리": [
-        {
-          "time": "2026-09-16",
-          "value": 5.35
-        },
         {
           "time": "2026-09-17",
           "value": 5.3
@@ -17060,11 +17077,66 @@
         {
           "time": "2026-12-16",
           "value": 5.3
+        },
+        {
+          "time": "2026-12-17",
+          "value": 5.35
         }
       ]
     }
   },
-  "news": [],
+  "news": [
+    {
+      "title": "우리·SC제일은행도 해킹 사고…석달새 은행 10곳 뚫렸다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZOWlBdTNuUEdoNWNKQVdPWkZTLXJPZEcyazlqaVY2OGRVMXdiaE05aTNmWFpwZXZzSXlpNEYyVHdwMm1XMHVqUjNZM0FTMU1OWkdsZjlhazZWMWVKNE15aHhWcFIwYkZtYU5r0gFwQVVfeXFMTWoxcktTOGF0TW1IbUFEX3JseW1sVFVVQXFROTFlQkRHM2dTaTZuRkMyTEhaSHQyTzZKV1FDajE1TjQyQ2I2cHJTQ1JVWHJvQUVET3JTX1dIWXlmX2xkd3dxeG9KTE01Z0Q0a0FNME55Rg?oc=5",
+      "summary": "우리·SC제일은행도 해킹 사고…석달새 은행 10곳 뚫렸다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "이주열·이창용·신현송…한은 지방이전에 '3代 총재' 결집",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sMlhhTHFhS2NpZ1JyU3JjU1dCU0lXZnVCTzdRRUZVa2hkQllKZ09UNHc3UThrTmFXcDBoOUhqU1g5Q2NBeHc4aC10cS1ybkpsSWg3bUxPN3RpNU15bmlpWWpZUzNYSF9MQTJPQzdlQVQ?oc=5",
+      "summary": "이주열·이창용·신현송…한은 지방이전에 '3代 총재' 결집에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "삼성전자, 美 반도체 투자 1330억달러로 확대…테일러 공장 3곳 더 짓는다",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXpOSXV4eDV4ZWNmY21yUDQ2c1NkZUJsbnQzS1dxZ2ltenZidTNlRl9qRGRlQlV3YlBQcWNLZW5NNEF2c1ROTHJKWFRUeTJmYWNYc2pCb3plWWZiLTB2ZlFfWG9IQWJ6TlJRWEtDT21WNERZOUFET09razkwbUpsUFdVYw?oc=5",
+      "summary": "삼성전자, 美 반도체 투자 1330억달러로 확대…테일러 공장 3곳 더 짓는다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "코스피, 반도체주 급등 힘입어 2% 상승 마감‥5,100선 회복",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3MmVZTGhxa2dURVRHUmJHR2hOZlR5Wjc1NTFYN3o1MVplVnJ1MTNjTFdWZF9ZMmZqcnREanBmRmNzeUFMMnRoYWtYNEROQU1rV2FISHlxYXhKU045bkZUVzdGZDVhRVNBeVFDWl9vUHV6ZDFZc0HSAXZBVV95cUxPQWNGUG1aMEVvdUF3V3JTcUd0NFUteFhZYkgzVFpGWURsd1ZabHk4dUFXMm5LMFNwOUhjT01zaElxTmxSQlR1eFNXSnAtaC1VcmRUZ3Y3aERtbkJ1aWIxT0tfUlNtUms0REhKbWRNaHdGd2tMNkVR?oc=5",
+      "summary": "코스피, 반도체주 급등 힘입어 2% 상승 마감‥5,100선 회복에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "택시 불렀는데 기사님이 없다?…2년 뒤 달라질 출퇴근 풍경",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fTFUwSDlBbExaU2FIZmlReWNfOFVXeXI3T2Y4STY1NWRZQm1QbDhLbUpxemM4a29DVWx4RFhoZ1YwcTVDX3p0QXg5STRleGZwR0hOY2Y0WEdXZw?oc=5",
+      "summary": "택시 불렀는데 기사님이 없다?…2년 뒤 달라질 출퇴근 풍경에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "’중국차 美 판매금지’ 법안 상원 가결…압도적 통과 전망",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sdnVlcUNkb1k0ZnpYOTFyRHd4TGtJS1J2S3Y5NXF0cHczQ0NyTFhFOEpvRGM0dWR4a19PZUc2dDdlS2lfdnp2NVFyVlh6ZmF3Zkx5ck9HUDBjT0NuZUxjdmRCZjc4VlU?oc=5",
+      "summary": "’중국차 美 판매금지’ 법안 상원 가결…압도적 통과 전망에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "미래대응기금의 운용 방식·수입 기반 강화 방안 Q&A",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fMTJaTDBhY3VWbDlVa2tHUXdWU3BwM01kd2FKOEpmNkxNVlBvMEhONWZhQklCTVkzdXMycEoyb1BtcnVnNlgwdlZ3WDhQZGNRbEpfNlR6UGE1SVBrWm9kX0VTVTdpaXN5NTBhdDh3?oc=5",
+      "summary": "미래대응기금의 운용 방식·수입 기반 강화 방안 Q&A에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "애플, 마이크론과 11.5조원 美반도체 동맹…5G 모뎀 메모리 공급",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZHVIN3d0cUtGaXU3S2kyLXVLaFdDYS1HMzN1Nl9BbWQxUHhVNUsxNDk1NDFZV2ZydlpvSjAxdjU4VkFDWXE1NGhtdWdOR1Jpd1EzUlV4X2YweGPSAWBBVV95cUxOSkFvWHFtcjBDcklqVDBVWUhiZHdNaGxvOXRTOG5WZWlPb2h5MjItMnp1WW1ocWY1UnRHMHlWZUVHUkxEbVpPRHFQejgwY2NIcmxCTkg4Z18yNzA0S3ZzNVg?oc=5",
+      "summary": "애플, 마이크론과 11.5조원 美반도체 동맹…5G 모뎀 메모리 공급에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "[속보] 원전 공론화위, 2040년 원전 비중 30~50% 권고…사실상 원전 확대에 무게",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10VV9BUEU4Z0EySUg4MzFjbHVMdm1oNldPWDR6UGl6VUFzMXM2SkM1eGd1Ymx0NHZzMXJYa28wLXZNdnhSVU5pQWhRb2hZLW1fREZBTEVKQ2hqQdIBX0FVX3lxTFBscU5JMlFEbWN5YnluRGRjLXI3WThvQ2M3cVBIWk9SV3ozcmZpb3A5blpfX1d3eDZLdjRoNFBoNnVNVHZPbVdfZUVWa3dFU0dMdEppaWRuc21hUHgyVlFV?oc=5",
+      "summary": "[속보] 원전 공론화위, 2040년 원전 비중 30~50% 권고…사실상 원전 확대에 무게에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "[단독] 통합 대한항공 첫날부터 ‘마일리지 먹통’…“연말 소멸되는데 어쩌나”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RZmRRRVEyeDBLcUxJeHR1Y2R3TENmcm0wY05YT3IzNEh2eG8xamtqb3VObW5nWUdpRDJrQVpIVmVJWGVlTk15LVBGODhLMG1nek9fY0JfRi1VeXgyWC1TYmM5Z2lvQmYwTEE?oc=5",
+      "summary": "[단독] 통합 대한항공 첫날부터 ‘마일리지 먹통’…“연말 소멸되는데 어쩌나”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    }
+  ],
   "schedules": [
     {
       "title": "미국 8월 생산자물가지수 (PPI)",

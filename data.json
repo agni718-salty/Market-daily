@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-17 03:28 KST",
+  "updated_at": "2026-12-17 11:01 KST",
   "indices": {
     "summary": [
       {
         "name": "S&P 500",
-        "price": "6,935.12",
-        "change": 41.66,
-        "change_pct": "+0.60"
+        "price": "6,974.08",
+        "change": 80.62,
+        "change_pct": "+1.17"
       },
       {
         "name": "나스닥",
-        "price": "23,274.17",
-        "change": 167.74,
-        "change_pct": "+0.73"
+        "price": "23,448.50",
+        "change": 342.07,
+        "change_pct": "+1.48"
       },
       {
         "name": "다우 존스",
-        "price": "47,818.68",
-        "change": 105.17,
-        "change_pct": "+0.22"
+        "price": "47,916.42",
+        "change": 202.91,
+        "change_pct": "+0.43"
       },
       {
         "name": "코스피",
-        "price": "5,039.69",
-        "change": 29.65,
-        "change_pct": "+0.59"
+        "price": "5,144.16",
+        "change": 104.47,
+        "change_pct": "+2.07"
       }
     ],
     "candles_dict": {
@@ -5289,9 +5289,9 @@
         {
           "time": "2026-12-16",
           "open": 6929.51,
-          "high": 6953.93,
+          "high": 6993.77,
           "low": 6885.91,
-          "close": 6935.12
+          "close": 6974.08
         }
       ],
       "나스닥": [
@@ -10555,9 +10555,9 @@
         {
           "time": "2026-12-16",
           "open": 23349.54,
-          "high": 23365.8,
+          "high": 23543.52,
           "low": 23045.12,
-          "close": 23274.17
+          "close": 23448.5
         }
       ],
       "다우 존스": [
@@ -15821,19 +15821,12 @@
         {
           "time": "2026-12-16",
           "open": 47767.64,
-          "high": 47948.0,
+          "high": 48094.78,
           "low": 47513.97,
-          "close": 47818.68
+          "close": 47916.42
         }
       ],
       "코스피": [
-        {
-          "time": "2026-09-18",
-          "open": 6885.7,
-          "high": 6914.08,
-          "low": 6830.95,
-          "close": 6894.23
-        },
         {
           "time": "2026-09-21",
           "open": 6938.34,
@@ -16246,6 +16239,13 @@
           "high": 5079.62,
           "low": 4862.12,
           "close": 5039.69
+        },
+        {
+          "time": "2026-12-17",
+          "open": 5192.3,
+          "high": 5192.3,
+          "low": 5103.24,
+          "close": 5144.16
         }
       ]
     }
@@ -16254,15 +16254,15 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,357.16 원",
-        "change": 33.92,
-        "change_str": "+33.92원"
+        "value": "1,351.65 원",
+        "change": 10.76,
+        "change_str": "+10.76원"
       },
       {
         "name": "미국채 10년물 금리",
         "value": "4.89 %",
-        "change": 0.05,
-        "change_str": "+0.05%"
+        "change": 0.06,
+        "change_str": "+0.06%"
       },
       {
         "name": "미국채 30년물 금리",
@@ -16273,10 +16273,6 @@
     ],
     "series_dict": {
       "원/달러 환율": [
-        {
-          "time": "2026-09-16",
-          "value": 1363.57
-        },
         {
           "time": "2026-09-17",
           "value": 1376.6
@@ -16535,7 +16531,11 @@
         },
         {
           "time": "2026-12-16",
-          "value": 1357.16
+          "value": 1340.89
+        },
+        {
+          "time": "2026-12-17",
+          "value": 1351.65
         }
       ],
       "미국채 10년물 금리": [
@@ -17064,58 +17064,7 @@
       ]
     }
   },
-  "news": [
-    {
-      "title": "뉴욕주 검찰도 엔비디아 조사…젠슨황 불륜·칩 밀반출 수사",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPUHE2Vmt5UXJXaGUyZUtJRkViSHFkQzVCMF9VWlhSWDNzUGM1bHdScjV5YmtuUnY5YURBdmx1WWUxMWlmU3VuWTc0aG5PUjBEM1EtV28xdEVUc0U1bFFWaExaU3RtLWs?oc=5",
-      "summary": "뉴욕주 검찰도 엔비디아 조사…젠슨황 불륜·칩 밀반출 수사에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "\"추억 속에 남을 것\"…아시아나 마지막 비행에 쏟아진 작별 인사",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RRWNtc0NpTFVoYnpFQjhuVEVudjhrMDZSNmNJa0RIY1ZSaURlQjh2aVVpQWI5aHkteDJoN0hfbzBEM1gwNXN0NGhJMHNGeVMyYkI0LTNmajVUNUHSAWBBVV95cUxQa2Y3RUpHWm9WX285YWVfWVJtUkdQVE9GYS1JUHl4NW0tZnYyanFyNDNVRkFnV25GaGJRdEdNU2xubGRtRV9lZE9VMERHNnppZXhEdXJtUEpPaW5QbTZIWTQ?oc=5",
-      "summary": "\"추억 속에 남을 것\"…아시아나 마지막 비행에 쏟아진 작별 인사에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "韓경제에 '질문' 던진 최태원 \"반도체 안주 말고 '넥스트 성장 모델' 만들어야\"",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82Zk9FYkhZcWI5UGZfRUFOVDhleVNyVlNuaFJRUDc5RDdtTGo0M3RTNHFoeEU3U3hhZDYxWjQtTDBLQ2NxSlhBV0NXT2JOTVNiWlJoaWRhdEZLOFNjZFdtSGJLZWFvMm13YWZvRtIBckFVX3lxTFBlamhLbWVhS3FzQjFSWjdUS0I1MEJBaS1aQUk5clBGcXZPQnBCUnVHVENTdVlZSDRTTUNGd01UMUFNRFFoYnUyZ1VYb1VfZ0FkU3FkWUtnSEhULXdTcmZoa2RpejRJNm90cWVZWS0zUllHdw?oc=5",
-      "summary": "韓경제에 '질문' 던진 최태원 \"반도체 안주 말고 '넥스트 성장 모델' 만들어야\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "코스피 5,000선 간신히 사수…코스닥 1% 하락",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qN2xDcS1kUjBYSzQ5NFdEeUlyUHJWcjhYcVpxdG00VXpocFFjN01WSDFwSExNZHY0X1Y2ZWVmRHlmaHhrSHJ6LVJtdF94NkUzaWEyYVU1WXhrSHc?oc=5",
-      "summary": "코스피 5,000선 간신히 사수…코스닥 1% 하락에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "트럼프, 이 대통령·다카이치 앞 ‘알래스카 가스관 투자’ 못 박기 발언",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ2d1RTZBR0l2V3ZZRUM1TkJCSGxHcmg0QS1SS2poWUc4NEFLdWk2ZnJfdzNkRmxUNDRtVHVyX3p4Vm5VMFFNd0Jsa2t5a1ZMajFyYm83anZqQkFtZDhqR1ZTNFRQVTg4RFhBRHE1dzJQUnBINjljLWliLWFQd0RmT1p3?oc=5",
-      "summary": "트럼프, 이 대통령·다카이치 앞 ‘알래스카 가스관 투자’ 못 박기 발언에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "뉴욕증시, 기술주 저가매수 속 혼조 출발",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tVW1TTkpQeWgxVUp5b3RZUkVrMjJDOVQycnZnajJqSE5SODJMRE9qd1puYnBtcGFBTGxFcl9lbGlROGxNT3lzeGk1cEd3Q0R3QjAxeW5NTUVkZUtyQXBpdFlnSjNEOWYySVdGWjFQOTY?oc=5",
-      "summary": "뉴욕증시, 기술주 저가매수 속 혼조 출발에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "’AI 검열 논란’ 그 후…’최태원 이혼’ 물었더니 술술",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCT2F0dDFBajVFcjFDQlJfdjNoSnZJd0V6VEZZVDY0MzQzV3poNkhPX29QYlpfdC0zTjRqSkJ2alZIOEVFbEdSaHo0UFRtOUN0N2NYWThJck1JeEhkSDZFTi1pSDg1a1k?oc=5",
-      "summary": "’AI 검열 논란’ 그 후…’최태원 이혼’ 물었더니 술술&nbsp;&nbsp;연합뉴스TV이 대통령, ‘모두의 AI’ 성능 논란에 “우리 아이 바보라 흉보면 진짜 바보 돼”&nbsp;&nbsp;경향신문모두의 AI, 이제 시작합니다. - 전체 | 카드/한컷 | 멀티미디어&nbsp;&nbsp;정책브리핑‘AI 비서’ 시장을 잡아라…“모두의 AI에 피클 연동 검토”&nbsp;&nbsp;KBS 뉴스혹평받는 ‘모두의 AI’... “수능 수학 22점” 글도 올라와&nbsp;&nbsp;조선일보."
-    },
-    {
-      "title": "국토부, 중국산 테슬라 FSD에 \"국내 도로환경 안전성 확보해야\"",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yMy1xYjJvNWFGSktlSWEyNG00T0pLa2x0ZktmNVVfVkRSTnNkZ0VmeEl4b3pOOVgxYXRvajNnSEd4YWxDOGRHWWk4WThoclFJLW95OVhiMFNRZ1VoT3ptV2J3MnFBR3BSRHVrdTN4ZVo5bXZMZUHSAXZBVV95cUxPMlZpT2FYUjl1ZXpGMW81WW1KM25wRDJJV09fa2lOa1dPR1RfZDdZcWNiNGZ1WVhOVjRPTlJfcm1zZk96VEFTWEtUYTJuMWY5VXNDWExmS182cy1UUUZIOUl2VzVwWWFyWExKaXl1Yk9jS0ZkNUdB?oc=5",
-      "summary": "국토부, 중국산 테슬라 FSD에 \"국내 도로환경 안전성 확보해야\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "초2 피아노 학원비도 공제될까?…올해 달라진 연말정산 혜택",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45VFp2Y1RjTlJ5UTV1STROVlVNcXVEeDVqVGUzal9KdFdGcmVUVVdpU3d1OWdCQkdjeVNmaXBxMlhoMVVzZ1o1VUNvb000N3Q5UEpkUU9nTTRYRm83Q1FoWXJROWtBV1JYNXFZZw?oc=5",
-      "summary": "초2 피아노 학원비도 공제될까?…올해 달라진 연말정산 혜택에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "\"재초환 폐지하라\" 들고일어난 전국 재건축 조합",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWi1zRVBzdkliSm9pX2tQSXVsVzUyUUV5TlpUaFd2QTRJQW1JMTJsUFlaNjA4TEFTdmlEYTNWaHhyTXhaS0lvdUU0SzNZV0NMaG91ZUtaZ2psWU5IXzZPQWYyNkctVGNtX1ZicHdEbVE5YW9hbFJRWHlfNGFucjYyajI0MFFnNDRB?oc=5",
-      "summary": "\"재초환 폐지하라\" 들고일어난 전국 재건축 조합에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    }
-  ],
+  "news": [],
   "schedules": [
     {
       "title": "미국 8월 생산자물가지수 (PPI)",

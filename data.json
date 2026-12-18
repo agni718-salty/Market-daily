@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 10:12 KST",
+  "updated_at": "2026-12-18 23:28 KST",
   "indices": {
     "summary": [
       {
@@ -22,9 +22,9 @@
       },
       {
         "name": "코스피",
-        "price": "5,185.33",
-        "change": 31.67,
-        "change_pct": "+0.61"
+        "price": "5,150.48",
+        "change": -3.18,
+        "change_pct": "-0.06"
       }
     ],
     "candles_dict": {
@@ -16265,8 +16265,8 @@
           "time": "2026-12-18",
           "open": 5145.57,
           "high": 5236.44,
-          "low": 5125.33,
-          "close": 5185.33
+          "low": 5113.76,
+          "close": 5150.48
         }
       ]
     }
@@ -16275,21 +16275,21 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,339.28 원",
-        "change": -13.92,
-        "change_str": "-13.92원"
+        "value": "1,344.95 원",
+        "change": -8.25,
+        "change_str": "-8.25원"
       },
       {
         "name": "미국채 10년물 금리",
-        "value": "4.97 %",
-        "change": 0.08,
-        "change_str": "+0.08%"
+        "value": "4.98 %",
+        "change": 0.01,
+        "change_str": "+0.01%"
       },
       {
         "name": "미국채 30년물 금리",
-        "value": "5.36 %",
-        "change": 0.07,
-        "change_str": "+0.07%"
+        "value": "5.38 %",
+        "change": 0.01,
+        "change_str": "+0.01%"
       }
     ],
     "series_dict": {
@@ -16556,14 +16556,10 @@
         },
         {
           "time": "2026-12-18",
-          "value": 1339.28
+          "value": 1344.95
         }
       ],
       "미국채 10년물 금리": [
-        {
-          "time": "2026-09-17",
-          "value": 4.95
-        },
         {
           "time": "2026-09-18",
           "value": 5.0
@@ -16819,13 +16815,13 @@
         {
           "time": "2026-12-17",
           "value": 4.97
+        },
+        {
+          "time": "2026-12-18",
+          "value": 4.98
         }
       ],
       "미국채 30년물 금리": [
-        {
-          "time": "2026-09-17",
-          "value": 5.3
-        },
         {
           "time": "2026-09-18",
           "value": 5.33
@@ -17081,60 +17077,64 @@
         {
           "time": "2026-12-17",
           "value": 5.36
+        },
+        {
+          "time": "2026-12-18",
+          "value": 5.38
         }
       ]
     }
   },
   "news": [
     {
-      "title": "코스피, 美 반도체주 급등에도 약보합 출발…마이크론 시간외 급락 여파",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4TklpeUNkcDdxMGpLSEdQTm1iOEJ4cGxEdnN0SV9tNVRPanhNYXg2NzdDd0ttYkdSalk1ODA4S1JyM002Nk1JYzVaNFN6S3FfbWEyYU5EanRoa2hGR3ozMFZXaDFDV1lNMkF5Nmh1QlM?oc=5",
-      "summary": "코스피, 美 반도체주 급등에도 약보합 출발…마이크론 시간외 급락 여파에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "‘한은 지방 이전’ 두고 여권·한은 정면 충돌…재경부·국토부 차관 “한은 과해”, 한은 29년 만의 장외 집회",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Tb3U1RV9TNDJjRURONC1wbzZPZEhVSE1aZ3ljc1I1LW5VN2FicjlRcVhETG5JWmpPQkNqclNic0FmSTBScmJRQTlSX3ExUGV5bUdDbENQSVY3d9IBX0FVX3lxTFBEa0h1c3RaWHI5RDVpTjZpd0NUM09tWlR0VDluekVEc0cyM25oUkV5S3F1M2duV1FpenZwRU4zZjhPajlVTWMyNk5Sb19nUnRURWFXdHVNYlhPZDE2QmNr?oc=5",
+      "summary": "‘한은 지방 이전’ 두고 여권·한은 정면 충돌…재경부·국토부 차관 “한은 과해”, 한은 29년 만의 장외 집회에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "미 상원 이어 하원도 중국차 금지법 가결‥트럼프 서명 여부 주목",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KRlBOUEZkWE5aTXpRSlVhZjNHeC13XzRzZ0ktNDMwQnJWLVVYcXc2ZHJYN1ZJS0FfeVZEc0dGQjdEOUg2VmRJajRhQURhMnZYRjlOci0xOTd0bUJDU2RvenNaRThBVk5EUU85by1TM2NCN3RKWVHSAXZBVV95cUxQbk1GTUNZN3dzM3l0UWRwcGs1cWRoeE1pWGZna0RRb3JGS085MTVTbHZYc2U0eFl5c2c0cVdnN2FycVM1cmZ1Rl9hVktHVWVCYVdlYk9FdjBDd1VWcUNoeVE0eF9fSjhlbWY2NEZyakNtTXc1cVNR?oc=5",
-      "summary": "미 상원 이어 하원도 중국차 금지법 가결‥트럼프 서명 여부 주목에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "토허구역 6개월 연장…전셋값 96주째 오르는데 ‘실거주 2년’ 그대로",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4SDJwX2JmMGNuOFlRTGptY3J5ZGJNUnFYbmpZaWMxcnRyT2UzRFJHN1JHcWgtUjR5ODFLTXgwY1hLVUl1bl9SNmdBbnBqN0h2WDM3ZlF2djZVQQ?oc=5",
+      "summary": "토허구역 6개월 연장…전셋값 96주째 오르는데 ‘실거주 2년’ 그대로에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DQkQ3SWt2UnUwRXhpUUx2bDZaQUdUT09LaXByMkY0MzhKTlM1RlpiMEFTR3ZycjROU21VWm1LZjVQVEdBT2xMRmVhUkVNN290LXk3UVJKQ1lHVkF5a2RaTVlFLXNoTy1f0gFuQVVfeXFMTl9pM2ZFU0VVcHNCXzNvRkY1Z0Npb3pSMlZ3Y0ZXSV9GYXN5eWhmM3JCSHN3eGt6cTlQUGRhd0ZZZ2FKLTQzajNJaXVkU3NfdHVHZXRyVXVCZTVnSy1RS0pTdnRxRzR4Rm9xeGw3T1E?oc=5",
-      "summary": "마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "비상경영 '농슬라' 대동, 회생절차 개시 신청...536억 유상증자 철회",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bay1pTkNFd2FSOUxDTndzVXNsa0wtMURiUW1rb2RtS0hoQjFyekpxZFBTV1lGOVd0cWMxUVdzRDI5ak9remFOMlc3TVBQR1Z0YVV5Sko4b21hQ21IWUZPVzlyU19tWFNvd2fSAW9BVV95cUxPVjFoWWtzUkJVOERnek5sV3pnbTJ6bFRpZlpGRmN1UnZOOS10cDM4b3g5Sjd6VHp3SkZ0aS1NT21FdFI1Y1hGM2lybmtpclFUM2xOblg5V2xTVS1PUm9tYTMyX0czc0NjbW9PSTJlWFE?oc=5",
+      "summary": "비상경영 '농슬라' 대동, 회생절차 개시 신청...536억 유상증자 철회에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9feXpHb3d2WGlEbEVtT1VtRnF3S0M5c25xZFluTUd2NmRGUVdCdnFPREM4dnhXaWdVVmNwVWJQZ1lTRng5M2JFWXlkZERnOTBQWHFrMjlZcVJVd0XSAWBBVV95cUxOUktEQnZ5cW5kQVVnMTB5ek5NQ3JQVXhheWU2NWllc0hEdGtnRnJKM1dZTEM1YVJURE1FTzc5Z2p6QTdTRlBnTHhnRjJlWXE3MjNRWU9hYzdkM3FjUmN3NW0?oc=5",
-      "summary": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QZjNVeTNqRTFZZVZlVEVlNGYtVmRhSFAzUmNnU2twOTJKOTloYWk4VlU1NjBPSlhZQU5Dc081clh0LTFVVS1JZkcwZEd6NUIyNnFwd1Y3TUxHMkFKc09OdGVUdnFsbjExUEtmcE5GVVY?oc=5",
+      "summary": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "이창용 전 총재, 한은 지방 이전 추진에 \"굉장히 유감, 금융 이해 못한 조치\"",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPamFjNldLRzlxVU5oYmVhYTVzMDFsVzhnZVRLXzBWOXNIX1p2Y1Jrc1lXTklVWngxbnFDc1pYMkNJWThiYlVlM0x4NndPMHJRS2U3V1VXR3lMaWFNVmxield3cVBaRnRsQUFMajJuRUtHN29WVjFUSHZjX1ZhRUIxaFR0RHF2ZC10Sl9vZGh3?oc=5",
-      "summary": "이창용 전 총재, 한은 지방 이전 추진에 \"굉장히 유감, 금융 이해 못한 조치\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "모두의 AI, 평균 이용자 203만명·앱 다운로드 120만건",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MM0tjaHBFX3dCakxuM1o3ZHZRUUl0MVRvdE9uU2U5NzQ2TGxKM0Z6bkhTNFRITkFsWEJtYTMyb1dvZzdYYlVXaFlQUkJUQ3dNcWVfeGV0VktRUlAwNDA1QWZDZHZKNnNEV1lrclBCdzc?oc=5",
+      "summary": "모두의 AI, 평균 이용자 203만명·앱 다운로드 120만건에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "“중국, ‘한국 경유’ 엔비디아 칩 밀반입 경로 개척”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SRk5LLWIwbHBhLU1SeUt2MFYtbEx2dTB4QTBkTXpqSkVVMTNGUUhreDNHdmtTaDdNbVdHMFNHTHJBa0hMT3p3YU12T0RLYk45U0RYUk1rd3c3TkU?oc=5",
-      "summary": "“중국, ‘한국 경유’ 엔비디아 칩 밀반입 경로 개척”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "코스피, 종일 등락 반복하다 약보합 마감‥코스닥은 소폭 상승",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02UFBuT0N0U0ZObWl4bGVPUHZxNUJsaERHa0NocF91R0Q0SUZuWHhnMEFoZnloQzExU2FWSzVfZzUzcDNUYWxjWHNManpXSkxJNVhxY2dJWTRTR1V5MXhueExyalpGUkFjbE0xNmZJaXE3Z3F3MHfSAXZBVV95cUxNTlN1SmhDd3VtWk5nVzQxQTJkbTUtdmY1UUdweFk2Vks3LThuZjJSU3dVV0xNYms5Tm4xbEJoMVo0VjY1LUdLeElNWWVEVFExbTg0NzRUUVlsc2dNZG8yRFZ0VFQyYWVHVHZremtUVE9ZOTdaR3N3?oc=5",
+      "summary": "코스피, 종일 등락 반복하다 약보합 마감‥코스닥은 소폭 상승에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "우리은행도 AI 해킹에 개인정보 1만4천건 유출",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tV1hxSEFRNC02VF8yV0llemRqUjI5X25LdUJ3TUoySElrMll3WkY1UFAza3JCcHlnQ3YwckFfMUlpZTAtbElrZ2FRWUlfaTBTWXN4QnV6WFFFbmV2VUJiUG5ua05tRmFTUnN1SHdRYlA?oc=5",
-      "summary": "우리은행도 AI 해킹에 개인정보 1만4천건 유출에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "“우리가 찐댄” 아시아나 비하 논란…대한항공 땅콩회항 소환한 박창진",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pOFpyRkRBVjJQZ19WSnZQTEJ0Q0VsRi1OV29jSDhKUmdXaWw1Uk5ZS0hJVi1lVjl4RFJFZms4ajUzeDkzcldMYnR3QW4wQTNYZmw0bTNac2ItQ3BsdjFaMldkS2FCSGQ4NkFPeDZrUVFFUQ?oc=5",
+      "summary": "“우리가 찐댄” 아시아나 비하 논란…대한항공 땅콩회항 소환한 박창진에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "원전 확대 택한 시민들 \"2040년 발전비중 30~50%로\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10cDZnZW5QRVBnbGFXQXh4OFJKd3dqQWZPMzhXdm95aktxRmplY2pqNG9fdkExeE41YkFZeVNXM2haMi1qQi00M0tyYThobkFwdXMxODVaUlE3QQ?oc=5",
-      "summary": "원전 확대 택한 시민들 \"2040년 발전비중 30~50%로\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "내가 부은 청약통장이 나랏빚?···지난해 정부 부채 GDP 대비 53.3% 역대 최고",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96elRma00zd2FxeWZFcUpHeWVaWnBCYWxzNUxIV1A5b001elhWdU52eFJkeG9TZTFpelVaVVhUS2Yxdi1QWDgyckVPc09fQ1ZiSXNiWms2S0JPZ9IBX0FVX3lxTFBoM01MNk03VEs5bVcwaXQ5NmxfVmMtQjNhbVk4Z1JCUC1lTlFKU1dtNUdJLWR4WTY1UHg1b2JMWVBLbW9SWjBubkxJY0JkZFZpT2NNOXNIWkM3NXFpd2tr?oc=5",
+      "summary": "내가 부은 청약통장이 나랏빚?···지난해 정부 부채 GDP 대비 53.3% 역대 최고에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "외국인, 우리나라서 석 달 연속 주식 순매도‥20조 원 '팔자'",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91c0tWRzVEZmxZeklLRXVSVGdpZENzNkV1aWtnSmVCbWZwVjdCZXpWT29rdTY3M0k1TXRYUENGQ2swUnFlNXpOZkVrUVN2SWVDcDZOTXNGN0NMNWVYNnVidkFDM3k5YnBKLWIwdVQ5NUoyMTBlVGfSAXZBVV95cUxQSkNYT0lVN0J6ZnpVS01HYk5pNkNWOEQyWm83R2VyOG9sYnRsVF9nZzFUNnhMQ2Jka0ZYaGZ4SC1Xdy11Q2c1LU5VZGFjcWZWTlpGdWFCZXBnRl8yTGNoZzMxcUR3MF83ejI2Zk1ZNDZVWm1SWENB?oc=5",
-      "summary": "외국인, 우리나라서 석 달 연속 주식 순매도‥20조 원 '팔자'에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "현대차그룹, 새만금 AI 데이터센터에 10조 투입…내년 3월 첫 삽",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByeUJxWm9TSjJ0MS0wQ0lKY095TjZsbWVVTDJldUFhd25QbmVQMVQ3bGdVZWdCS3VMUXUtOVZuN1NrNEpNSW1MelNaZ29mYXl2dWR1WXo3Z2dzQQ?oc=5",
+      "summary": "현대차그룹, 새만금 AI 데이터센터에 10조 투입…내년 3월 첫 삽에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "러트닉 “젠슨 황 기소 반대”…칩 밀수 통제 부실엔 “바이든 탓”",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc05GYnJuOWh4LUcxcGRQY0VibDVLYTJYdHVKRXVxWGx1ZVctT0M5Um54Ri1Ra0lmMjVaN0tmMDdsaTBsd0p3WkFQVEVBLXdjelhLN1NOZE1UX2lWeERSUXV3TThQTzFTT3Z1aV9kSEo2SERoTXBrbEEtcmVHZjgtMXh3?oc=5",
-      "summary": "러트닉 “젠슨 황 기소 반대”…칩 밀수 통제 부실엔 “바이든 탓”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "\"AI 해킹, 더 강력한 AI로 막겠다\" 내년 1월 보안 특화 AI모델 조기 투입",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TbnVndFVlVC1EUkRrckdvS3lPNHhHVzlDNU9MbnR0a21mV3lxU0lmQl9QMFBOZmNNMUdSZ1FRMmVvVkRTcl96bHBaaHZWR3o2OC02dw?oc=5",
+      "summary": "\"AI 해킹, 더 강력한 AI로 막겠다\" 내년 1월 보안 특화 AI모델 조기 투입에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

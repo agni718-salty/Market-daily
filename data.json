@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-18 23:28 KST",
+  "updated_at": "2026-12-19 10:00 KST",
   "indices": {
     "summary": [
       {
         "name": "S&P 500",
-        "price": "7,196.60",
-        "change": 222.52,
-        "change_pct": "+3.19"
+        "price": "7,301.33",
+        "change": 104.73,
+        "change_pct": "+1.46"
       },
       {
         "name": "나스닥",
-        "price": "24,420.18",
-        "change": 971.68,
-        "change_pct": "+4.14"
+        "price": "24,888.18",
+        "change": 468.0,
+        "change_pct": "+1.92"
       },
       {
         "name": "다우 존스",
-        "price": "48,973.79",
-        "change": 1057.37,
-        "change_pct": "+2.21"
+        "price": "49,574.63",
+        "change": 600.84,
+        "change_pct": "+1.23"
       },
       {
         "name": "코스피",
@@ -29,13 +29,6 @@
     ],
     "candles_dict": {
       "S&P 500": [
-        {
-          "time": "2023-12-18",
-          "open": 4725.58,
-          "high": 4749.52,
-          "low": 4725.58,
-          "close": 4740.56
-        },
         {
           "time": "2023-12-19",
           "open": 4743.72,
@@ -5299,16 +5292,16 @@
           "high": 7198.5,
           "low": 7055.47,
           "close": 7196.6
+        },
+        {
+          "time": "2026-12-18",
+          "open": 7199.26,
+          "high": 7317.13,
+          "low": 7181.06,
+          "close": 7301.33
         }
       ],
       "나스닥": [
-        {
-          "time": "2023-12-18",
-          "open": 14814.02,
-          "high": 14938.04,
-          "low": 14811.82,
-          "close": 14904.81
-        },
         {
           "time": "2023-12-19",
           "open": 14923.02,
@@ -10572,16 +10565,16 @@
           "high": 24424.71,
           "low": 23860.51,
           "close": 24420.18
+        },
+        {
+          "time": "2026-12-18",
+          "open": 24399.77,
+          "high": 24897.03,
+          "low": 24312.74,
+          "close": 24888.18
         }
       ],
       "다우 존스": [
-        {
-          "time": "2023-12-18",
-          "open": 37330.14,
-          "high": 37393.45,
-          "low": 37284.85,
-          "close": 37306.02
-        },
         {
           "time": "2023-12-19",
           "open": 37311.82,
@@ -15845,6 +15838,13 @@
           "high": 48985.3,
           "low": 48154.67,
           "close": 48973.79
+        },
+        {
+          "time": "2026-12-18",
+          "open": 49158.93,
+          "high": 49850.11,
+          "low": 49019.63,
+          "close": 49574.63
         }
       ],
       "코스피": [
@@ -16275,9 +16275,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,344.95 원",
-        "change": -8.25,
-        "change_str": "-8.25원"
+        "value": "1,344.02 원",
+        "change": 5.22,
+        "change_str": "+5.22원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16287,17 +16287,13 @@
       },
       {
         "name": "미국채 30년물 금리",
-        "value": "5.38 %",
+        "value": "5.37 %",
         "change": 0.01,
         "change_str": "+0.01%"
       }
     ],
     "series_dict": {
       "원/달러 환율": [
-        {
-          "time": "2026-09-18",
-          "value": 1379.53
-        },
         {
           "time": "2026-09-21",
           "value": 1384.86
@@ -16556,7 +16552,11 @@
         },
         {
           "time": "2026-12-18",
-          "value": 1344.95
+          "value": 1338.8
+        },
+        {
+          "time": "2026-12-19",
+          "value": 1344.02
         }
       ],
       "미국채 10년물 금리": [
@@ -17080,21 +17080,51 @@
         },
         {
           "time": "2026-12-18",
-          "value": 5.38
+          "value": 5.37
         }
       ]
     }
   },
   "news": [
     {
-      "title": "‘한은 지방 이전’ 두고 여권·한은 정면 충돌…재경부·국토부 차관 “한은 과해”, 한은 29년 만의 장외 집회",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Tb3U1RV9TNDJjRURONC1wbzZPZEhVSE1aZ3ljc1I1LW5VN2FicjlRcVhETG5JWmpPQkNqclNic0FmSTBScmJRQTlSX3ExUGV5bUdDbENQSVY3d9IBX0FVX3lxTFBEa0h1c3RaWHI5RDVpTjZpd0NUM09tWlR0VDluekVEc0cyM25oUkV5S3F1M2duV1FpenZwRU4zZjhPajlVTWMyNk5Sb19nUnRURWFXdHVNYlhPZDE2QmNr?oc=5",
-      "summary": "‘한은 지방 이전’ 두고 여권·한은 정면 충돌…재경부·국토부 차관 “한은 과해”, 한은 29년 만의 장외 집회에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "이 대통령, 한국은행 반발에 \"지방 이전 협조하길 바라\"",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFNlhMaGFlS2JVMWdhNm5CUHp0allfVUxCZ0FMMTU1TTM3anlrUFNjM0RjZFVNT2lhY3Jpc3dXRU9jY3lUUElvcWZ4TkJZSWJVNEplQW1QaW1jaW9NZWMyTVRLTEZqUExTQW5QbV9yakNpYW1VUnBZanFB0gF6QVVfeXFMUFRWZ0xONk53VVdsV29SM2hoZ1dTLTV5U2hQOGFKc29xR0hiN0ZzUUhVMFVUSG9Ybmp3UkpIRGE3cVp2YlNTNk9XNHJuTG44SkhJd0ZQQV9YN1VlbDFOT3RoenZSaFlQeU9wN2I5YzY4TnNUVjVpLXlyUFE?oc=5",
+      "summary": "이 대통령, 한국은행 반발에 \"지방 이전 협조하길 바라\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "토허구역 6개월 연장…전셋값 96주째 오르는데 ‘실거주 2년’ 그대로",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4SDJwX2JmMGNuOFlRTGptY3J5ZGJNUnFYbmpZaWMxcnRyT2UzRFJHN1JHcWgtUjR5ODFLTXgwY1hLVUl1bl9SNmdBbnBqN0h2WDM3ZlF2djZVQQ?oc=5",
-      "summary": "토허구역 6개월 연장…전셋값 96주째 오르는데 ‘실거주 2년’ 그대로에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "백악관, 정상회담 30분 앞 “한국, 알래스카 LNG에 500억달러 투자”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3TnVVQUs4anR4b0JMZ3VPV0hEWXdwV1dsRklxYlNZX3B3b1dwWjBIMnFBTjl2bDM3V2VZb1lIUFBQSHNZbG9sQ3RKQUpFQTJ6TlBzRzVmWkpKTkFFZmJJRWRvN2hWQjZIT1hJRFExdw?oc=5",
+      "summary": "백악관, 정상회담 30분 앞 “한국, 알래스카 LNG에 500억달러 투자”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "서울·경기 일부 토허구역 재지정…초강력 규제 6개월 더",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05QUdjeGhjOHJHQ0I5R3hHYUlsTkxKVk11alFDYnNiWVpJd2FqeHRZWWluaTIzQnBfMnpiTnRoUU9UV3FJQ3RDZEpMQnJ2X1NFYjdjZUdGYTZNTkx4ckR3Z3o4NkN4Zw?oc=5",
+      "summary": "서울·경기 일부 토허구역 재지정…초강력 규제 6개월 더에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "공공부문 부채 2000조 육박…작년 부채 GDP 대비 70% 넘어",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UQllrcGtZRGRWR1E5YWZpMVBHQS1VMG04aW81WFVtY2hZN2JFdjVVeUF1SEZCSGdTc2p2VXNIQzhjbFNDbEZveTZuMEZ6dnR2QjRiNGFQTnVOQQ?oc=5",
+      "summary": "공공부문 부채 2000조 육박…작년 부채 GDP 대비 70% 넘어에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "美, ’젠슨황 내연녀 회사’ 메가스피드 인도네시아 법인 블랙리스트 추가",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IYmlSU0c1dG40OHZYN0pLRzRkQnJ3NzZFMzhxY2F0WmRiOWxjQThocGZlZll5c2FZUU5CWHpycUozaGpacVhGUGNVRTgtb3ZqQzdQUElKX3pndk5FNGtlYkdFUVBHTXM?oc=5",
+      "summary": "美, ’젠슨황 내연녀 회사’ 메가스피드 인도네시아 법인 블랙리스트 추가에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "[뉴욕마켓워치] 산타랠리로 기우는 월가…주식·달러↑채권↓",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yZ19ETGJoNkpzR05DWFhpeXl2Slp4YjNTMTBGRFN6V3ZjSTFpWFpjOHVQUTlMemYwdjJUR3Fjc1hOMmtzZndpU0ZHbmlVZXNQckdhUko2bmgxblV3cmpIcTZZeFo0TkVXUkxwV2VlVkc?oc=5",
+      "summary": "[뉴욕마켓워치] 산타랠리로 기우는 월가…주식·달러↑채권↓에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "해킹 폭증에 국가 사이버 보안체계 개편...\"AI로 AI 방어\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LOG9rQlFnLVJtbGFjQ1JlbV84TTFObWxfT0VwTmN6dDJDbmllNGNBT0FwajhJTkJvYzBjek40TEVmbUxtRGs5MGpwZ1JlV2RvT0NCQXBOVm9STnFEeEE?oc=5",
+      "summary": "해킹 폭증에 국가 사이버 보안체계 개편...\"AI로 AI 방어\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JYWVOUzY1OXZ1Vk1PYUludzdWa2FKQ2tmYURSLUtGc0dZMkcxTncwclFRV1BQaDJUZ1dRSHFOYmVyd0FOVVAyODNSS2gyUkNwWnIzNWctQzRDdTTSAWBBVV95cUxQMXlHbU1Wcjh2WWphZ01iamdFbDhLdlZ2NjZnSWpjTS1MeXg1YTAtWFpvOVQ0NEFhTXF6YzdLcFhMN21ZaFYtWVlZeWdZZ2JtNXlxd2ltRndoYTUwSVZVdUw?oc=5",
+      "summary": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
       "title": "비상경영 '농슬라' 대동, 회생절차 개시 신청...536억 유상증자 철회",
@@ -17102,39 +17132,9 @@
       "summary": "비상경영 '농슬라' 대동, 회생절차 개시 신청...536억 유상증자 철회에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QZjNVeTNqRTFZZVZlVEVlNGYtVmRhSFAzUmNnU2twOTJKOTloYWk4VlU1NjBPSlhZQU5Dc081clh0LTFVVS1JZkcwZEd6NUIyNnFwd1Y3TUxHMkFKc09OdGVUdnFsbjExUEtmcE5GVVY?oc=5",
-      "summary": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "모두의 AI, 평균 이용자 203만명·앱 다운로드 120만건",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MM0tjaHBFX3dCakxuM1o3ZHZRUUl0MVRvdE9uU2U5NzQ2TGxKM0Z6bkhTNFRITkFsWEJtYTMyb1dvZzdYYlVXaFlQUkJUQ3dNcWVfeGV0VktRUlAwNDA1QWZDZHZKNnNEV1lrclBCdzc?oc=5",
-      "summary": "모두의 AI, 평균 이용자 203만명·앱 다운로드 120만건에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "코스피, 종일 등락 반복하다 약보합 마감‥코스닥은 소폭 상승",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02UFBuT0N0U0ZObWl4bGVPUHZxNUJsaERHa0NocF91R0Q0SUZuWHhnMEFoZnloQzExU2FWSzVfZzUzcDNUYWxjWHNManpXSkxJNVhxY2dJWTRTR1V5MXhueExyalpGUkFjbE0xNmZJaXE3Z3F3MHfSAXZBVV95cUxNTlN1SmhDd3VtWk5nVzQxQTJkbTUtdmY1UUdweFk2Vks3LThuZjJSU3dVV0xNYms5Tm4xbEJoMVo0VjY1LUdLeElNWWVEVFExbTg0NzRUUVlsc2dNZG8yRFZ0VFQyYWVHVHZremtUVE9ZOTdaR3N3?oc=5",
-      "summary": "코스피, 종일 등락 반복하다 약보합 마감‥코스닥은 소폭 상승에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "“우리가 찐댄” 아시아나 비하 논란…대한항공 땅콩회항 소환한 박창진",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pOFpyRkRBVjJQZ19WSnZQTEJ0Q0VsRi1OV29jSDhKUmdXaWw1Uk5ZS0hJVi1lVjl4RFJFZms4ajUzeDkzcldMYnR3QW4wQTNYZmw0bTNac2ItQ3BsdjFaMldkS2FCSGQ4NkFPeDZrUVFFUQ?oc=5",
-      "summary": "“우리가 찐댄” 아시아나 비하 논란…대한항공 땅콩회항 소환한 박창진에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "내가 부은 청약통장이 나랏빚?···지난해 정부 부채 GDP 대비 53.3% 역대 최고",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96elRma00zd2FxeWZFcUpHeWVaWnBCYWxzNUxIV1A5b001elhWdU52eFJkeG9TZTFpelVaVVhUS2Yxdi1QWDgyckVPc09fQ1ZiSXNiWms2S0JPZ9IBX0FVX3lxTFBoM01MNk03VEs5bVcwaXQ5NmxfVmMtQjNhbVk4Z1JCUC1lTlFKU1dtNUdJLWR4WTY1UHg1b2JMWVBLbW9SWjBubkxJY0JkZFZpT2NNOXNIWkM3NXFpd2tr?oc=5",
-      "summary": "내가 부은 청약통장이 나랏빚?···지난해 정부 부채 GDP 대비 53.3% 역대 최고에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "현대차그룹, 새만금 AI 데이터센터에 10조 투입…내년 3월 첫 삽",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByeUJxWm9TSjJ0MS0wQ0lKY095TjZsbWVVTDJldUFhd25QbmVQMVQ3bGdVZWdCS3VMUXUtOVZuN1NrNEpNSW1MelNaZ29mYXl2dWR1WXo3Z2dzQQ?oc=5",
-      "summary": "현대차그룹, 새만금 AI 데이터센터에 10조 투입…내년 3월 첫 삽에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "\"AI 해킹, 더 강력한 AI로 막겠다\" 내년 1월 보안 특화 AI모델 조기 투입",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TbnVndFVlVC1EUkRrckdvS3lPNHhHVzlDNU9MbnR0a21mV3lxU0lmQl9QMFBOZmNNMUdSZ1FRMmVvVkRTcl96bHBaaHZWR3o2OC02dw?oc=5",
-      "summary": "\"AI 해킹, 더 강력한 AI로 막겠다\" 내년 1월 보안 특화 AI모델 조기 투입에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "올해 도난당한 가상화폐 첫 100억달러 돌파…86%는 북한 해커 소행 추정",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNlJsczU5V0FoZFpWY0I0TWd4al9pbjVCTjdGS0VHNkdZLVhnbmU0MDdSVUJJdlBNOWxwdG5NWTJwNlM5TnFPS0l4UG5ON0UyNm0wTHBtdi1UTkpQZ3V2ZWk0WllvR0labHJSbWxXanB2dmNoSC15NWp5c1hOMko1RnRqOA?oc=5",
+      "summary": "올해 도난당한 가상화폐 첫 100억달러 돌파…86%는 북한 해커 소행 추정에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 10:00 KST",
+  "updated_at": "2026-12-19 22:39 KST",
   "indices": {
     "summary": [
       {
@@ -16275,9 +16275,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,344.02 원",
-        "change": 5.22,
-        "change_str": "+5.22원"
+        "value": "1,347.00 원",
+        "change": 8.2,
+        "change_str": "+8.20원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16556,7 +16556,7 @@
         },
         {
           "time": "2026-12-19",
-          "value": 1344.02
+          "value": 1347.0
         }
       ],
       "미국채 10년물 금리": [
@@ -17087,29 +17087,9 @@
   },
   "news": [
     {
-      "title": "이 대통령, 한국은행 반발에 \"지방 이전 협조하길 바라\"",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFNlhMaGFlS2JVMWdhNm5CUHp0allfVUxCZ0FMMTU1TTM3anlrUFNjM0RjZFVNT2lhY3Jpc3dXRU9jY3lUUElvcWZ4TkJZSWJVNEplQW1QaW1jaW9NZWMyTVRLTEZqUExTQW5QbV9yakNpYW1VUnBZanFB0gF6QVVfeXFMUFRWZ0xONk53VVdsV29SM2hoZ1dTLTV5U2hQOGFKc29xR0hiN0ZzUUhVMFVUSG9Ybmp3UkpIRGE3cVp2YlNTNk9XNHJuTG44SkhJd0ZQQV9YN1VlbDFOT3RoenZSaFlQeU9wN2I5YzY4TnNUVjVpLXlyUFE?oc=5",
-      "summary": "이 대통령, 한국은행 반발에 \"지방 이전 협조하길 바라\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "백악관, 정상회담 30분 앞 “한국, 알래스카 LNG에 500억달러 투자”",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3TnVVQUs4anR4b0JMZ3VPV0hEWXdwV1dsRklxYlNZX3B3b1dwWjBIMnFBTjl2bDM3V2VZb1lIUFBQSHNZbG9sQ3RKQUpFQTJ6TlBzRzVmWkpKTkFFZmJJRWRvN2hWQjZIT1hJRFExdw?oc=5",
-      "summary": "백악관, 정상회담 30분 앞 “한국, 알래스카 LNG에 500억달러 투자”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "서울·경기 일부 토허구역 재지정…초강력 규제 6개월 더",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05QUdjeGhjOHJHQ0I5R3hHYUlsTkxKVk11alFDYnNiWVpJd2FqeHRZWWluaTIzQnBfMnpiTnRoUU9UV3FJQ3RDZEpMQnJ2X1NFYjdjZUdGYTZNTkx4ckR3Z3o4NkN4Zw?oc=5",
-      "summary": "서울·경기 일부 토허구역 재지정…초강력 규제 6개월 더에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "공공부문 부채 2000조 육박…작년 부채 GDP 대비 70% 넘어",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UQllrcGtZRGRWR1E5YWZpMVBHQS1VMG04aW81WFVtY2hZN2JFdjVVeUF1SEZCSGdTc2p2VXNIQzhjbFNDbEZveTZuMEZ6dnR2QjRiNGFQTnVOQQ?oc=5",
-      "summary": "공공부문 부채 2000조 육박…작년 부채 GDP 대비 70% 넘어에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "美, ’젠슨황 내연녀 회사’ 메가스피드 인도네시아 법인 블랙리스트 추가",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IYmlSU0c1dG40OHZYN0pLRzRkQnJ3NzZFMzhxY2F0WmRiOWxjQThocGZlZll5c2FZUU5CWHpycUozaGpacVhGUGNVRTgtb3ZqQzdQUElKX3pndk5FNGtlYkdFUVBHTXM?oc=5",
-      "summary": "美, ’젠슨황 내연녀 회사’ 메가스피드 인도네시아 법인 블랙리스트 추가에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "한국은행 노조 \"대통령이 SNS로 지방 이전 발표한 것인가\"",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6dnBnNXBQb1dxYXVUeFRoTVNhU0ZIRHNHczBxdjkzeTNpYk5Td0ZuZkswenZXUFF3VTVJLU5zdjc2VGVac2loUk1henJ3R1VBMmRVMWpxNlRocnBmeGgydC1ZWTh4NWk4cVZ2ZktYWHRCaVRIelHSAXZBVV95cUxOSjc1Q2JzMzN5SFgzTGNZNU9mcTQxT2ZRd1JCd1JZOHo2R0hCdjVsN28tdW82djlERmZyeGVkRmFFR2xuTzBjenlZdFd2RUhnQ3JUamludHhZdUN6dWNsV3Nfb3JUQlpPbG9GTmtCSjdiWW5TbWtn?oc=5",
+      "summary": "한국은행 노조 \"대통령이 SNS로 지방 이전 발표한 것인가\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
       "title": "[뉴욕마켓워치] 산타랠리로 기우는 월가…주식·달러↑채권↓",
@@ -17117,24 +17097,44 @@
       "summary": "[뉴욕마켓워치] 산타랠리로 기우는 월가…주식·달러↑채권↓에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "해킹 폭증에 국가 사이버 보안체계 개편...\"AI로 AI 방어\"",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LOG9rQlFnLVJtbGFjQ1JlbV84TTFObWxfT0VwTmN6dDJDbmllNGNBT0FwajhJTkJvYzBjek40TEVmbUxtRGs5MGpwZ1JlV2RvT0NCQXBOVm9STnFEeEE?oc=5",
-      "summary": "해킹 폭증에 국가 사이버 보안체계 개편...\"AI로 AI 방어\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16U2JRVHh3a2czcWZlT0RUbGZTeEZEQU9VdEhsVk0tUURuM3c1Q0JIR1hnR2pMYzRMVDUtbFFJQ2VibWpNWFBRLXU0a2dEdXhMRXc?oc=5",
+      "summary": "호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JYWVOUzY1OXZ1Vk1PYUludzdWa2FKQ2tmYURSLUtGc0dZMkcxTncwclFRV1BQaDJUZ1dRSHFOYmVyd0FOVVAyODNSS2gyUkNwWnIzNWctQzRDdTTSAWBBVV95cUxQMXlHbU1Wcjh2WWphZ01iamdFbDhLdlZ2NjZnSWpjTS1MeXg1YTAtWFpvOVQ0NEFhTXF6YzdLcFhMN21ZaFYtWVlZeWdZZ2JtNXlxd2ltRndoYTUwSVZVdUw?oc=5",
-      "summary": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "후쿠시마 원전 폭발 40분 전 극적 이륙···“정말 감사했습니다” HL 안양, 아시아나에 특별한 작별 인사",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMSklBNFN2dHhhSGdrMjBReE91X19McnlBRndiaUlxNnpkay1yNm0zREhKbkN1WmVmcFEyeWRvU1NCeDFRNVlOTWFiaVNmWm1NS0FnaTE3RlVTZ9IBX0FVX3lxTFBYNWtFTkxMX3NmSU1MNEFnNWpWUmdsNkJLc1J1R0RhT3FzamNYUFBYOG13a0tEN3lFQ2VoOWZmOEh1X1ktNVF2UzJibFdoNFMzakI1TjV3S2hTQUZNWi1J?oc=5",
+      "summary": "후쿠시마 원전 폭발 40분 전 극적 이륙···“정말 감사했습니다” HL 안양, 아시아나에 특별한 작별 인사에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "비상경영 '농슬라' 대동, 회생절차 개시 신청...536억 유상증자 철회",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bay1pTkNFd2FSOUxDTndzVXNsa0wtMURiUW1rb2RtS0hoQjFyekpxZFBTV1lGOVd0cWMxUVdzRDI5ak9remFOMlc3TVBQR1Z0YVV5Sko4b21hQ21IWUZPVzlyU19tWFNvd2fSAW9BVV95cUxPVjFoWWtzUkJVOERnek5sV3pnbTJ6bFRpZlpGRmN1UnZOOS10cDM4b3g5Sjd6VHp3SkZ0aS1NT21FdFI1Y1hGM2lybmtpclFUM2xOblg5V2xTVS1PUm9tYTMyX0czc0NjbW9PSTJlWFE?oc=5",
-      "summary": "비상경영 '농슬라' 대동, 회생절차 개시 신청...536억 유상증자 철회에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "트럼프 \"러트닉·베선트, 엔비디아 칩 대중 수출 규제 이견 해소\"",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OX1EtUWREcHEzLUJBRUNxNEtuZ1EzYjR5VWtfUUtpVVFraU1ubVZXYS1QREpVOEVzWXhCeE1samI4VzFMOVBoekxSY0ZrS1o2bDBhQU52MmVqTDllRTFqNDh3VWRENXp60gFuQVVfeXFMTnpqOHFYZWFPSE9nd0t6Ui12Y01KZUFaUFFOektpVFZQTEx6QnBhcTVvOG12eGRRckFHXzFrS3hEbTlsbTRkVXJRaHJWNnFQNDVWVG0zNjhJbk1zT1Q5VmZMZ3pSU0pVV3hTd1lKM2c?oc=5",
+      "summary": "트럼프 \"러트닉·베선트, 엔비디아 칩 대중 수출 규제 이견 해소\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "올해 도난당한 가상화폐 첫 100억달러 돌파…86%는 북한 해커 소행 추정",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNlJsczU5V0FoZFpWY0I0TWd4al9pbjVCTjdGS0VHNkdZLVhnbmU0MDdSVUJJdlBNOWxwdG5NWTJwNlM5TnFPS0l4UG5ON0UyNm0wTHBtdi1UTkpQZ3V2ZWk0WllvR0labHJSbWxXanB2dmNoSC15NWp5c1hOMko1RnRqOA?oc=5",
-      "summary": "올해 도난당한 가상화폐 첫 100억달러 돌파…86%는 북한 해커 소행 추정에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "백악관, 정상회담 30분 앞 “한국, 알래스카 LNG에 500억달러 투자”",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3TnVVQUs4anR4b0JMZ3VPV0hEWXdwV1dsRklxYlNZX3B3b1dwWjBIMnFBTjl2bDM3V2VZb1lIUFBQSHNZbG9sQ3RKQUpFQTJ6TlBzRzVmWkpKTkFFZmJJRWRvN2hWQjZIT1hJRFExdw?oc=5",
+      "summary": "백악관, 정상회담 30분 앞 “한국, 알래스카 LNG에 500억달러 투자”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "오답 논란 속 하루 203만명 찾은 '모두의 AI'…무엇으로 평가해야 하나",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTlFfdTYwcXFlRi0wTTdYMUZvNXAwNFlab1VXX2pQSnhlUlo5cnpNUFlLUnRTb0NUOUZFMEFHN1IyZjZ0Mm1sSUM5bUVwU3d0TjY4QUlSODBJZF9IVG91bWY2a1dtUVU3NWZzTFRDamFiRTVrRHJ1WmVYNUI5bXEteg?oc=5",
+      "summary": "오답 논란 속 하루 203만명 찾은 '모두의 AI'…무엇으로 평가해야 하나에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "토허제 6개월 연장에… “전셋값 올라 집값 하락 제동 걸릴 수도”",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOWZVcmxRZHhMUUE5cUxfcEM0VVN2SU1Tczd5dk9UMEpyc1VVU1haa1g1ZkFvLW9ralNya3NOa1p1S3ZBOWlEMXpMcnlvWDhXU2dHQlJrbTBaNDcyQTBKaFV2TDgxenRuZDRpS1dPRTNaNEkwRk5lZlFQU3FnVVY0akt2X1FfSXlLLTlPbmxKTHlacWxBYTk3d9IBrAFBVV95cUxPdmlYaHhUSVJyUWgycXBtRnhVTGJ3cDdVMmgxcUs1V1NPQmFtUjgzb2plcU1zZjRxNmRDVWFSZXhmV1dqa09TY2t4bS1OMlo0RjF6OEJrb1hFRnJaT29sMThlUWttRlo3Zzc5SlNGel9KcnlEbF9qYWRGZlEzQUVkNTlROUgxeU52ajRlNXlqWXoxUVo1T2hGN2tLdVd4bG5UOTVHLXFaZXhXY19O?oc=5",
+      "summary": "토허제 6개월 연장에… “전셋값 올라 집값 하락 제동 걸릴 수도”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "북한, 바이낸스 8.5조원 해킹 위해 가짜 회사 설립",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jamhGVjlYbktqYmhpM0FldWNXX0psQy1nTVFuaFhJUUx4OVhGdXYwaUVnSnJyUDFSUXhZT0w2ZkV5b29XSHpWa1ZqQmtNS3VWUEE4a1dKZTNlY0U?oc=5",
+      "summary": "북한, 바이낸스 8.5조원 해킹 위해 가짜 회사 설립에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "\"목 베이는지도 모르고 없어질 것\"...녹십자MS, 퇴사조건 육휴",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UUFBOaHpJdzAyOG1vSlN1bGc3QWtLd3RyVEJPSEFMZTR3QzRlNDRPR2ZGOU5SQ3l4bzViQ0k5WGNybk4zTl9sM2xBYnFGc2NTN0NpSmFlM0N5TDFFbHc?oc=5",
+      "summary": "\"목 베이는지도 모르고 없어질 것\"...녹십자MS, 퇴사조건 육휴에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

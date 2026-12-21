@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 22:51 KST",
+  "updated_at": "2026-12-21 09:54 KST",
   "indices": {
     "summary": [
       {
@@ -22,9 +22,9 @@
       },
       {
         "name": "코스피",
-        "price": "5,150.48",
-        "change": -3.18,
-        "change_pct": "-0.06"
+        "price": "5,171.86",
+        "change": 21.38,
+        "change_pct": "+0.42"
       }
     ],
     "candles_dict": {
@@ -15849,13 +15849,6 @@
       ],
       "코스피": [
         {
-          "time": "2026-09-22",
-          "open": 7161.61,
-          "high": 7171.44,
-          "low": 6986.27,
-          "close": 7017.91
-        },
-        {
           "time": "2026-09-23",
           "open": 7153.99,
           "high": 7153.99,
@@ -16267,6 +16260,13 @@
           "high": 5236.44,
           "low": 5113.76,
           "close": 5150.48
+        },
+        {
+          "time": "2026-12-21",
+          "open": 5212.94,
+          "high": 5220.3,
+          "low": 5169.95,
+          "close": 5171.86
         }
       ]
     }
@@ -16275,9 +16275,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,347.00 원",
-        "change": 8.2,
-        "change_str": "+8.20원"
+        "value": "1,338.68 원",
+        "change": -0.12,
+        "change_str": "-0.12원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16555,8 +16555,8 @@
           "value": 1338.8
         },
         {
-          "time": "2026-12-20",
-          "value": 1347.0
+          "time": "2026-12-21",
+          "value": 1338.68
         }
       ],
       "미국채 10년물 금리": [
@@ -17087,54 +17087,54 @@
   },
   "news": [
     {
+      "title": "공공기관 지방 이전과 엔비디아 AI칩 수출통제까지 이시각 주요뉴스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sUm5aOW1ucDJJbkhSNUZlb1NKSFBwWTk2YUFIMUh0M3J5MDkyMVhtUDlWNG0tSzJXemtiMTBsQS1JUEM0OXZVcDFIYlMtTnJYWWZHajh5QWN1dnM0WC1rcG1LYUhyWnk1NzZla1ZmX3PSAXRBVV95cUxOMExFOUdUXzRVem5QVE9KU01NZFMxUEVVSkdNTW9kOUZKUnc2X3VFM1YwaV9yQmZtQWhJQmhJLXRWWU5KX3BNcVBqbmlpamVrZ0kwSE9EMmsyVm1BV3FYNWR2SXotVS1Cd0V0NXY0eF9LQUFEcg?oc=5",
+      "summary": "공공기관 지방 이전과 엔비디아 AI칩 수출통제까지 이시각 주요뉴스에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
       "title": "이 대통령, ‘청와대 세종 안가나’ SNS 글에 “임기 내 옮길 것”",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyNEh6ZWwzbTBYNzJiS1FzY3MyeFl6Z1FNMndGRHdzM29kdjhzdTJFSENGdzdfcXpPZDhsamFCY3FBMk1KYkJZelB6cnJZX2NMbjQxQWpsTkR1RFdxYi1rYVozS0ZCU1F6bGc?oc=5",
       "summary": "이 대통령, ‘청와대 세종 안가나’ SNS 글에 “임기 내 옮길 것”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "당정, 정년연장 대책 논의…청년 일자리·비정규직 등 지원 방안도 마련",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXQzFBVlFFODljdVFidGp2eGtyQ3FJcnNxOU9VSmdjQmVFbzlZLUJwWVczdDdiTzAzQVlqWERXV3ZTODRKX2Rid2dEMWhSa294eEpkZUNQOW9ZZnJtYm5rdEpB?oc=5",
-      "summary": "당정, 정년연장 대책 논의…청년 일자리·비정규직 등 지원 방안도 마련에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "당정 \"정년연장 상생책 마련…공공기관 이전, 충분히 의견 청취\"(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrVDJBR21yS09LMElTLVg5OG1nN2REYnA3U3lMMXhfSWwwanlqemhXeVlKTXI5TmMtaTZFRzEwMEJvUWNMaThqYXdteGVObXFFY295a2pWc29jejTSAWBBVV95cUxQWi1teXg1UF9WVURkVk5XV05RQ2R4QW9xSkNzQXBfYTFmQV9DTmVIYjhlVjVEZUk4QmhkNHVzYjJOaTNHemRDUDRIQmtIbG1HNHFrUmdJTDVEN0llWjNZM00?oc=5",
+      "summary": "당정 \"정년연장 상생책 마련…공공기관 이전, 충분히 의견 청취\"(종합)에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "[뉴욕채권-주간] '수요 과열' 우려하는 연준…근원 물가 꿈틀댈까",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tUHF6V1I2UVY0UnJ1a05vUEZZWS1YSHRGUnZJV29tRFk5Tm04ZHMwcV9LTnAyMElQMFdHNkxlNkI0SktyQUJ6S2g0cXQ5ZU50TVhVUE9JLXB2Ry0xbkZHUWVVYVdlNHF6QldaaWZ6Zkk?oc=5",
-      "summary": "[뉴욕채권-주간] '수요 과열' 우려하는 연준…근원 물가 꿈틀댈까에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "12월 1∼20일 수출 789억＄...올해 수출액 1조 천3백억＄ 돌파",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40RWxBdFBORnNZc3dHc2lUc29mTVp2dmF0M3Y1WTRKMlVIMWpjVlY4bF9NYjlnMjBvdHZUM2p5aXVsYl9XbmN4bk5oX25RWWQ0ZXVWazJ3VU1YR3VGOUE?oc=5",
+      "summary": "12월 1∼20일 수출 789억＄...올해 수출액 1조 천3백억＄ 돌파에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "토허제 연장, 집값 반등 막겠지만...\"전세난 어쩌나\" 세입자 부담 커진다",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxOWNDY2dwMjNrNm12X3ZEUElCMlVLT1F0Z3ktQVVPalRPaERDVENNVzRGZmQ4cVByRUR1V21ZZmxKZFpPVzEyMndtQktLb2FoSGdqSWtpdFdENmNocXFmNDlMOUZ4TFdhN1HSAW9BVV95cUxQWFdLeFhTc3M0SmpMZGR1aEVnckJlN2tWY0o3MVZCZzJxdEN0bnVWamNFbG1XUS0ya0dPR2hoMWFiby1DTTVaNFJ3UnRhUlJmVFhxTGN4cjJiT0RBa0NrNVk0LWdRN1REc1ptbHFHWWM?oc=5",
-      "summary": "토허제 연장, 집값 반등 막겠지만...\"전세난 어쩌나\" 세입자 부담 커진다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "코스피, 1%대 상승 출발‥'산타 랠리' 이어갈까",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Wa2dXUkY3bEhBZGdtVjlOVTkwR1NiUFJiaGZQOUd4cUItX1Y5QVlCUE9XV3V0RENkTTZpM21mcGwwRG5RU2locUxpTHdFVGh0d29QU0gyaWw5NUstMFJMamhTYVRYQjlWcEtyTklxbWVKVjVDR1HSAXZBVV95cUxOdkRWenh4QUtpYUFwRTRSTVJwUmJkX2p4aXlvUm54YkU3V2d4clVjUmRHbWFEbjZ0cmY4VVhVM1ZiWmtnTVpQTldKQXRzOWM1NXpmQzRCajZ3bnBFZkNKRXJYVHFva2VxSVdGcVJPa1dhUG05TGxR?oc=5",
+      "summary": "코스피, 1%대 상승 출발‥'산타 랠리' 이어갈까에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "[단독] 5년 고정금리 끝나자…이자 못 버티는 영끌족 ‘매도 러시’",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Ea0FWUllobE9fQ2laWFZBcnVYanY0SkEzVmtBeDgyUXQzQ0VxZS1aRzJBQ2RSalpwRkJMcGd3TDVzVGcwRU5SX0hfQmVsTzlFUWpZcC1qckw?oc=5",
-      "summary": "[단독] 5년 고정금리 끝나자…이자 못 버티는 영끌족 ‘매도 러시’에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "내년 1분기 전기요금 동결‥연료비 조정단가 '+5원' 유지",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nMVBwcmh2bWNKUjBEdjcxX19pVXJOR3VvZVN6TGJyMVVYamtCN1ZFUkYxREd1eUlEQV9sZlZBZFRQaWtXc0MtN1FzQ081TE1UX09kNkhnc011SzZvUFBsVXZyNEMxRTJ1ZjlFNWZtdHRkdUJqZlHSAXZBVV95cUxNeHgwUHk4YnFHREpmWTVpMEJaUkdmWVBxVVpuMHY3dllmWElKZWNnMHpTLWd3VXBaR2p5ckRYT2FDRUlyZklOUmlzVEZjQVRvdVZyS2Q1OHZDS3BoaXg2ZzNhQ3NmYWRLZWdmaGNDUWMtb2Y5Sm5R?oc=5",
+      "summary": "내년 1분기 전기요금 동결‥연료비 조정단가 '+5원' 유지에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "외인 5.7조 던져도 버틴 코스피…개미 반도체 팔고 로봇주에 베팅 [한경우의 돈 되는 데이터]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80S0lhXzQ3VnBpdVRnRzhpdm1TLVVUclNUWndmMGxaM1BoSFVDTkxhVGVFTjZZWFl2QUxyWDBLMFhCaENGU3pyYkFvOE5HSTFIRzJiVkt0eWtpQQ?oc=5",
-      "summary": "외인 5.7조 던져도 버틴 코스피…개미 반도체 팔고 로봇주에 베팅 [한경우의 돈 되는 데이터]에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "\"2028년까지 메모리 공급 부족 지속…삼전닉스 최선호주\"-KB",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iU0ViQ1VjYk0zOF8xcWRJNTRVYkFFX3NrNDBXRlhmaGZxelgxU1pJT1ZzZHpOUVZPbU1Dc1dYX1pxcDNuM0lwNGlhQVpVQ2FvdWpDU1NRci1oZw?oc=5",
+      "summary": "\"2028년까지 메모리 공급 부족 지속…삼전닉스 최선호주\"-KB에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "“반도체 잘 팔아 죄송합니다?”···대미투자 집행에도 무역수지 압박나선 미국",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjOFRiWDF1UDZIbEwzTzZBSFRocnR3ZVZvTTFNQlhSRDJkZlY2OEpxODJ1Um5XSm5hb2J3WmtUc2hvWTk0ZnZYeTNKSnk5V2RYOGRxRDhxWElDZ9IBX0FVX3lxTFBtc1FpcGI1VGdmRjUtYVVVOWQ2T3JONWdvbzA4ME5jc1pma1hpUXlaUkhadlJyMkphY19QNEZ0ZXZUdG1lRENaTGNBb1ZnbnVYNzVpZ1BDUFJaSzdWWjZJ?oc=5",
-      "summary": "“반도체 잘 팔아 죄송합니다?”···대미투자 집행에도 무역수지 압박나선 미국에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "美 상원, NDAA 부결 속 '반도체 수출통제 패키지' 만장일치 단독 통과",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1cnM0WTlpWnBMQWExUE16VEx5RVdhQUM3Tk05bERfeVJVZEM4Q1ZsVGhOR2F3M1VqaUgzaDJEcHU5U1NkSFVGX0Q1OGVUdw?oc=5",
+      "summary": "美 상원, NDAA 부결 속 '반도체 수출통제 패키지' 만장일치 단독 통과에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "'배당은 받고·양도세는 회피' 28일까지…개미 '매매 시계' 째깍",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tdTJPZXRjN2tvbFVTOU9jQVRyVFhyaVhrZHpRbGNNTi1zZ3BFVmRod0IySm55Q0xPVmQxV0pScjBJVXY5S1VMVTNaYlpOV0F4ZHFHcGthemtpYTJJRGdn?oc=5",
-      "summary": "'배당은 받고·양도세는 회피' 28일까지…개미 '매매 시계' 째깍에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "적자 수족관에 46평 벌꿀오소리 전시장... 한화 김동선 신사업에 계열사 총동원",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc2luTjFNckJxUmd5ZEFFRnVzRXlsUFZXTTA4YTF3eHVxeE5lSFhjVHVJZERGQTRlV2o3WUdIRnlSblNtcGthWEZqaVc5MzcwbHJ6ekpud1ppd1pBY3hFTkY2RENfc3M5QzhqeWVnTVlLdUZmRDJINWt3ZmRQX0t1NGZCMjZPd9IBmgFBVV95cUxOb0RZTUNmaTlyaWJDVm1jbko1UWE1SmRTMGpIQnY3Q1VGRy16c0FrenFEUEQxajJtQUxsS2MwTTJSNlEyRG9iYy04UnA5eUdvdm5VNWpmTFNXcEVnUU41Zl83SWQweHFvUmtHS1A4dFpDdlF3anJyZ3VveVNOUVEyWlpia0loZ0tpcUtjdzliM3hkczdhSVhKVWxn?oc=5",
+      "summary": "적자 수족관에 46평 벌꿀오소리 전시장... 한화 김동선 신사업에 계열사 총동원에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "엔비디아 이사회 \"젠슨 황 복귀 불가피했다.…베선트 접촉 첫 인정\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5USzRWREE3Z05mM0FxaFotSzBic2V5UmtJbExqSlQtT19WTUlLOVM3ZkFHeHFkR2t4LWdCaFZzYVR6VEhVbE16RTBySVc2X0NVX20wVXk0VXJjY1VySEl3S3ZCa3V2WFVvaTdKUkM0U1U?oc=5",
-      "summary": "엔비디아 이사회 \"젠슨 황 복귀 불가피했다.…베선트 접촉 첫 인정\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "美, AI칩 빼돌린 43곳 제재…대만·일본에 한국 기업도 포함",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoOVhJSFN3a05oaW5va1Q3ZTJMXzBKTDZEdTkwaGFjc3A3TXVMQTdlU1A5dWFGQlFMcGFSU2l4R1VCeWp5YTdNdWFwUTU1SWVQNHkxSktzOEx6YndqakxmcGVkMkRBMVdYRGppb2FLSHNwelU?oc=5",
-      "summary": "美, AI칩 빼돌린 43곳 제재…대만·일본에 한국 기업도 포함에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "보안 점검용 '아르텍스', 전세계 AI 해킹 주무기로",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XTmVZdk9YVVZSVlB2YVg2Qk9fX1Z1aGVFQVBxMU1yaGl5T3o4TzlLWi1XSUt1ZUt6V1hyN0VKMlZkclFFLTluUDZVMEpDYmQ4QW1NMV9hZWJaWUJncjBLbXI3anVmM1RKanc?oc=5",
+      "summary": "보안 점검용 '아르텍스', 전세계 AI 해킹 주무기로에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

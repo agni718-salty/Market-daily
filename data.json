@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-23 10:57 KST",
+  "updated_at": "2026-12-24 00:16 KST",
   "indices": {
     "summary": [
       {
         "name": "S&P 500",
-        "price": "7,318.07",
-        "change": -31.09,
-        "change_pct": "-0.42"
+        "price": "7,329.38",
+        "change": -19.78,
+        "change_pct": "-0.27"
       },
       {
         "name": "나스닥",
-        "price": "24,745.98",
-        "change": -271.3,
-        "change_pct": "-1.08"
+        "price": "24,827.53",
+        "change": -189.75,
+        "change_pct": "-0.76"
       },
       {
         "name": "다우 존스",
-        "price": "49,781.23",
-        "change": -18.6,
-        "change_pct": "-0.04"
+        "price": "49,879.87",
+        "change": 80.04,
+        "change_pct": "+0.16"
       },
       {
         "name": "코스피",
-        "price": "5,220.62",
-        "change": 47.21,
-        "change_pct": "+0.91"
+        "price": "5,223.44",
+        "change": 50.03,
+        "change_pct": "+0.97"
       }
     ],
     "candles_dict": {
@@ -5280,11 +5280,11 @@
           "close": 7349.16
         },
         {
-          "time": "2026-12-22",
-          "open": 7313.68,
-          "high": 7322.54,
-          "low": 7277.36,
-          "close": 7318.07
+          "time": "2026-12-23",
+          "open": 7316.93,
+          "high": 7347.93,
+          "low": 7301.82,
+          "close": 7329.38
         }
       ],
       "나스닥": [
@@ -10539,11 +10539,11 @@
           "close": 25017.28
         },
         {
-          "time": "2026-12-22",
-          "open": 24737.41,
-          "high": 24793.6,
-          "low": 24559.45,
-          "close": 24745.98
+          "time": "2026-12-23",
+          "open": 24721.83,
+          "high": 24899.41,
+          "low": 24659.3,
+          "close": 24827.53
         }
       ],
       "다우 존스": [
@@ -15798,11 +15798,11 @@
           "close": 49799.83
         },
         {
-          "time": "2026-12-22",
-          "open": 49787.29,
-          "high": 49907.04,
-          "low": 49585.4,
-          "close": 49781.23
+          "time": "2026-12-23",
+          "open": 49840.13,
+          "high": 49997.87,
+          "low": 49835.53,
+          "close": 49879.87
         }
       ],
       "코스피": [
@@ -16223,8 +16223,8 @@
           "time": "2026-12-23",
           "open": 5200.64,
           "high": 5312.77,
-          "low": 5196.04,
-          "close": 5220.62
+          "low": 5177.49,
+          "close": 5223.44
         }
       ]
     }
@@ -16233,21 +16233,21 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,336.92 원",
-        "change": 5.41,
-        "change_str": "+5.41원"
+        "value": "1,339.63 원",
+        "change": 8.12,
+        "change_str": "+8.12원"
       },
       {
         "name": "미국채 10년물 금리",
-        "value": "5.01 %",
-        "change": 0.0,
-        "change_str": "+0.00%"
+        "value": "5.04 %",
+        "change": 0.03,
+        "change_str": "+0.03%"
       },
       {
         "name": "미국채 30년물 금리",
-        "value": "5.41 %",
-        "change": 0.01,
-        "change_str": "+0.01%"
+        "value": "5.43 %",
+        "change": 0.03,
+        "change_str": "+0.03%"
       }
     ],
     "series_dict": {
@@ -16514,14 +16514,10 @@
         },
         {
           "time": "2026-12-23",
-          "value": 1336.92
+          "value": 1339.63
         }
       ],
       "미국채 10년물 금리": [
-        {
-          "time": "2026-09-22",
-          "value": 4.97
-        },
         {
           "time": "2026-09-23",
           "value": 5.11
@@ -16775,15 +16771,11 @@
           "value": 5.01
         },
         {
-          "time": "2026-12-22",
-          "value": 5.01
+          "time": "2026-12-23",
+          "value": 5.04
         }
       ],
       "미국채 30년물 금리": [
-        {
-          "time": "2026-09-22",
-          "value": 5.3
-        },
         {
           "time": "2026-09-23",
           "value": 5.4
@@ -17037,64 +17029,13 @@
           "value": 5.4
         },
         {
-          "time": "2026-12-22",
-          "value": 5.41
+          "time": "2026-12-23",
+          "value": 5.43
         }
       ]
     }
   },
-  "news": [
-    {
-      "title": "[속보] 한국은행·예금보험공사 등 금융기관 5곳 세종 이전",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FUDFPNXVNS0NzbXpwdlVldlkySUdRY0hGcUVsUmtoc0pBaGpoTV9sWTU1SHNlZkJickZnQ2R5aFYySi1ucEhvWEEyR3MycTJua0lnMndremE5UmdWams2YlZPN3prUWhKemlzU1owVjlqMWdENG5tMC1R0gF6QVVfeXFMTlNvNGVXNUNDQllrVlYxRWMwNDRBY3lyRkRYSzhRRVZXNVZMMHVWNlFXNW9URkhmRFh1dGVNWlAwZmdiNkNiVm9BMWRPX0dGTlBGY0hOWmUxTFUzeWtwcS1xcVh3bDdweTQ4NWplcXlvLUUwcVRuSks3ZHc?oc=5",
-      "summary": "[속보] 한국은행·예금보험공사 등 금융기관 5곳 세종 이전에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변...코스피 2% 반등",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbjVFRkZQYTFncnlKaHRBcXRfUmUwTjhaOW9sT19haDRrNWg5ekdJWE8yRmZmNmYza0I1bkt4TGhHRlVWdnlrLV9VOGdYLUsySnkyMkdaV3V6aFhsMG9OVjgtMTRRczZz0gFuQVVfeXFMUHZic3dKN0lzU3NsWk9QQnF0YzBzcFhSTUd2NlVKaWVnUEJfcWFrcnJoeHJpdENkWUpzc1ppY0pYR2ZfblNmMkFaQTdMcDlJdXVxLVJRR0NOdUl1OVgzU0pONUFGeHhhWjdMMHpPRUE?oc=5",
-      "summary": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변...코스피 2% 반등에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "미국의 반도체 수출규제에 일본 장비업계 촉각…실적 악화 우려",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TWmQtaGtrejViYW4zRzRtQWYyVDdHcENzcGo5QjY1alNEYV9NdURhZVQydkJzOFNEX2RDaE42RjNNVHRoejh5aVZnQ1pwTHpyNk9Ed2xsS1p2YWs?oc=5",
-      "summary": "미국의 반도체 수출규제에 일본 장비업계 촉각…실적 악화 우려에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "“하이닉스 떨어지는 날엔 주식 보기 싫다”…삼전 주주도 맥 빠지는 이유는",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1adTJIZW5qaEhzcGhRbTUyNDA4VlNXekJhSHo4SDZaeGFTOFdfNHZMTlN0N0laQlNWZjJEdzBJQ1BsZDVLYnpJa3RJcVJ5cFVZUHc?oc=5",
-      "summary": "“하이닉스 떨어지는 날엔 주식 보기 싫다”…삼전 주주도 맥 빠지는 이유는에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "스페이스X 로켓 1·2단 전부회수 첫 성공…완전재사용 길 열었다",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZblViOEhLSGI1UmFRRFBOcldzeVViN1ZnRUNUaTRZRlJZM2V6UFpuVWZfRF9BQm15YW1qZTdTUmJmUGo4Z0E5V0taU1g3MUp1bnBPRjJpaXYzUjDSAWBBVV95cUxOT2tCNDRaWE00elNTSmhoUVF0TFlubFhwYlZKLVNxcXBVbmE3NDg2MHAtS0RHdWRaSGY0Tk8tN1BYb08wQVlmczd3c0V6dzJUR3duY0JvVkdKT0Y1cWNoanY?oc=5",
-      "summary": "스페이스X 로켓 1·2단 전부회수 첫 성공…완전재사용 길 열었다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "[이재명 경제학③] 산업 정책의 귀환…잠재성장률 3%의 승부수",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MNTZZNmxZTTFzT1N0UU5kYXhqWUpCMVNxLUxHUnJqTTFib0pvNlVhWW9oN09ZLVlWLS1KWUd2R0t1OVpkR1VUTGhCNFViUU1RbXljaHN1a1NWdzhuRE8yN1Buc2swV005Wlp1RVBWTHo?oc=5",
-      "summary": "[이재명 경제학③] 산업 정책의 귀환…잠재성장률 3%의 승부수에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "수천억 낸 특권층에만 미공개 첨단 AI 서비스… ‘AI 계급 사회’ 열린다",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPblJvc1JPM09Ga2tsdGVKUGoxbGRERmltckx2eTloaGF5cXZiV2s0Mi1UTWtIVlFiU3NNYW43Z0htNkkxZWRGMFE5S1cxT1E3eHhjMFlFUlRoREFUZW5teEpjcFZGSWVnY0h1TVlhR0hlWGphbVJKZlZ0dWNvM0Q5aUZPcw?oc=5",
-      "summary": "수천억 낸 특권층에만 미공개 첨단 AI 서비스… ‘AI 계급 사회’ 열린다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "반도체주 급락에 뉴욕증시 하락, 국제유가는 3% 급등",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wMlhvV2JvZzRjTGdoaUVrZ3R3aklzckJNdWpyS2VZZ05VVzQ1RTY3M0dabGRJNDdyWFk4Q24ta1NtMXoydUhUNi1qMWZKcHBGVEtYcUxWMWw?oc=5",
-      "summary": "반도체주 급락에 뉴욕증시 하락, 국제유가는 3% 급등에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "포스코DX, 사장 직속 AI 전담 조직 신설…대외 사업화 본격화",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZUVWTHp4WUlSbWFBcDFtZ3gtTU9vRURSTnpMbzJJQnRwX0g5b1RsSUFKSzUwSjNfbUc0MzZKbmZGd2RjbFRtSkhMMXRLSHloV0RWcWRjbVJjWjBwQjdxejRQb1dhMDkxSGF4WDdRUkxSWk5qS2tjd3BqREJlSk9NMWNuRQ?oc=5",
-      "summary": "포스코DX, 사장 직속 AI 전담 조직 신설…대외 사업화 본격화에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "고개 숙인 젠슨 황...\"AI 칩 임대 확대·임시 최고운영팀 마련\"",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUNloxRm5TR0lpaTFka0lFRlc0VU1xOEF5bVRTOXVCb0t1ZFU3X0xWNEQwd19NMEdQY1BaWFdjYzlLY1lvc2ZsVUM1a3NjX01uckVjUHZtRnRmN3J4N3ZuTHJ1cjBLRElyZWtJVHdrX3VMbUNkWkE?oc=5",
-      "summary": "고개 숙인 젠슨 황...\"AI 칩 임대 확대·임시 최고운영팀 마련\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    }
-  ],
+  "news": [],
   "schedules": [
     {
       "title": "미국 8월 생산자물가지수 (PPI)",

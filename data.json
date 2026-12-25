@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-25 00:09 KST",
+  "updated_at": "2026-12-25 11:09 KST",
   "indices": {
     "summary": [
       {
         "name": "S&P 500",
-        "price": "7,425.11",
-        "change": 46.67,
-        "change_pct": "+0.63"
+        "price": "7,430.93",
+        "change": 52.49,
+        "change_pct": "+0.71"
       },
       {
         "name": "나스닥",
-        "price": "25,219.69",
-        "change": 190.73,
-        "change_pct": "+0.76"
+        "price": "25,187.15",
+        "change": 158.19,
+        "change_pct": "+0.63"
       },
       {
         "name": "다우 존스",
-        "price": "50,434.07",
-        "change": 327.61,
-        "change_pct": "+0.65"
+        "price": "50,539.15",
+        "change": 432.69,
+        "change_pct": "+0.86"
       },
       {
         "name": "코스피",
@@ -5296,9 +5296,9 @@
         {
           "time": "2026-12-24",
           "open": 7396.35,
-          "high": 7428.22,
+          "high": 7436.59,
           "low": 7393.87,
-          "close": 7425.11
+          "close": 7430.93
         }
       ],
       "나스닥": [
@@ -10569,9 +10569,9 @@
         {
           "time": "2026-12-24",
           "open": 25111.05,
-          "high": 25231.84,
+          "high": 25258.41,
           "low": 25108.72,
-          "close": 25219.69
+          "close": 25187.15
         }
       ],
       "다우 존스": [
@@ -15842,9 +15842,9 @@
         {
           "time": "2026-12-24",
           "open": 50234.93,
-          "high": 50458.42,
+          "high": 50554.51,
           "low": 50223.47,
-          "close": 50434.07
+          "close": 50539.15
         }
       ],
       "코스피": [
@@ -16275,9 +16275,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,333.05 원",
-        "change": -3.28,
-        "change_str": "-3.28원"
+        "value": "1,333.06 원",
+        "change": -3.19,
+        "change_str": "-3.19원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16294,10 +16294,6 @@
     ],
     "series_dict": {
       "원/달러 환율": [
-        {
-          "time": "2026-09-24",
-          "value": 1362.5
-        },
         {
           "time": "2026-09-25",
           "value": 1367.36
@@ -16556,14 +16552,14 @@
         },
         {
           "time": "2026-12-24",
-          "value": 1333.05
+          "value": 1336.25
+        },
+        {
+          "time": "2026-12-25",
+          "value": 1333.06
         }
       ],
       "미국채 10년물 금리": [
-        {
-          "time": "2026-09-23",
-          "value": 5.11
-        },
         {
           "time": "2026-09-24",
           "value": 5.16
@@ -16826,10 +16822,6 @@
         }
       ],
       "미국채 30년물 금리": [
-        {
-          "time": "2026-09-23",
-          "value": 5.4
-        },
         {
           "time": "2026-09-24",
           "value": 5.46
@@ -17095,54 +17087,54 @@
   },
   "news": [
     {
-      "title": "[증시-마감] 코스피, 0.44% 상승한 5,246.43 마감…미래대응기금 호재",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zNXV6WU1PYnB4NEVRY1dxUmxhY0N5T25YTnlBWUo5ZU1ESzdfMWhRdGZaVlpqeFhueW0xenJqYmQ3cjI4dkUzUTFNZktZa0ZNdVhFX0NCZEZtMGpvWDlsYUlFREdGYVFXNThIejJYdlA?oc=5",
-      "summary": "[증시-마감] 코스피, 0.44% 상승한 5,246.43 마감…미래대응기금 호재에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "트럼프, 중국 보복 경고에도…‘대중 AI 칩 통제법’ 서명 방침",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkxVUGhROWVvT1VkSXNTeVJNWFRadndaOXN3enZidDFjLW1FZFVvNTB5SEtyQ09DWGhNN3dLTUptdnQ1Zm85SDJNSE9hVVhNU1RhdjlzV0NVM1h5VFF0UmhyR2NoTk1fYzg2YU1xVnQ1R3E1QnVDZS10cmpHQXFzMUFR?oc=5",
+      "summary": "트럼프, 중국 보복 경고에도…‘대중 AI 칩 통제법’ 서명 방침에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "농협중앙회 지방 이전 추진에 농업계 반발… “이전 계획 철회하라”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RdDRwUnpXa204N000emE5bW9PTVl2Y200UWhQMGVvMlRpWEF6VlYtT3dLRmVwUVdfcEZ5Ym1pTXdHS216a2JSck5UNkptWFdiX0JoNDhMTHNkZW8?oc=5",
-      "summary": "농협중앙회 지방 이전 추진에 농업계 반발… “이전 계획 철회하라”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "李대통령 “공공기관 이전, 개별 이해관계 넘어 국가 균형발전 동참해야”",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CeDUzeE9mYmRVUVlYMW54XzdHUTh5c2xtbldFZkN3emNNMEE5ek1CYng0bmx1UUhiNXVNWVBCVy1WQnRFS2REWENvX2Rwdw?oc=5",
+      "summary": "李대통령 “공공기관 이전, 개별 이해관계 넘어 국가 균형발전 동참해야”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "국민연금기금위, 전략적자산배분 확대 조치 종료...허용범위도 조정",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wcldnYUtyYmRMaGZhaXI2N0NFSzVSRzJhTHl4MzBUQ3IxTld3WDN5ZE84YUMydENiRVNwaUh0VWhJa29hYXZhZVVRNXRnZEJDRmxkaVhxQ0k2Skg2T3MwUGtlY3R1Q29EQTNvVEgxSjVYTTh0dGc?oc=5",
-      "summary": "국민연금기금위, 전략적자산배분 확대 조치 종료...허용범위도 조정에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "'피같은 내 노후자금'…108조 날아간 국민연금 결단 내렸다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS0dGWXVUNVRzelV4TFpyYVFBYnZJb0ZkdWFRekJwZTh3eUNCQ29WNkIzQ2dLdGUxUmUzQkRkaUp6UmdPOFI3Y2dmd0V3Y3NqaTExbmxvZlpnQQ?oc=5",
+      "summary": "'피같은 내 노후자금'…108조 날아간 국민연금 결단 내렸다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "전기차·반도체·방산에 다 쓰이는데… 中 희토류 수출 통제 검토에 韓 산업계 ‘전전긍긍’",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSHV3emtpUDlYel9nZ3ZxX01idFZSUUNrT0Y2X3J3OXZSamhGd0t4cXFvSDAzRjFQcFo4Yy1iX0FsZWZoRjdETmp6d1VTZlNmcXZhZENydTJwMnR4Z1Z2SFVOdDZLRW92eHRHTzRxcjJpVXJKTHhGTjU3LXZOMmRHSGZoY0rSAZgBQVVfeXFMUHRoNmFfWXFtYV94b2JVTWp1N05sU3FJT2IwTGJ2RlA4UXI4dUNIWDYyUDhfS0JMdlVNY25vOG83Nng5RFJ4M1F4NXBud2c1N19jWEgzbnBSU2tDT0hMZzZ2SldrNERiNWZzLVlKeS0wNVhQS05nVXo2R290SFdXSzRtZ2piVmZaYnR2ZmtzT1BMUHZwbV9tTTY?oc=5",
-      "summary": "전기차·반도체·방산에 다 쓰이는데… 中 희토류 수출 통제 검토에 韓 산업계 ‘전전긍긍’에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "[뉴욕마켓워치] 산타랠리 첫날 美中 충돌 불안감…주식↑달러↓채권 혼조",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XUjFFZ3RuRTBYemE4M2ExelMweEdiX181eHFzbTdnN1dzelVkRW1BdnJ1ODBqUDFjX2xyMmJlaWYzczY4M0l1WnFzY1Q0ZzlSMEUxRlJGdGl6MWdoU2tvLWF0Mk53b1ZqZ3hZVUZEbEg?oc=5",
+      "summary": "[뉴욕마켓워치] 산타랠리 첫날 美中 충돌 불안감…주식↑달러↓채권 혼조에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "서울 아파트값 4주 연속 하락…강남 내림세 지속",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CNlJhaVhRRE8zWUNLMFhvNjRnUzUyVHlpUHdENThfY0VQLTdKTGVsX1lhMFRyUG9YWmp2VFRXNWd2S21wOW1NODRXNjdSRWx1VFJmYjdBVHV5Ui1ROGd1QUlReFY?oc=5",
-      "summary": "서울 아파트값 4주 연속 하락…강남 내림세 지속에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wLTN2QkxQYkxVWG5MbU5fM3F4elBocE9ZQXNadVVjcjNrN0ZPNEZmZmttTkpvc0p2WVp6M1RwY05kOGxQSkU0Z21yZlBnX295R1E?oc=5",
+      "summary": "코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "‘불금에 심야 소집 갑질 논란’ 이해욱 DL 회장, 25일 만에 이사회서 사과",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5obEJsRkhoRmZrOW5GSHJQWU5GYWVjQU1HR2lyLU9SUFdMcWtxeWk4Qy1UT0ZyMkRlRWFsRFlnWEhicDl0U3ItWmtJOXhqRjA3UjctYXBnZzdoZw?oc=5",
-      "summary": "‘불금에 심야 소집 갑질 논란’ 이해욱 DL 회장, 25일 만에 이사회서 사과에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "[경제계 인사] 농협금융지주 차기 회장에 이세훈 내정 외",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZHpZYTZuOTFSYWJkVVoyNUV5VVlYR0l3SEZTVnVaMXpyVzBlRkxMSlVpeXBvdkdZS2tYQ2RsYy1tVlVXM0ttbmRuQ3FoV3pNbXdhM0pJSHZxN2Yxc3Q3MWNsNVJYaG5GcmJfVlhFU3R1MTZwOHpNNXI0cG1HekdEQmtZV3pRVXpvZm56ZjhR?oc=5",
+      "summary": "[경제계 인사] 농협금융지주 차기 회장에 이세훈 내정 외에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "소비심리 지수 석 달 연속 하락세",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UdjFEVHFNODZyZ3NlTVhEVUJ5U2hDNWJlcWloWUVYOU1nbW9xRV9lOUJDbENqQndoazNaaS1RZ0I4eUpsWDNEQllJUUVLbm9pTWRGWHRCNVAzM2g2Y0pDdlZlOWxYZTluTzloQVZmVXlwMHhlOWfSAXZBVV95cUxNeEJGX05IS3Vqa3EydUNxMEtIdnpkb3FCNEVEc093aW5qLUVpRUtLYlVyNFNZOW1yZGlWeVNZZWtVbzQ0Z25GQl9IcUxxWTFFazdBSzA3bE9FZDRMeG5KRjZEaE5URmdISFBzbUpIZnlISzJfV2Fn?oc=5",
-      "summary": "소비심리 지수 석 달 연속 하락세에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "[외환] 미중 무역 휴전 연장에 달러 약세…1,330원 중반대 거래",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ISE9tT19HT19hejNlenQzblViaXhHVG9xdWVpVDBQLV9USVBMLVZIRmUzUmRkV19oNjBDRm5XNFZjemdDaVEzM1hVX3FSOGdPbWpyeXJIY0Z4SF8zaEV6dzYxam1SY3JMRWt2WVo1TXU?oc=5",
+      "summary": "[외환] 미중 무역 휴전 연장에 달러 약세…1,330원 중반대 거래에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "대법 “최태원, 노소영에 9440억 줘야”…9년 공방 마무리",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBROU5sRkNaMVZELTJoVnBMQ1R6VWt0MjVJcVdwZzFWaThwOHk4TE9EeHZtaEVJTjJXRThuWG42TDYxak5qYXU5YzJOQnVQakhQUWdHU2dGbVR0LVhSNHA3YjhGNU13bkZieG5iUDZlNHJIZw?oc=5",
-      "summary": "대법 “최태원, 노소영에 9440억 줘야”…9년 공방 마무리에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "혁신형 제약 57개사 시대…내년 35곳 ‘생존 테스트’ 분수령",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oR1lpNWNaWjVVMmZxNkI3VklYaElzOG1ZN2FnT1BtTUNLRnNsNEtFRUlaRDN1VG5CYkVianpNTFh4WnA5ZVN0ek1WTHBzZDNt?oc=5",
+      "summary": "혁신형 제약 57개사 시대…내년 35곳 ‘생존 테스트’ 분수령에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "대웅제약 '2026년 혁신형 제약기업' 인증 획득",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtNlhTMGtWUUJ2ZlhURzhERHIxRmJDVVNEcmhBUUdKN3dWbTJLVk5Ca1ktYzVQRmhWT0RwYzJjQWZZaWpqUUtJeVNTWG5Yek9JdjF4dTd3?oc=5",
-      "summary": "대웅제약 '2026년 혁신형 제약기업' 인증 획득에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "서울 집값 3년 8개월 만에 최대 낙폭…전셋값 오름폭도 '반토막'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CQWxzTnBINkhvMXhCQmhudlc4YUhWNGxIR0Q1YVVid19Ba0FNdFNqT21zODlzeHFQSk9YRFFVVjFCdEo1WW50YzhzZ0Uzc1ZrcFpocXdrN1pXdw?oc=5",
+      "summary": "서울 집값 3년 8개월 만에 최대 낙폭…전셋값 오름폭도 '반토막'에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "유유제약 이장훈 노조위원장, 노사문화 유공 은탑산업훈장 수훈",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xak5MdGZ3dU8wQXotY1NTcExTTEpjN1haakEtamFhSTZKSEVtYWpQU0VIOTZnaVVVeXQycXoyT2xBb0F0ZzN1b2duNGI0S2hGU3paU09Rdw?oc=5",
-      "summary": "유유제약 이장훈 노조위원장, 노사문화 유공 은탑산업훈장 수훈에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "연말 배당 종목 줄었지만…삼성전자로 코스피 배당락 부담 커질까",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MbVVIenJGU1JKVFVoakVqeGNxTWFnZUlzandUX1pkel9Fd0FScFFDS3A1bTZpZ2FWSjA4amQ5YWNkZHluazE1NGtBUmNmbXpGYkIxbzBqVVN0XzJKdzBTQ01aTXFRblk?oc=5",
+      "summary": "연말 배당 종목 줄었지만…삼성전자로 코스피 배당락 부담 커질까에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

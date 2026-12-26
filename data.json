@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 00:16 KST",
+  "updated_at": "2026-12-26 11:01 KST",
   "indices": {
     "summary": [
       {
@@ -16275,9 +16275,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,342.14 원",
-        "change": 5.89,
-        "change_str": "+5.89원"
+        "value": "1,336.25 원",
+        "change": -0.08,
+        "change_str": "-0.08원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16294,10 +16294,6 @@
     ],
     "series_dict": {
       "원/달러 환율": [
-        {
-          "time": "2026-09-25",
-          "value": 1367.36
-        },
         {
           "time": "2026-09-28",
           "value": 1354.51
@@ -16553,10 +16549,6 @@
         {
           "time": "2026-12-24",
           "value": 1336.25
-        },
-        {
-          "time": "2026-12-25",
-          "value": 1342.14
         }
       ],
       "미국채 10년물 금리": [
@@ -17085,58 +17077,7 @@
       ]
     }
   },
-  "news": [
-    {
-      "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZEprbVYydmJiQTVPUlZydU9XMjlNUmItMFo2TVNkdEVRUDFJc1JyT2FKbk9ZaU0wQkJfWmtZSWZrYkhPWEw3WFpMMnVfTGt3bzF0WVNoLVlhQQ?oc=5",
-      "summary": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "트럼프 ‘대중 반도체 수출통제법’ 서명 예고…중국 “반드시 반격” 다짐",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Udkk4elF0V0RUUG1UT1FkNzRYa3Q2S3BGcE4xTWt1VmZvLVZCOWlqS2VCQ0pVWDJiQ2cySlZud2ZNYjJwUERmcldHY2ZBQTllNG1CNml4LW11aVBNZ2QyaldhSUdfbGFxYnZqRjBVOA?oc=5",
-      "summary": "트럼프 ‘대중 반도체 수출통제법’ 서명 예고…중국 “반드시 반격” 다짐에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "내년 美증시 전망 '극과 극'…격차 금융위기 이후 두번째",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DYXJGQWlPSllFQ1JKTlpRQzNfYjFmNG9yM2VKUFdNQUFoN2tRekZpanpYU0R6UmZvUS1jU29WTGlQQ3pZSmRqOXU1d3pZYzZBNFhRRFpKT1BMSVXSAWBBVV95cUxNWU9ReWpid1NvV2VSLW9rMFpsOFRFRDVnQndkS01SMEZneEViS1AwOVFCME5ubWhfNXFaazJuVmZhSEdhS3NldXdNTW1LcE9mV0NKQmFlSVZOUUIzel94M24?oc=5",
-      "summary": "내년 美증시 전망 '극과 극'…격차 금융위기 이후 두번째에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "네덜란드 “메타 AI안경 판매 중단…사생활 침해 우려”",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMdTh6TGxweTVuLVNwaUFrekxnY096YkNzaGtXLVBWUmpDTVh1R2pJT2JJbXdxUFpzdnR5ZG1PX1ZLaTNRRkxncHJCUWlCX1ZrdFZNQlFITUJBcmhFbVlJcURLU3VYZw?oc=5",
-      "summary": "네덜란드 “메타 AI안경 판매 중단…사생활 침해 우려”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "日 다카이치 '성장 승부수'…17개 전략산업에 5년간 1322조원 투자",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8taHJLYkxJa3gySEVjY0Myb3o1enlMS2xvckZsdEZIRUFFTFgzSk4tanVRdy1fWjR1dWNUd2RlQjE2cmxFOHlENzd5RTFKZ0RrNUJKNUdfWU5BLXllSWc?oc=5",
-      "summary": "日 다카이치 '성장 승부수'…17개 전략산업에 5년간 1322조원 투자에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "“빈약한 이전”…산업 연계 기관 없어",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rNTlXcDRRaXQxRkowOVQ1NDI3eGFGRlBkQms4dEhZTTU5dmJ6NFdtOThRNzJ4SFRDMjFhT2FvUm9kUVp5WnpmX3lMYXhodnU4VGFOUzRkd2FRLWs2TGZfZldlZlV6dw?oc=5",
-      "summary": "“빈약한 이전”…산업 연계 기관 없어에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "기름값 낮추란 정부 믿었는데…정유업계 “5.7조 손해보고 2조 지원받아”",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVNzhYdnViTHJXb1dYMXYtNGhpM24wZ0VhS0htalJEdG5WMDVGNDU3YTlyQlByUUVrblFnRTZDaVkyMzBkeFlkd3JtWFJXWU90aGEzQ3h3?oc=5",
-      "summary": "기름값 낮추란 정부 믿었는데…정유업계 “5.7조 손해보고 2조 지원받아”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\"",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlQWFYOTVMT05qdUJkWXVhWmlRUy1qNV9RWE9UaElyQ2RqazNFYU84UDMtZXJEbW8wcDluRUlUSWZYekU5V0swSjEzX09seTktNXhsQWg0ZFJOZ3ZseXlYUzdsOWppSlVvUnhXUUYyZktzdlpCVlHSAXZBVV95cUxOS3ppZGhvRWo0S1hvSXE0czJxMDN0UkZkSk4xM3NIakJ2S1FSYXFXM0RVNWtMU3NReFhoT3Z2WVp4czRwUE1mYmhjeS1hd0w4ZF82M1hIeXNtcm9EZEF6elV3V3Y0ZS1wakQ3b2ZsOTBJdl9kb1VB?oc=5",
-      "summary": "\"미중 무역휴전 연장, 협상 결렬될 뻔‥中 '장기 갱신' 요구\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "\"28년 장사하면서 처음\" 한숨…‘연말 특수’ 사라진 골목",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yS2tQSVpiaEZGUGdFbERENmF6c2x2MF9jTEFyenFoRHF2dVItMFFfWDgzTHVJYUhWVWJxMG11NTF1ZnBMbTlVRTB5Q3RRWXdjWks5Yw?oc=5",
-      "summary": "\"28년 장사하면서 처음\" 한숨…‘연말 특수’ 사라진 골목에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "[뉴욕마켓워치] 산타랠리 첫날 美中 충돌 불안감…주식↑달러↓채권 혼조",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XUjFFZ3RuRTBYemE4M2ExelMweEdiX181eHFzbTdnN1dzelVkRW1BdnJ1ODBqUDFjX2xyMmJlaWYzczY4M0l1WnFzY1Q0ZzlSMEUxRlJGdGl6MWdoU2tvLWF0Mk53b1ZqZ3hZVUZEbEg?oc=5",
-      "summary": "[뉴욕마켓워치] 산타랠리 첫날 美中 충돌 불안감…주식↑달러↓채권 혼조에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    }
-  ],
+  "news": [],
   "schedules": [
     {
       "title": "미국 8월 생산자물가지수 (PPI)",

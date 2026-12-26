@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 11:01 KST",
+  "updated_at": "2026-12-26 23:29 KST",
   "indices": {
     "summary": [
       {
@@ -16275,9 +16275,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,336.25 원",
-        "change": -0.08,
-        "change_str": "-0.08원"
+        "value": "1,332.78 원",
+        "change": -3.47,
+        "change_str": "-3.47원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16549,6 +16549,10 @@
         {
           "time": "2026-12-24",
           "value": 1336.25
+        },
+        {
+          "time": "2026-12-26",
+          "value": 1332.78
         }
       ],
       "미국채 10년물 금리": [
@@ -17077,7 +17081,58 @@
       ]
     }
   },
-  "news": [],
+  "news": [
+    {
+      "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kd1M1eXBBTXVEYmtxWU1FbUROM20tRjVyajBkUWZsTDR2aUxIOEdpMVhnd2l3VFFjeElJWTZkUVVrekNCV29Qekc0MjhsUQ?oc=5",
+      "summary": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLYkpNR1YtLTg0b1NyaFZFX3dRRUhGMFQyUTcxLXoxQkdtUjFOMzAyRkZCdUhoQ3Fod28xNG9WV1BCWERUaEdEajFRMFZzMUU4NkczazVIQmdPcnV2MVNfQTE3S05GRTZuMTJYRnB4RU1hRVE?oc=5",
+      "summary": "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHS2hXbGctb29zR2FEQjF2S2dkSTVJdzJOdTE1dlB3ZmM4bmNRYXV3WDJzMk11M2tfVEZnVTR2ZFhKeEFmc28yVEg0WTB1OWlVMVhDRXd5SlNLanZkYlc3ZFNWcnVPUzg5WFE?oc=5",
+      "summary": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "주유소 기름값 32주 연속 하락…서울 휘발유 1,850원대로",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XNDhrRWVkOTZzc3ljLTlLWXNRYy15WUJhcFdTemdORl9vYjdtR2ZaWjFBZU1SWGtsR0hCTkZkdGlxZndIczVIMmhlNXhsSHc0ZGhHdDhvMG85V1RDenhoN2xuRU5iMHM?oc=5",
+      "summary": "주유소 기름값 32주 연속 하락…서울 휘발유 1,850원대로에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "“빈약한 이전”…산업 연계 기관 없어",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rNTlXcDRRaXQxRkowOVQ1NDI3eGFGRlBkQms4dEhZTTU5dmJ6NFdtOThRNzJ4SFRDMjFhT2FvUm9kUVp5WnpmX3lMYXhodnU4VGFOUzRkd2FRLWs2TGZfZldlZlV6dw?oc=5",
+      "summary": "“빈약한 이전”…산업 연계 기관 없어에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "호떡·핫도그·고구마, 안 비싸진 게 없네…추운 겨울, 간식 물가는 ‘후끈’",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2V19NbHdBTTVmRWowS05IejB3ejQzUjRrN1c0Z2VzUlFna21vbVRTNkNUa19hT2JaNVVoeTdaelQ1bUM5R3UtZjFBQWNXT3NK?oc=5",
+      "summary": "호떡·핫도그·고구마, 안 비싸진 게 없네…추운 겨울, 간식 물가는 ‘후끈’에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "삼성전자 주주들 기다리는 1월…75조 '돈 보따리' 풀리나 [분석+]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFWllJa3pwRVJvd2xKMTF3N2pocFhrLXNKRjJSbVFQWElCcGdmeS1BSXFVcXRlOWdTWXhFc3VVRjg2VDZwX1l3d0I0T1F5MEFXV2hjZ3RSZjNvUQ?oc=5",
+      "summary": "삼성전자 주주들 기다리는 1월…75조 '돈 보따리' 풀리나 [분석+]에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "네이버클라우드 공공기관 서비스 해킹…관리자 정보 유출",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vTnVyenNyZkR6SHFMQmhMbm5VeG5kWlpuOGVRcnB3ZXRMMkNWTk5tTGdsYUd4TU10V19ueTZsM0Jmb2VKUWZ4bzJZdThrUVduY3d3OGFta2FieWJGeTVoa0lLWTZQLThq?oc=5",
+      "summary": "네이버클라우드 공공기관 서비스 해킹…관리자 정보 유출에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "\"SK 주식도 분할\"...'가문 후광' 아닌 '기여도'가 결정",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EQ1pqalV6YzBmcG04Wlo3RnJDZFUxNWxsSEFoWG1saUxKSl9XTkNsWkJCdjk1N0JHM0JOaXp3RE5JbURYaUsyREhlOWpFMUlTYXFFUUFQb2RGcmQwYnc?oc=5",
+      "summary": "\"SK 주식도 분할\"...'가문 후광' 아닌 '기여도'가 결정에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "크리스마스를 앞두고 월가가 상승세를 보였지만, 2027년 전망에 대해서는 시장 의견이 분분하다.",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcFo3bzBNckxDQUJPYV96ZWs5YmxIZVl0cmM4X0Y1ZS1tWHNia042VHlrQUgta0J4WnFCYl9LeDJybEdFVUtDbTI5czhDaG93QWxoMFhfckJ0TklZMW9PYnpzTThla2JnREVjZ1lCNU55cHJwa3ZYanpEZFJsUHEyelFiY1FhcENRQVZMOWFSMVptN0puT3VNTkR2MWhCenRvdTUyZm1hZXlQZkI3?oc=5",
+      "summary": "크리스마스를 앞두고 월가가 상승세를 보였지만, 2027년 전망에 대해서는 시장 의견이 분분하다.에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    }
+  ],
   "schedules": [
     {
       "title": "미국 8월 생산자물가지수 (PPI)",

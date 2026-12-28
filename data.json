@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 23:54 KST",
+  "updated_at": "2026-12-28 10:56 KST",
   "indices": {
     "summary": [
       {
@@ -22,9 +22,9 @@
       },
       {
         "name": "코스피",
-        "price": "5,246.43",
-        "change": 22.99,
-        "change_pct": "+0.44"
+        "price": "5,186.60",
+        "change": -59.83,
+        "change_pct": "-1.14"
       }
     ],
     "candles_dict": {
@@ -15849,13 +15849,6 @@
       ],
       "코스피": [
         {
-          "time": "2026-09-30",
-          "open": 6943.47,
-          "high": 6965.64,
-          "low": 6818.39,
-          "close": 6838.04
-        },
-        {
           "time": "2026-10-01",
           "open": 6814.49,
           "high": 6971.36,
@@ -16267,6 +16260,13 @@
           "high": 5297.6,
           "low": 5230.48,
           "close": 5246.43
+        },
+        {
+          "time": "2026-12-28",
+          "open": 5173.2,
+          "high": 5234.55,
+          "low": 5159.74,
+          "close": 5186.6
         }
       ]
     }
@@ -16275,9 +16275,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,332.78 원",
-        "change": -3.47,
-        "change_str": "-3.47원"
+        "value": "1,337.18 원",
+        "change": 0.93,
+        "change_str": "+0.93원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16551,8 +16551,8 @@
           "value": 1336.25
         },
         {
-          "time": "2026-12-26",
-          "value": 1332.78
+          "time": "2026-12-28",
+          "value": 1337.18
         }
       ],
       "미국채 10년물 금리": [
@@ -17083,54 +17083,54 @@
   },
   "news": [
     {
-      "title": "10대 건설사, 올해 아파트 공급량 목표 65% 그쳐",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UUTdMbFNCTGowN1dLUWd5OW8wQThsYWpuRkpjMjhia1VMUTF1Q010MEZwZm94dXFlcno4NkJZdXY2UFJwWWx5YU1GSHpuTzdmWWd3T1M1Si1GTlNhakloSA?oc=5",
-      "summary": "10대 건설사, 올해 아파트 공급량 목표 65% 그쳐에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3MUhuajdrSWU2dlM5bzlkbllwSVY3dzFWMy1QLTFHc3laME93U3ZmclNaZkh6UW0ydk9CenAzS3RIZkFpVDdPQl93dERKc0stblFiWVQ2WGpDaGNGQ3dLX2prek1lUWJDVDFHNmNnQQ?oc=5",
+      "summary": "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "'모두의 AI' 기능 확대·답변 오류 개선‥KT에서도 KTX 예매",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PTnIwckdqVUhRbHJ4U0JJSE8zcFdEU0c2Q2dfTXd0VGxLUzNtUWJLNEtMT3ZmS19saHVCRlp0T3kzSU9BTU9kVzRNVHNiendQa2lzd21zWjFYUGlUUDNlSzJVcEVMZXMxTDlHM21zZTdKX0VNYWfSAXZBVV95cUxPakJ1X0ZJSUVGOXJuWTJSUFU4bG1BZzZUWXZ3Z01xaWZ5R1J3QzU2RUNNeUNkNW5hbmo2MENZMUVmNERlZ0VScFAwbXBZYXpEeFhqUGp3SFA3N1pKNlowYXU2MVpLeUU0RXNzVFZMdkZzNE80V2RR?oc=5",
-      "summary": "'모두의 AI' 기능 확대·답변 오류 개선‥KT에서도 KTX 예매에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "'AI 대부' 힌턴 \"내년 AI판 체르노빌 사태 발생할 수도\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fYXhEXzFZNE9jWFFoN0pQR0dkV3hLZjNkTkNOdjUzNTlXVEUzSUJid0puam92NFAydFNuZV91cmRqbkgtc1ZEeHAxaHhtdXFQOGM0bmR3TFVFNW5ueGt0R3NtTFhXQTRMLWVkTUl3WTg?oc=5",
+      "summary": "'AI 대부' 힌턴 \"내년 AI판 체르노빌 사태 발생할 수도\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "강만수 \"외환위기는 숨겨진 축복…이젠 달러보다 리더십 필요\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xZFdxSmR6R05sRG9xUHpUUFJtOTd6Z3gzNVpnVUJxNUdEUTlpcENjZFAtWWwwRmVZbVNWSUw4clR2SkZxT3FoeFo5S1doeVFrUWRzS0ZNbm5yZw?oc=5",
-      "summary": "강만수 \"외환위기는 숨겨진 축복…이젠 달러보다 리더십 필요\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "1000가구 이상 대단지 91곳이지만…강남3구는 1200가구뿐",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FVzRlbFZrVWNFYm95WTJZNWNlUERNdzRXQUd5ZFdhWkZyd3k0bnp0bDNVM20yQVAydmFOOF9uUVRSdUdoVDRTU0pZREZlcmtiUWp0cUZkM2h6UQ?oc=5",
+      "summary": "1000가구 이상 대단지 91곳이지만…강남3구는 1200가구뿐에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "[기고]서민금융 예산 2조1천억원, ‘금융복지’로 나아가는 첫걸음",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kMEwyZWxXSk5BendJYUY1MGVLUEZJT19hSExkZUdFTEE1TVktbHRTQ1pSaU0xNXBFQzN5SU8wMmJpNWhHTWhENnZVVS01aV9QMklnQ29yRVdod9IBX0FVX3lxTE40amZIVk9ocWZOU0daZnY1Mk9XcWVaNlM2cFNMaTJiZVlCbTBnbGltTzdlZE4ycC01QlFGSnozWUhRSEowWEx0YV83TXNDOGd0ZGlNX0ZYNHhsSEx6eHZB?oc=5",
-      "summary": "[기고]서민금융 예산 2조1천억원, ‘금융복지’로 나아가는 첫걸음에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "삼성전자 이원진 \"취향 읽고 스스로 판단하는 TV…중대한 전환점\"",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85dmdKc3lYWDlRVkxQYU9EX3YxU3lQUnRvcTh3NjJuMHJUUGFQZnFxbnA5ZklIRFI5VUhBZXNncFI4MkU0NXhNTXBuUDVYWklRSGxhTnVkUUxfbnRDQVpXbVdhaEw?oc=5",
+      "summary": "삼성전자 이원진 \"취향 읽고 스스로 판단하는 TV…중대한 전환점\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "9000 찍고 급락 롤러코스피 … 가온전선·안랩 수익률 1위",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GelpzZ0k4YURyckQyNVJETllRZzBXYS1Oc0U1WU8zREh2X05pM0RwSmZIQzZKQmFNd2ZoVGFHb1NRSFBBU0JHR1R4QnYxQVdxZEE?oc=5",
-      "summary": "9000 찍고 급락 롤러코스피 … 가온전선·안랩 수익률 1위에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "[모닝 리포트] \"농심, 라면 판매 호조에 '매수' 유지\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FVVpiazRkb1BRZGJpMWhmSGZFUExyOWNZNnk2dlZ2VmV3RTdHZnJZajFBSEgyeDBZYWJEUWlNanJxWGlKbEdtMHNtczZMdUd0eGVMeW9LQS1zVEpS?oc=5",
+      "summary": "[모닝 리포트] \"농심, 라면 판매 호조에 '매수' 유지\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "‘알바생 이순채’ 효과 톡톡…이삭토스트 매출 71.5% 급증",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nRjdtcU9JcERCcUtTR0JITnRJN3hZWG5uS1JpSFR5RWYzN2FTd0tpVWNSNzJDOXdkVmJnRFhaYUZwVUd0Z3RqTlBkaUdBNUlhZ2drNw?oc=5",
-      "summary": "‘알바생 이순채’ 효과 톡톡…이삭토스트 매출 71.5% 급증에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "\"SK하이닉스, 4Q 영업익 99조 예상…미중갈등 주시\"-하나",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIbkVhSmRSaHJPYy00SnV5SkRJN3BRZDdQdzh0eWNSb000ZUtjcUhQS254djZuVTZFUHZqdTAyc0IwZkJELVdtejd6cTYyNWhoTEpBRG1BRE4wRm9FUU5rZlcwS3U0MlBf0gFuQVVfeXFMUGlpT3l6Mno3Z0lLR0c2UVFnTXViUnBqekRhdnROOERzQlU2bmZsNDZ1d2hqQ1ljOGd5NnRLYmlxM0kzUTR6TU9Hc1FweU0yT0c3Um8wV0dzUnZKTUNFSWFxLWxyVmRLT1FlVGo4SlE?oc=5",
+      "summary": "\"SK하이닉스, 4Q 영업익 99조 예상…미중갈등 주시\"-하나에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "\"용량 줄여도 되니 많이 만들어줘\"… 고객 요구에 달라진 삼전닉스 7세대 HBM",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByV2hfS3FrMjF4ak9GVEdreV9sbkZpYURtTE8zQlFDNEZfU3hzMGt0RldyT2Z1VjBxRldXcnNwdzcxLXFjYTdQWnhBQTB3YXd1Qm9FUlVqNUZHODlpV2Rka28tSWN1SEZJdlJoU1pn0gFzQVVfeXFMT3RFbkcxQWEyaFNTZ1FNTVhEVnRCdm15bkp5SEhXMWFWSnVkQzJXcUpyRFlkV2pVN0JaWXhGUFRMUF9NRWpNS0hOYzc0TlY2Q0NORWt0empGalRuYldoQlNaa3RQbUhvbW5mOV9EX1lrM2E5Yw?oc=5",
-      "summary": "\"용량 줄여도 되니 많이 만들어줘\"… 고객 요구에 달라진 삼전닉스 7세대 HBM에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "금융권 생산적 금융, 에너지·AI·지역산업에 집중… 기업금융 심사체계도 변화",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15Y1NrMmMzeHlCRlYxQ3R1ZlE4SHA2ejlETjg4QkZBVU40SndiVlVrNEpOLXlZT05kaTVjblhhb2o3bEQzTUE5dVdDQm53dEtXQUxTUGRYQnFnendnb1V5X3BZWTM1eTdIWkc40gFvQVVfeXFMT0ZGOTJZM0xVZGwyRzFVbUNXVWtGUGFOX09nc0xhRzZLX09sS1Zwd1hxeTNoQ3hXZGd2ZnBLR05RRGpzVkFWRTFLVl80bWEycm14aFo5ekFselJ2SGJIOEJpZU9mMEdJcVhwQ3V3NnNZ?oc=5",
+      "summary": "금융권 생산적 금융, 에너지·AI·지역산업에 집중… 기업금융 심사체계도 변화에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBseEdzUm9oU3lWTmdTdXpTRF9iYVpzVGVwemxZY2F0VGp1U3lYY0tNQm1jOGRmQUdiYUhUSENYTWlld0dXRGdSQzFaTkpzd21kcWg5Z2RR?oc=5",
-      "summary": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "[2026 재계결산①] 삼성, 위기론 딛고 사상 최대 실적",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BZENOcHlycHB5R05NbWhjNDlKekxqZ0t0cEpRY2JaNE1RQk9BRk02bkFNVnY1Z0ZnN21tVlN0S0c2emVyYlEwSTJRQVhFLUlPdkxLTkZLOXRneE51cXpGTHBJOEdpQ29pczFIM3dGbnI?oc=5",
+      "summary": "[2026 재계결산①] 삼성, 위기론 딛고 사상 최대 실적에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "얼굴 훔치는 北해커… 가짜 영상통화로 코인 탈취",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0bkR1WktmUEs2b2kxY2RKcDdJNHVRVkI2cFZhRmlwaTFPR2NORzZ4T005S01QRnkxNDdiMFVVMUZodmpEZ196MkZGTnpad2pIcF9kSnlmMzA?oc=5",
-      "summary": "얼굴 훔치는 北해커… 가짜 영상통화로 코인 탈취에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "삼성전자, 새해 '삼세페' 진행…스마트폰까지 최대 700만원 혜택",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVeXlWVVVUZXd3MWpRNFlsUFhkM2Z2Q1NWaEFzN3JyS09IZkVhYTJwYjdKZFNiWDJ6cE1iaGFnbEhPNTZqX1ZsQXBVbEhzeUczb0F5T01DVWlFdFo3?oc=5",
+      "summary": "삼성전자, 새해 '삼세페' 진행…스마트폰까지 최대 700만원 혜택에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "네이버클라우드 해킹에 공공기관 200여곳 영향",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wUG5HbkVlQXI0MDZKQ00tUXp1V1VlRkFXYzVtUmhzaVpPU3Jiem9YaDNac1U5NHVncThMNFFva2duY1FITW92LVNKM3o4TnljeFd3MmFka0NGbUg3MjBWOUdqQ3R6VlREMDQ1ejZlQUw?oc=5",
-      "summary": "네이버클라우드 해킹에 공공기관 200여곳 영향에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "사무실 꽉 찬 여의도… 음식점 매출은 108억원 줄었다",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamd2WF8wZmVlaExKbHpubTU3aUJ3RTJWZnF5YTAtWl9mTFZ4VWVDWWZRVGlqU0V6QTVRS084UUtOdFNzUW9WM3FtV3NoMmJVd19ReVpMZHhneFpPZHZEQlZGU2NKazhVMVZGUE5yN21tOXkxMDl5aG9ROGFyYVc5SV9mWmI5UkJTZFc4YTZhR1FrX3hieXdFa9IBrAFBVV95cUxOdGpjcm00S29MQWpBa1pfclJnQmxmXzJJUzN5V0ZYSy1TRkl4Wm4zWEk5Mm91WDlYUXc3WndrLWpKU2tZZkQxZ2M4TzQxMmVUQVJFX2wxbEVwOWhxaWZBMElWendrQWFKOC0xSFhwUTVyWVhkZm1JSEczZE04dElnTGcwTFZydzhvOEZXZ0ttWDZQWGZTUUpRSDBKLVNEeVp2OTNIR2xMTC04cjgy?oc=5",
+      "summary": "사무실 꽉 찬 여의도… 음식점 매출은 108억원 줄었다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

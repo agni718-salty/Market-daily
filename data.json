@@ -1,41 +1,34 @@
 {
-  "updated_at": "2026-12-30 01:01 KST",
+  "updated_at": "2026-12-30 11:24 KST",
   "indices": {
     "summary": [
       {
         "name": "S&P 500",
-        "price": "7,395.16",
-        "change": -23.81,
-        "change_pct": "-0.32"
+        "price": "7,393.40",
+        "change": -25.57,
+        "change_pct": "-0.34"
       },
       {
         "name": "나스닥",
-        "price": "25,029.30",
-        "change": -61.33,
-        "change_pct": "-0.24"
+        "price": "24,936.33",
+        "change": -154.3,
+        "change_pct": "-0.61"
       },
       {
         "name": "다우 존스",
-        "price": "50,391.74",
-        "change": -90.18,
-        "change_pct": "-0.18"
+        "price": "50,455.94",
+        "change": -25.98,
+        "change_pct": "-0.05"
       },
       {
         "name": "코스피",
-        "price": "5,238.44",
-        "change": 99.35,
-        "change_pct": "+1.93"
+        "price": "5,154.82",
+        "change": -83.62,
+        "change_pct": "-1.60"
       }
     ],
     "candles_dict": {
       "S&P 500": [
-        {
-          "time": "2023-12-29",
-          "open": 4782.88,
-          "high": 4788.43,
-          "low": 4751.99,
-          "close": 4769.83
-        },
         {
           "time": "2024-01-02",
           "open": 4745.2,
@@ -5290,18 +5283,11 @@
           "time": "2026-12-29",
           "open": 7406.85,
           "high": 7418.03,
-          "low": 7394.33,
-          "close": 7395.16
+          "low": 7376.74,
+          "close": 7393.4
         }
       ],
       "나스닥": [
-        {
-          "time": "2023-12-29",
-          "open": 15099.2,
-          "high": 15111.41,
-          "low": 14955.37,
-          "close": 15011.35
-        },
         {
           "time": "2024-01-02",
           "open": 14873.7,
@@ -10556,18 +10542,11 @@
           "time": "2026-12-29",
           "open": 25056.54,
           "high": 25114.65,
-          "low": 25027.09,
-          "close": 25029.3
+          "low": 24882.17,
+          "close": 24936.33
         }
       ],
       "다우 존스": [
-        {
-          "time": "2023-12-29",
-          "open": 37701.63,
-          "high": 37759.43,
-          "low": 37538.8,
-          "close": 37689.54
-        },
         {
           "time": "2024-01-02",
           "open": 37566.22,
@@ -15822,18 +15801,11 @@
           "time": "2026-12-29",
           "open": 50456.11,
           "high": 50584.99,
-          "low": 50387.31,
-          "close": 50391.74
+          "low": 50344.04,
+          "close": 50455.94
         }
       ],
       "코스피": [
-        {
-          "time": "2026-10-02",
-          "open": 6938.27,
-          "high": 7011.04,
-          "low": 6927.88,
-          "close": 7003.74
-        },
         {
           "time": "2026-10-06",
           "open": 7044.67,
@@ -16246,6 +16218,13 @@
           "high": 5239.77,
           "low": 5172.13,
           "close": 5238.44
+        },
+        {
+          "time": "2026-12-30",
+          "open": 5160.62,
+          "high": 5184.06,
+          "low": 5142.25,
+          "close": 5154.82
         }
       ]
     }
@@ -16254,29 +16233,25 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,331.36 원",
-        "change": -1.89,
-        "change_str": "-1.89원"
+        "value": "1,336.57 원",
+        "change": -0.57,
+        "change_str": "-0.57원"
       },
       {
         "name": "미국채 10년물 금리",
-        "value": "5.07 %",
+        "value": "5.06 %",
         "change": 0.03,
         "change_str": "+0.03%"
       },
       {
         "name": "미국채 30년물 금리",
         "value": "5.46 %",
-        "change": 0.03,
-        "change_str": "+0.03%"
+        "change": 0.02,
+        "change_str": "+0.02%"
       }
     ],
     "series_dict": {
       "원/달러 환율": [
-        {
-          "time": "2026-09-29",
-          "value": 1359.56
-        },
         {
           "time": "2026-09-30",
           "value": 1350.5
@@ -16531,7 +16506,11 @@
         },
         {
           "time": "2026-12-29",
-          "value": 1331.36
+          "value": 1337.14
+        },
+        {
+          "time": "2026-12-30",
+          "value": 1336.57
         }
       ],
       "미국채 10년물 금리": [
@@ -16789,7 +16768,7 @@
         },
         {
           "time": "2026-12-29",
-          "value": 5.07
+          "value": 5.06
         }
       ],
       "미국채 30년물 금리": [
@@ -17052,58 +17031,7 @@
       ]
     }
   },
-  "news": [
-    {
-      "title": "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51TEs2c2tSZ1AxUjliTWFYTHV3VkRLbWpsQW5jeEJwQU9SWjJCU2RSMmtPRXFObnlfb3c4RnBaUjk3MVdnMWhRWER4ckRSSnc5Unpvcjg0SzI5YTZkZllvNk5DcUNYVDQ?oc=5",
-      "summary": "’동일 콜센터’ 오뚜기·매일유업 등 식품업계 줄줄이 해킹에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "국민성장펀드, 첨단전략산업에 34.7조 원 공급…연간 목표 초과",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82cmJXbHR4ZmVocEtOUUIwY2lvWjhtNzh4LU1fR3NicjZGRjgwM0cxSEJyZlU5aU9pOEt1bmVzd2Zub0txLTI1Z2hKRUo4QzlfS3hHRnB2el9OVUVDck94VjZUX0x6UUk3YjBXMA?oc=5",
-      "summary": "국민성장펀드, 첨단전략산업에 34.7조 원 공급…연간 목표 초과에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "반도체 호황에도 기업 체감경기 악화…2년 만에 최대폭 하락",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYa1U1N2Z2ekhVT2pGdHF6eW0xSlA2NExRVEJvSEY4eENTczJscldLWXRTVEhXVGw1eDFfS2RsYS1LZE8tcFc1SFo4cUVhUzJobUtRaQ?oc=5",
-      "summary": "반도체 호황에도 기업 체감경기 악화…2년 만에 최대폭 하락에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "﻿JW중외제약 신약후보물질, 비만 임상 3상 임박",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4RFlqaG8xRzV0MWlWdi1WT3I3SFFoWU1hUmY3cGxFOTVXY1FkbVF0U1o5azhCNUNVZ1pVWVV5MjF1cGxpR2gzTXRTb1M3MWNCbWVac0RmbHdDeGhYWnJOM3Uyaw?oc=5",
-      "summary": "﻿JW중외제약 신약후보물질, 비만 임상 3상 임박에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "수출입 부풀려 대출받고 보험금 타고…22개 업체 적발",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIbm12T1RIMlM4UUJKQV91LUNsU1FuakVfblY1aGpUOXBHblJCLVRJQnRhaTF6cS1CRlkydDFVaGtNVzdzNWVKalJLR2JuOEdOTmRXand4VzJUa05hakhWbVV0d3NMQQ?oc=5",
-      "summary": "수출입 부풀려 대출받고 보험금 타고…22개 업체 적발에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "눈·빙판길에 차 미끄러지며 ‘쾅’…사륜구동도 ‘속수무책’",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lM3R2b0FJVDVDbjJYamVaUHJXMUI3ZVp0eHhBOW1ZUHdNLUZjRW9hNFhmUVVHMGVXUjR4UGIza3RCa25lS3l6TTk3U2dMX2hpUGFnTHhxbmlnMkk?oc=5",
-      "summary": "눈·빙판길에 차 미끄러지며 ‘쾅’…사륜구동도 ‘속수무책’에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "美 쿠바 공습에도 코스피 1%대↑… 양도세 피해 떠났던 개미 돌아왔다",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xUnRfZGN3VTRVRHM3bGYwTHlLbC05TzJUM1N3TndoQlJzbzJOX01ia1pTeGMzUFZRc2lxbWNMRXA5Z1NzaVd2V0Z2Vi1tU0diMHVCREpva0dxZm9sQXNsOUZhaGIxc1pC0gFuQVVfeXFMTllYMUp0MzhKZTJManFsYld2RlZCcGlLZ0dmMjRHbFFLQ182X3ZlcVdtcWpmOVAxaGpsaFBVTkJTNzZXeTRURkR3UEV4a3VOd2VfamhxVFQxanRycjRuLXlKczZJZGFhU0o3cHdMN2c?oc=5",
-      "summary": "美 쿠바 공습에도 코스피 1%대↑… 양도세 피해 떠났던 개미 돌아왔다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "정부, '휴머노이드 로봇 안전 가이드' 마련…국제표준보다 앞서",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DZmU3MEhpUEplUmhWNV9HNm8xOUk3WkVLc0RGZ0J6b0ZiZmdyTU5nc0FETEhTNVBFNFB4TmV6a1UwMlRtSElVVmF5TTkzT1hOMFpFbk1EVFBrSjIzQWxlMzRkc1NjVjhmVFRrRw?oc=5",
-      "summary": "정부, '휴머노이드 로봇 안전 가이드' 마련…국제표준보다 앞서에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "이 대통령 \"찾아가서 AI 가르치면 어떨까\"...'모두의 AI' 방문교육 제안",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnYVNxZmZGbjJnYk1GTkRQRjFUdXpDdnppV19haDVuUGE1V2x6d2JmaFl5bkFhckJ5RElOY09MZDBkZURsNGdQNjhFQmVpR1VobmJHMkJWVGd6ajc0R2RCVjcyT2JXSFFzOFE?oc=5",
-      "summary": "이 대통령 \"찾아가서 AI 가르치면 어떨까\"...'모두의 AI' 방문교육 제안에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "원/달러 환율 5.5원 내린 1,330.3원…장중 2주 만에 최저",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMmFidXh4eEpVaFI5UzBHRVJhZEhFSU9XWjBfTHBRZktPbm5Ra192aloyUjI3RWtJQXp0X1BoaVZFOXFjRWJGVEFmZENPcHBoUUQteF9uTDB1V0dBNk9WLWdGTHZQNTdTdDZnWnNxMWZRYWVZQzA3dGVqd3R1ekhxd0FhaXFhbmQxcHlNaGNpUTNJa08zVDdVTVR0WVVvMzRZNkFfOTJ3RWhleU82UEx3OEtwSGYwQm03TUhKQnlVOW9mLUsxNVllMlRtaHViTmRyM0tnbGJB?oc=5",
-      "summary": "원/달러 환율 5.5원 내린 1,330.3원…장중 2주 만에 최저에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    }
-  ],
+  "news": [],
   "schedules": [
     {
       "title": "미국 8월 생산자물가지수 (PPI)",

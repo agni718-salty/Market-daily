@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-31 11:08 KST",
+  "updated_at": "2027-01-01 00:49 KST",
   "indices": {
     "summary": [
       {
         "name": "S&P 500",
-        "price": "7,331.44",
-        "change": -61.96,
-        "change_pct": "-0.84"
+        "price": "7,261.54",
+        "change": -69.9,
+        "change_pct": "-0.95"
       },
       {
         "name": "나스닥",
-        "price": "24,729.82",
-        "change": -206.51,
-        "change_pct": "-0.83"
+        "price": "24,445.10",
+        "change": -284.72,
+        "change_pct": "-1.15"
       },
       {
         "name": "다우 존스",
-        "price": "49,962.51",
-        "change": -493.43,
-        "change_pct": "-0.98"
+        "price": "49,496.27",
+        "change": -466.24,
+        "change_pct": "-0.93"
       },
       {
         "name": "코스피",
@@ -5292,6 +5292,13 @@
           "high": 7401.7,
           "low": 7300.64,
           "close": 7331.44
+        },
+        {
+          "time": "2026-12-31",
+          "open": 7314.37,
+          "high": 7322.6,
+          "low": 7259.55,
+          "close": 7261.54
         }
       ],
       "나스닥": [
@@ -10558,6 +10565,13 @@
           "high": 24999.65,
           "low": 24565.92,
           "close": 24729.82
+        },
+        {
+          "time": "2026-12-31",
+          "open": 24691.88,
+          "high": 24704.32,
+          "low": 24430.36,
+          "close": 24445.1
         }
       ],
       "다우 존스": [
@@ -15824,6 +15838,13 @@
           "high": 50495.69,
           "low": 49858.83,
           "close": 49962.51
+        },
+        {
+          "time": "2026-12-31",
+          "open": 49843.87,
+          "high": 49843.87,
+          "low": 49487.28,
+          "close": 49496.27
         }
       ],
       "코스피": [
@@ -16254,21 +16275,21 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,331.18 원",
-        "change": 0.63,
-        "change_str": "+0.63원"
+        "value": "1,328.87 원",
+        "change": -1.68,
+        "change_str": "-1.68원"
       },
       {
         "name": "미국채 10년물 금리",
-        "value": "5.06 %",
-        "change": -0.01,
-        "change_str": "-0.01%"
+        "value": "5.18 %",
+        "change": 0.12,
+        "change_str": "+0.12%"
       },
       {
         "name": "미국채 30년물 금리",
-        "value": "5.47 %",
-        "change": 0.01,
-        "change_str": "+0.01%"
+        "value": "5.56 %",
+        "change": 0.09,
+        "change_str": "+0.09%"
       }
     ],
     "series_dict": {
@@ -16535,7 +16556,7 @@
         },
         {
           "time": "2026-12-31",
-          "value": 1331.18
+          "value": 1328.87
         }
       ],
       "미국채 10년물 금리": [
@@ -16794,6 +16815,10 @@
         {
           "time": "2026-12-30",
           "value": 5.06
+        },
+        {
+          "time": "2026-12-31",
+          "value": 5.18
         }
       ],
       "미국채 30년물 금리": [
@@ -17052,60 +17077,64 @@
         {
           "time": "2026-12-30",
           "value": 5.47
+        },
+        {
+          "time": "2026-12-31",
+          "value": 5.56
         }
       ]
     }
   },
   "news": [
     {
-      "title": "추가 금리 인상 예고한 12월 FOMC…'빅스텝' 불씨 살아남아(상보)",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UZXBmMVVTM1BPZW5SVGRZR1ZJcHRnbHY1dk1zSE9JODdXSHd4T1BEeUkwWEZkYndFa1A1dlBZVHRHQXdzSllXU2ZkRGVkOWdocEtlRW8tX1Rob3AwZHZNZHFUaE15dkFTX1oxTnJqZ08?oc=5",
-      "summary": "추가 금리 인상 예고한 12월 FOMC…'빅스텝' 불씨 살아남아(상보)에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByeGRfejZyUG5USlViemdLYmRVQzQ0cXI1ZjZqdG1vbThjcUtrYWpoR3JjTTQwM0lNaHJ2ZXZ6VE1yZVNRUEdGbnBhdnFPMWlmMEhYNjY3VUF2bUVuc0JnQWsxZjE1M19yRy1QWVVoOVI1QQ?oc=5",
+      "summary": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "수조 들인 구글 AI ‘설계도’... 해커가 탈취, 中·러로 가나",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ1ZzMm1rbkNpTWE2V0lGaUdvUmI4VDhoM2taZFBabmt6YXluWVowUWlOZzBwUE84QjJ3NVBROFF1SGstQnNKUGVzTGVxNDRyUjlZa1RDWDVDTzBzYnNSZFZDNlRpLUVFbk1BZnhLclgtTnF0WjNLR21VcW9LdjVzMGNnTQ?oc=5",
-      "summary": "수조 들인 구글 AI ‘설계도’... 해커가 탈취, 中·러로 가나&nbsp;&nbsp;조선일보글 '제미나이 4' 코드 성탄절 해킹 유출...미 AI 모델 첫 사례·FBI 수사&nbsp;&nbsp;YTN 사이언스구글 이어 앤트로픽도 해킹 표적…\"유출 정황 없어\"&nbsp;&nbsp;Chosunbiz구글 AI코드도 털렸다…보안업계가 더 두려워하는 것은?&nbsp;&nbsp;한국경제구글 제미나이 시험 환경에 공격자 침입... 하이드로젠·카본 모델 2종 코드 유출&nbsp;&nbsp;보안뉴스."
+      "title": "AI에 어디까지 맡기나…내년 핵심 과제는 ‘AI 권한과 행동 통제’",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1aFhHRnR5UXdtUWppV3M3b1RGenU4QVFranBvQ3lZQVoxdEg0VjlfWlJscTkzcGItX1dtWkx6NDNqcUNEa19PRzZPbmkyRnFnVl9VdTZQY25md1k?oc=5",
+      "summary": "AI에 어디까지 맡기나…내년 핵심 과제는 ‘AI 권한과 행동 통제’에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "한은 “내년 1월 소비자물가 3% 안팎 높은 오름세 지속”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KaERqQW1jM1VxcVFrUFYwbldNSDNjWEc1QXJaREkzcUVscjhPWlNXd0p3Z3VJMGlIOURXY1lveExsMENwSEFkTXlsMjlrLWRhN2tQUW81RDhoeTg?oc=5",
-      "summary": "한은 “내년 1월 소비자물가 3% 안팎 높은 오름세 지속”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50eXJ6aXdIZ0NreHo2cmtvQ3VCZmNvNkdib1U3d2p1VVNCWDJQRFZNQWdrUVB5cld3dktKVXdnc2dyd2FnenNrcjFWYml1czdld0g2ZXNIZVlCUQ?oc=5",
+      "summary": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "[단독] 美에 AI칩 자료 제출 거부 땐…韓 GPU 구매 막힐 수도 [김주완의 AX 인사이드]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPYUVoSV9TbEEtcllRd19pdWpDVGtfRUYxZ0o2UVFjREE0a1U4ZFZ6bkEyOHkyUWFmOHMzR3BOUXhrcTA1M1RrQXZsY1pJazVuR05QdXBnaTdkdw?oc=5",
-      "summary": "[단독] 美에 AI칩 자료 제출 거부 땐…韓 GPU 구매 막힐 수도 [김주완의 AX 인사이드]에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "AI 거품·나랏빚·패권 전쟁…세계경제 흔들 '회색 코뿔소' 덮친다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93MENWOUZjQXhVbU9oWDA0aDluc3pEUk1pM1BWQnRnb1Nyclh1cUxYRlFjRVU5UXBsVGVfQi12X19sMlNhM1FUR1hONVBTSlpUbDZFTTlpMEtuQQ?oc=5",
+      "summary": "AI 거품·나랏빚·패권 전쟁…세계경제 흔들 '회색 코뿔소' 덮친다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "정부는 규제 '그대로', 전문가는 \"풀어야\"…대출 완화 예상 '0명'",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fN1IxSlV6Wk5NV2NqbjJTblc2WG5zSVU5T254aTlzUFZVTG4zeU9nWHBuX0JwSXdzQkp3eTJaYjVRLUZxcDdfSGRyU181LXpGeXA2YnVnb2xULWs?oc=5",
-      "summary": "정부는 규제 '그대로', 전문가는 \"풀어야\"…대출 완화 예상 '0명'에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "한은·예보 등 6개 노조, 연말 대규모 집회...\"지방이전 철회\"",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWmVhaDVzbGs1R01UU2N6YnJ3NWFEdE5hQ2thWTlBeEphQ3VVRERETXRHajROWnVlZmZWVFdKNXF0MUtLNWY4YTRpTk9Ib0pxaHhOejVzbkx6aGlYTlE?oc=5",
+      "summary": "한은·예보 등 6개 노조, 연말 대규모 집회...\"지방이전 철회\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "“그때 팔았어야 했나”…37만전자·300만닉스의 씁쓸한 연말",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YZDRYNE5seEpidnl1R1dkVGNLdExfUDhsa3FfQzR5Qkhvc0JLek9OdlBhc1dVc1YwNEdwbzVfTXZaMHBXczNYcTBSRDc5RWl0bWc?oc=5",
-      "summary": "“그때 팔았어야 했나”…37만전자·300만닉스의 씁쓸한 연말에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "[사설] 환호가 절망으로, ‘증시의 정치화’가 낳은 롤러코스피",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbTJ4MURxTkNxaVdJck9PT0xiUlEwelhDbmRCVV9pWnIzaWViUXZLSDZicVFBMDVDVDlGWVR4QWRmZko4MjFfelg4RDN3ejVmSFVNaUhpdXlxc0pUTW1iQy1ZS3p1cXkxVmFjS3pKNlhwUXBGUnQwcE1MLU5XMkprYmJ0QlZyZw?oc=5",
+      "summary": "[사설] 환호가 절망으로, ‘증시의 정치화’가 낳은 롤러코스피에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "4천 출발해 9천 찍고 5천 마무리…되짚어본 ‘롤러코스피’",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YVGVFZ1duRHk2aDJQRF9qSHRUaWNzOExaMEtkX1VKOURBUkp0azhlVEZTSEUzUFhkalFpdG5ndURTR2tPMExQNjk1aVdtM3ExOFJqSQ?oc=5",
-      "summary": "4천 출발해 9천 찍고 5천 마무리…되짚어본 ‘롤러코스피’에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "[외환-마감] 연말 마무리는 네고로…1,320원대 중반",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tQWNhQlpiY0dFSmRXWVVGT01SYTU2anBkekRLNlZ4ODlKWHJNX2dweVg1dGNVMENJTHN6VG9JN0hTcHNIQWpNc25sRGIxeHdLT0FlVUR0Z2hncThsVEtLVUl2dFptQUJHVUMxTTZvQV_SAXRBVV95cUxNUl9LTWdzQmJWdEw1Tnk4M3BNcF9VcHRycHYtNG1kM1Z5SkJnTUdnUmVhS1NJMGlwTTNQS2N0YlRUV2FoQjdLRkJ0NTNFN19nQTBodS13ek15VTdkS0x6a01jd29GdVhLVlQ5WGM4SXFMWmlRaw?oc=5",
+      "summary": "[외환-마감] 연말 마무리는 네고로…1,320원대 중반에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "실적·금리·AI 투자로 읽는 내년 시장",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qZHhGdW1oMlRQNWhBdjF5cGl1d2xFenRYblE4WGl5MTZhRlJOYTFONTgtNk45UEl1Z0J2MGJrNV9vR0dQWXd2MUw2Q0M4bWh6ZlNOWXd2UUI?oc=5",
-      "summary": "실적·금리·AI 투자로 읽는 내년 시장에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "한국, AI패권전쟁 참전…'한국판 오픈AI' 개발 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6ckh2X09uOGh3TVNlczBBVEFIUjB5MXlPVFphM0hnbG1MZVVLRnc0b1NudXFuVTZqYkZyTGF2bmVfRUtiOXhnMnQ2UHZKY083cmtncnlpS20zbUFTZG1SWG51QlkxSTDSAWxBVV95cUxQbTB6T0tqR2VDWE1JS1BUREFpQVRrNmQ0NDFPVjd6WXJnRko2bjdBdG5oZjhDaFVHYmxSOHV3WVFqX2pUaUE4R0hfckVzelFuZUlKR3dBUDFydXlhQktnNm5kdnBOd0hMZjNVWEw?oc=5",
+      "summary": "한국, AI패권전쟁 참전…'한국판 오픈AI' 개발 승부수에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "하나은행, 새해 신용대출 빗장 푼다…마통도 연봉까지",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UekRUZ3R2QXBTT0tGUkRmMVJsU1NiTVdMaUN2SEdILUsta2FyaENuQnQ0TVREY0JZSzZmUW93X2J2b3NnOFI4TXZUcnJocjlmVWl3UnhHNVFWSXlWRWRaOGZ1dG5zejE0S0swNzZCeG0?oc=5",
-      "summary": "하나은행, 새해 신용대출 빗장 푼다…마통도 연봉까지에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "'약세에 울고 강세에도 속앓이'…서울채권시장의 숨 가빴던 한 해",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wcGNMa09BNDE4U2RaZUhzT3dEQTNVY2oxTHMtR25RZ1c1MGl1dFM3aU56Q3ktS2RWeDJEaThmUVJId1FweTFPYUJSaWg2M0RzMG42R1Rkbmp0VDRIWURZQkpNZ19ramVVYUZHc1VDdjlfdw?oc=5",
+      "summary": "'약세에 울고 강세에도 속앓이'…서울채권시장의 숨 가빴던 한 해에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "다우 5만선 붕괴…연준 '빅스텝' 경고에 사흘째 급락[뉴욕마감]",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0WHlLenI3eHpEdzNnQVRFSlFrS3IzR3BQWFpJeUxKOVdyU2MzR3dhS2puS2paWUtpX2pPTDBtblU4eVRaal9fV0J3VjNGY1M2NnU0STEySTFpbm1hMlpLTTVnVktjNFVu0gFuQVVfeXFMT3VJRXJteXVPLVd6Nkl0aUdKUFU0OWtDeWZxRlk2THNPem5kdUJZS21hQmVVZko1OG1ZS1huTWZkTjlaazM1Zmh2MnlqTlZuejh5ZXZleEtQUVZ5UnVjLVVMWi1uRHV2ekVSaXlfUGc?oc=5",
-      "summary": "다우 5만선 붕괴…연준 '빅스텝' 경고에 사흘째 급락[뉴욕마감]에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "네이버-두나무, 거물의 결합 ‘불허’…“독과점 우려”",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaQjdfU1VkenZMVkdzYTM3Sjl5VURDOGt5SzAtSEJldXBPVHRHNE1hMm1QSFdzUUZOSjVaYXRfZmo3RWZlN0lxbkNyQm5yMUV5WUVBQlBtOVp3TEpqd29OanlXbFA2dw?oc=5",
+      "summary": "네이버-두나무, 거물의 결합 ‘불허’…“독과점 우려”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [

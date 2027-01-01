@@ -1,24 +1,24 @@
 {
-  "updated_at": "2027-01-01 00:49 KST",
+  "updated_at": "2027-01-01 11:25 KST",
   "indices": {
     "summary": [
       {
         "name": "S&P 500",
-        "price": "7,261.54",
-        "change": -69.9,
-        "change_pct": "-0.95"
+        "price": "7,265.61",
+        "change": -65.83,
+        "change_pct": "-0.90"
       },
       {
         "name": "나스닥",
-        "price": "24,445.10",
-        "change": -284.72,
-        "change_pct": "-1.15"
+        "price": "24,493.17",
+        "change": -236.65,
+        "change_pct": "-0.96"
       },
       {
         "name": "다우 존스",
-        "price": "49,496.27",
-        "change": -466.24,
-        "change_pct": "-0.93"
+        "price": "49,520.78",
+        "change": -441.73,
+        "change_pct": "-0.88"
       },
       {
         "name": "코스피",
@@ -5297,8 +5297,8 @@
           "time": "2026-12-31",
           "open": 7314.37,
           "high": 7322.6,
-          "low": 7259.55,
-          "close": 7261.54
+          "low": 7217.92,
+          "close": 7265.61
         }
       ],
       "나스닥": [
@@ -10570,8 +10570,8 @@
           "time": "2026-12-31",
           "open": 24691.88,
           "high": 24704.32,
-          "low": 24430.36,
-          "close": 24445.1
+          "low": 24283.2,
+          "close": 24493.17
         }
       ],
       "다우 존스": [
@@ -15843,8 +15843,8 @@
           "time": "2026-12-31",
           "open": 49843.87,
           "high": 49843.87,
-          "low": 49487.28,
-          "close": 49496.27
+          "low": 49236.86,
+          "close": 49520.78
         }
       ],
       "코스피": [
@@ -16275,29 +16275,25 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,328.87 원",
-        "change": -1.68,
-        "change_str": "-1.68원"
+        "value": "1,333.61 원",
+        "change": 3.06,
+        "change_str": "+3.06원"
       },
       {
         "name": "미국채 10년물 금리",
-        "value": "5.18 %",
-        "change": 0.12,
-        "change_str": "+0.12%"
+        "value": "5.20 %",
+        "change": 0.14,
+        "change_str": "+0.14%"
       },
       {
         "name": "미국채 30년물 금리",
-        "value": "5.56 %",
-        "change": 0.09,
-        "change_str": "+0.09%"
+        "value": "5.58 %",
+        "change": 0.11,
+        "change_str": "+0.11%"
       }
     ],
     "series_dict": {
       "원/달러 환율": [
-        {
-          "time": "2026-09-30",
-          "value": 1350.5
-        },
         {
           "time": "2026-10-01",
           "value": 1356.84
@@ -16556,7 +16552,7 @@
         },
         {
           "time": "2026-12-31",
-          "value": 1328.87
+          "value": 1333.61
         }
       ],
       "미국채 10년물 금리": [
@@ -16818,7 +16814,7 @@
         },
         {
           "time": "2026-12-31",
-          "value": 5.18
+          "value": 5.2
         }
       ],
       "미국채 30년물 금리": [
@@ -17080,63 +17076,12 @@
         },
         {
           "time": "2026-12-31",
-          "value": 5.56
+          "value": 5.58
         }
       ]
     }
   },
-  "news": [
-    {
-      "title": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByeGRfejZyUG5USlViemdLYmRVQzQ0cXI1ZjZqdG1vbThjcUtrYWpoR3JjTTQwM0lNaHJ2ZXZ6VE1yZVNRUEdGbnBhdnFPMWlmMEhYNjY3VUF2bUVuc0JnQWsxZjE1M19yRy1QWVVoOVI1QQ?oc=5",
-      "summary": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "AI에 어디까지 맡기나…내년 핵심 과제는 ‘AI 권한과 행동 통제’",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1aFhHRnR5UXdtUWppV3M3b1RGenU4QVFranBvQ3lZQVoxdEg0VjlfWlJscTkzcGItX1dtWkx6NDNqcUNEa19PRzZPbmkyRnFnVl9VdTZQY25md1k?oc=5",
-      "summary": "AI에 어디까지 맡기나…내년 핵심 과제는 ‘AI 권한과 행동 통제’에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50eXJ6aXdIZ0NreHo2cmtvQ3VCZmNvNkdib1U3d2p1VVNCWDJQRFZNQWdrUVB5cld3dktKVXdnc2dyd2FnenNrcjFWYml1czdld0g2ZXNIZVlCUQ?oc=5",
-      "summary": "삼성전자 2배, 하이닉스 3배 간다?…증권가의 새해 전망에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "AI 거품·나랏빚·패권 전쟁…세계경제 흔들 '회색 코뿔소' 덮친다",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93MENWOUZjQXhVbU9oWDA0aDluc3pEUk1pM1BWQnRnb1Nyclh1cUxYRlFjRVU5UXBsVGVfQi12X19sMlNhM1FUR1hONVBTSlpUbDZFTTlpMEtuQQ?oc=5",
-      "summary": "AI 거품·나랏빚·패권 전쟁…세계경제 흔들 '회색 코뿔소' 덮친다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "한은·예보 등 6개 노조, 연말 대규모 집회...\"지방이전 철회\"",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWmVhaDVzbGs1R01UU2N6YnJ3NWFEdE5hQ2thWTlBeEphQ3VVRERETXRHajROWnVlZmZWVFdKNXF0MUtLNWY4YTRpTk9Ib0pxaHhOejVzbkx6aGlYTlE?oc=5",
-      "summary": "한은·예보 등 6개 노조, 연말 대규모 집회...\"지방이전 철회\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "[사설] 환호가 절망으로, ‘증시의 정치화’가 낳은 롤러코스피",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbTJ4MURxTkNxaVdJck9PT0xiUlEwelhDbmRCVV9pWnIzaWViUXZLSDZicVFBMDVDVDlGWVR4QWRmZko4MjFfelg4RDN3ejVmSFVNaUhpdXlxc0pUTW1iQy1ZS3p1cXkxVmFjS3pKNlhwUXBGUnQwcE1MLU5XMkprYmJ0QlZyZw?oc=5",
-      "summary": "[사설] 환호가 절망으로, ‘증시의 정치화’가 낳은 롤러코스피에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "[외환-마감] 연말 마무리는 네고로…1,320원대 중반",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tQWNhQlpiY0dFSmRXWVVGT01SYTU2anBkekRLNlZ4ODlKWHJNX2dweVg1dGNVMENJTHN6VG9JN0hTcHNIQWpNc25sRGIxeHdLT0FlVUR0Z2hncThsVEtLVUl2dFptQUJHVUMxTTZvQV_SAXRBVV95cUxNUl9LTWdzQmJWdEw1Tnk4M3BNcF9VcHRycHYtNG1kM1Z5SkJnTUdnUmVhS1NJMGlwTTNQS2N0YlRUV2FoQjdLRkJ0NTNFN19nQTBodS13ek15VTdkS0x6a01jd29GdVhLVlQ5WGM4SXFMWmlRaw?oc=5",
-      "summary": "[외환-마감] 연말 마무리는 네고로…1,320원대 중반에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "한국, AI패권전쟁 참전…'한국판 오픈AI' 개발 승부수",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6ckh2X09uOGh3TVNlczBBVEFIUjB5MXlPVFphM0hnbG1MZVVLRnc0b1NudXFuVTZqYkZyTGF2bmVfRUtiOXhnMnQ2UHZKY083cmtncnlpS20zbUFTZG1SWG51QlkxSTDSAWxBVV95cUxQbTB6T0tqR2VDWE1JS1BUREFpQVRrNmQ0NDFPVjd6WXJnRko2bjdBdG5oZjhDaFVHYmxSOHV3WVFqX2pUaUE4R0hfckVzelFuZUlKR3dBUDFydXlhQktnNm5kdnBOd0hMZjNVWEw?oc=5",
-      "summary": "한국, AI패권전쟁 참전…'한국판 오픈AI' 개발 승부수에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "'약세에 울고 강세에도 속앓이'…서울채권시장의 숨 가빴던 한 해",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wcGNMa09BNDE4U2RaZUhzT3dEQTNVY2oxTHMtR25RZ1c1MGl1dFM3aU56Q3ktS2RWeDJEaThmUVJId1FweTFPYUJSaWg2M0RzMG42R1Rkbmp0VDRIWURZQkpNZ19ramVVYUZHc1VDdjlfdw?oc=5",
-      "summary": "'약세에 울고 강세에도 속앓이'…서울채권시장의 숨 가빴던 한 해에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "네이버-두나무, 거물의 결합 ‘불허’…“독과점 우려”",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaQjdfU1VkenZMVkdzYTM3Sjl5VURDOGt5SzAtSEJldXBPVHRHNE1hMm1QSFdzUUZOSjVaYXRfZmo3RWZlN0lxbkNyQm5yMUV5WUVBQlBtOVp3TEpqd29OanlXbFA2dw?oc=5",
-      "summary": "네이버-두나무, 거물의 결합 ‘불허’…“독과점 우려”에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    }
-  ],
+  "news": [],
   "schedules": [
     {
       "title": "미국 8월 생산자물가지수 (PPI)",

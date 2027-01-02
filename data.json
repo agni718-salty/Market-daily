@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 01:09 KST",
+  "updated_at": "2027-01-02 11:24 KST",
   "indices": {
     "summary": [
       {
@@ -16275,9 +16275,9 @@
     "summary": [
       {
         "name": "원/달러 환율",
-        "value": "1,326.80 원",
-        "change": -6.81,
-        "change_str": "-6.81원"
+        "value": "1,333.61 원",
+        "change": 3.06,
+        "change_str": "+3.06원"
       },
       {
         "name": "미국채 10년물 금리",
@@ -16294,10 +16294,6 @@
     ],
     "series_dict": {
       "원/달러 환율": [
-        {
-          "time": "2026-10-01",
-          "value": 1356.84
-        },
         {
           "time": "2026-10-02",
           "value": 1360.59
@@ -16553,10 +16549,6 @@
         {
           "time": "2026-12-31",
           "value": 1333.61
-        },
-        {
-          "time": "2027-01-01",
-          "value": 1326.8
         }
       ],
       "미국채 10년물 금리": [
@@ -17087,54 +17079,54 @@
   },
   "news": [
     {
+      "title": "‘최고가격제’ 해제 하루 만에 ‘대규모 공습’…“기름값 어쩌나” [지금뉴스]",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hR0JSSU5LV1BZVHJleEY2RW5vOGNmaFNUaXJDVXIwMnNxQnhJNkNQSkFmc2xWakhLeFZzaTFNOTMyeTR4SHFFbU16UkN5d3FneHp4YUxvMWFLQjg?oc=5",
+      "summary": "‘최고가격제’ 해제 하루 만에 ‘대규모 공습’…“기름값 어쩌나” [지금뉴스]에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "“더 이상 밀리진 않아”…현대차·기아 ‘진격의 中 자동차’에 신차로 맞불",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5LVFSREd1SC1Xd296NlhmQVFlMHFIdVFYaW5BWXcyaDBfdTZOckFBMHItd1NFeFdBU2djQkJTVDE4UHh4d1YwTHViVi1yRDhsQklXZXd3?oc=5",
+      "summary": "“더 이상 밀리진 않아”…현대차·기아 ‘진격의 中 자동차’에 신차로 맞불에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
+      "title": "새해에도 이어지는 지방이전 반발…\"공동투쟁 지속\"",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ncHhOMDBUSDh6X1hJTmNuNEMwVWxXNlNiNVd5bTNZYlJVdm9qLWp5NlN2cHNtNXI4bHprbnE5NlJsVkIxSmFSMmlfOTJ3UnM?oc=5",
+      "summary": "새해에도 이어지는 지방이전 반발…\"공동투쟁 지속\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+    },
+    {
       "title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dzVab2ZrbWNEdUdyY3BkV3ZUX1owYmppZjBXZ3VIcl9zVUpISmJwQmRsOEdoY0xlZWFWSFUySWRqSDVjVlREdnVMNXI3bkZRcWRKZWl1R2x6QQ?oc=5",
       "summary": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "1주택자도 실거주 따라 세금·대출 갈린다… 6월엔 토허제 분수령",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGtGNUd2MF9zYXFZbVZQQUk3U1d2LUl5Q3VJYmRhOUoxM25NaExSX0hmWFNKRTZkcHB5NWY2Z083TE5MSl9SNjhTd3JIQlJxWDF1RzU5SGVLbmstcGhCbEk5VG5sMmxxaWZYS3I2NFNBampuZVNROE1YQ1IyVFVZME1obEstZThiTlVySUEzQ2o3WjFpeS1vRNIBrAFBVV95cUxQb0duVHFNTWh1YlhmaU1hZEl5TkJ1aXRlMHVHb2pkYW5pdWFHUF9Rcl91Y1V0QWllLVJESkRXeGhnZWtqbDQ3U2UwYmRoTHZUYTRRMW1tcGNzNlVMWjJZSHV1LVAwcFU5WUtEQXdFWG1leG94NVJpaEtydnhSb20wRHhaZ2NYZTdhTUV0Qzg4ZG54QVUxOFRsVTdjNnBtcXBGdlNoNHJBLUZaVVhs?oc=5",
-      "summary": "1주택자도 실거주 따라 세금·대출 갈린다… 6월엔 토허제 분수령에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "AI 해킹에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wdlBEMmpqbDVKaFNrLW1BYTJlbmdra2o5dDVGU05yU255aWNlOXJSVjBXY3MwTzBtNHNBNXdwYlRyRUtKUTlTWlo3aTFsenY5SzJKaDFpSXVRMnVyVW5ZbWFqaE1NdENK0gFuQVVfeXFMTTNCaWpoUWFDTTlNbVBud21RQ21LcWU0cjhvNlEzdUtjOEFjV0xqbXhNM2cxUGtKclEtZXFZRDdnSUFtYnYwaFJqbmFsMldYSm5ETHpVZVZMVHhzRmJ5V0FFZWdyeUpXeXV1TTdEa1E?oc=5",
+      "summary": "AI 해킹에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "테슬라 작년에 살 걸…차값 최대 170만원 오르고 세금 혜택 193만원 줄었다",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82QkQ2X2I0RVhGem5MNHR1REVBaHhsdEpkdS1RbTg1LWdDUGZUZGVER3NKdk1xY3ZSS052Wno0MHBjSHB0U0hwOVJyd1Y3bFR1WHhUYmN1OUsxbHc?oc=5",
-      "summary": "테슬라 작년에 살 걸…차값 최대 170만원 오르고 세금 혜택 193만원 줄었다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "서울 아파트값 5주 연속 하락…전셋값도 99주 만에 상승 멈췄다",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jcV9GU0xCZ3hlRHZDNDdHakpuSnhPNl9TUXRLY2M0bEJVbFdXcmplWjZ1c25BYkhDWkFXYl9wNFJGZThHWVVRVk4wQWxfUzVCdkp5NDV1MThaaVNDUmsteWJB?oc=5",
+      "summary": "서울 아파트값 5주 연속 하락…전셋값도 99주 만에 상승 멈췄다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "친환경차 세제 혜택 대폭 축소…대구경북 25조원 규모 자동차부품 산업에 불똥 튀나",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oRnRVQzNqWVltUkVEeDBCeUZ2Sm43aTR2eXRhZDBkWWJESjRSbVVqWVpfYUsxdDYtWUhhdFk3bHo0c3RHRWFZdUVpT1dVcjVXUU5nZHNlM2lxdw?oc=5",
-      "summary": "친환경차 세제 혜택 대폭 축소…대구경북 25조원 규모 자동차부품 산업에 불똥 튀나에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "[2027 증시 전망] ③ \"성과급 60조원 풀린다는데\"…삼전닉스 수혜주 벌써 갈렸다",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MT0pQRHliZkMwRkllcU5hTVJfVGFRQWJDWVVzaWJHNGlLVVEzTUpWRk1Ra2Zka0Z5SkNNWUJWODNLa1RELVZHaG1XTTI5VEtZcGkwVkJldkUzcHlk?oc=5",
+      "summary": "[2027 증시 전망] ③ \"성과급 60조원 풀린다는데\"…삼전닉스 수혜주 벌써 갈렸다에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "원희룡 \"한은 이전은 이재명 말 안들어 보복 당하는 것\"",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IQmFuS0Q3RXY4QVcyZXNuTTUtOXo4RzJ4NktQX1BrU0NPTHZmeE5uWHJ3ZzdONkpiTUFZLXZJSzdGOE5yWExEYmE1SzVjbDNrTktBTmlSSlNTU28xa20yR0dR?oc=5",
-      "summary": "원희룡 \"한은 이전은 이재명 말 안들어 보복 당하는 것\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JWnB5NXYyY21YWXVDZzVCS05QeFFHZmh5cHNCX2NLXzk3WTBfSklZR1doODlXaXBURlFPV1BvcFhtNVhrc3RGTVRJWTk4UQ?oc=5",
+      "summary": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "휘발유 최고가격제 해제 첫 날… 서울 주유소 6곳 중 1곳 가격 인하",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DU0dvNkdPcUNvTERnejVtLUs0YldTbktuZWJNRzJJM3Q2U2JHTzZmVlR6ODYyZXF3WmloUm1mYll2UGM0ZUdNQl8xdXhSM0RMNkR1QjBCdzZnVEFvSnVyYzVCTDZYblRhZFZBb3h30gFzQVVfeXFMTjNCZ0FGNGZ0WjNKV2lrdFVNX2NoUVdFRHE0U29RUy1pbkNpQ1ZhS3poeVRLazQ1MUtxRDZtdmlEYk5TNzZEeHluVEZaSmo1RUpWOXdELWxINGVnaF80X0pvS0RHd3JlUk43dmk1c01KelNNaw?oc=5",
-      "summary": "휘발유 최고가격제 해제 첫 날… 서울 주유소 6곳 중 1곳 가격 인하에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "전기차 살때 세제혜택 193만원 줄어…새해 바뀌는 車 세제",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhUUw4ZWJ4MWE2ZjcyX0tnYjROUnFkZjJlOUFQRFhPVVpkV3UtdXVXSDV2eWlrSmg4ZWtmb3hIOF9JbTJoajRXdlhyRWFVMzd4aktwUmtUV2NUZVNKOE5kQVZB?oc=5",
+      "summary": "전기차 살때 세제혜택 193만원 줄어…새해 바뀌는 車 세제에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     },
     {
-      "title": "[뉴욕증시-1보] 트럼프 머리에 들어간 이란 공격…3대 지수 나흘째↓",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rNVBLdmFPVzg0WndzdDlETXcwOXc2bm5HTVVvSXBKNTVEdXhteGFsRGo4dU4zWHhnejU3ZFFGQTZMempCalV4TF96VjlCLWhHd2tGYzl5Zk5PWlZFVFdEMDNRX2VSTzJSVDBSWXNfZknSAXRBVV95cUxNOXRSSThRcld4dElsOTNFZ3JzMHNKZ1dWN1RBWTExajJJelhLT2RyUE92WkNaQ2t2R0lPRzNVX0ZmbG9MWkhsU0RZUWVCT0ExZkFhdmVyaTJ3WTktLVhfUEFwaks4aXB0VWh5RXNnMTBSMU9yaQ?oc=5",
-      "summary": "[뉴욕증시-1보] 트럼프 머리에 들어간 이란 공격…3대 지수 나흘째↓에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "테슬라, 옵티머스 3세대 공개…\"원격조종 없이 축구하는 로봇\"",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jMk5nc096cUdKSlFLc2lHTDJiajZvRFpTNkdvd054MG9IXzJ0RzNIRG5VM1k0TWVNc3VFY0I0c3VZTHdtWS1lQVA5RWJtSnBRUVdaTERxS0xCcjNBdGxkOUdld0NjVDg?oc=5",
-      "summary": "테슬라, 옵티머스 3세대 공개…\"원격조종 없이 축구하는 로봇\"에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "김밥 한 줄 4000원 육박, 칼국수도 1만원 돌파…외식 물가 '비상'",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhMEFUbVVMZm9uUFBoS01KMHp5NFp6Z2xBTGNXUTFobkFGMjAxdHpaSHo4a1hDZkw3Y2toRjBmTms1c21UbmRrWUwzRC1HeGp0UVZHaXdhMmVfZzZKaHltbDZkdHMtaXJqYWJR?oc=5",
-      "summary": "김밥 한 줄 4000원 육박, 칼국수도 1만원 돌파…외식 물가 '비상'에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
-    },
-    {
-      "title": "새벽 뚫고 'KF-21' 날았다‥한반도 상공에서 본 새해 첫 '여명' [현장영상]",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4ya21qekJfVFZGOW16ZG5ScllON1Y4am1DSXB6VE9wYWZob3JfWFVlRnF4akduX3NzYXp6M3AyWkZYSEFvbi15VlFmNVlheEJwbk5ITThyX0hjei1YdXNObHhpeUl0SmtGZHRBaVlDRGdmYW1VQzNMb2Z30gF6QVVfeXFMT3ZXa1FVOWIzclVDVUFtUTJyVnl5TWgta3NhenNVemtRWWVldFpmRE9FNmtzOTdpdWlCa1RfcEludHhIV3pEMlFpOG9WU1JBNjBCdWo2cGliVjRaRmFJQWdhdTk3Zlo3VGdQR211a2V6Sm85QlRKckVyeUE?oc=5",
-      "summary": "새벽 뚫고 'KF-21' 날았다‥한반도 상공에서 본 새해 첫 '여명' [현장영상]에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
+      "title": "현대건설 '디에이치 반포124' 1월 4일 특별공급… 1801가구 일반분양",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44ZDlPVW9hcGFkSU03RWhUVHVxXzZ0cHg4YUIzNU9GV29sMmQxd2djbEh4QnlSamQ2ajBNcmtSZDVvWE5wcGVSV2d6eU1TMy1nU3U4WGhCbGlpMndZ?oc=5",
+      "summary": "현대건설 '디에이치 반포124' 1월 4일 특별공급… 1801가구 일반분양에 대한 상세 취재 보도입니다. 금융시장 및 국내외 거시 경제 환경에 미칠 주요 변수와 산업 전반의 동향을 다루고 있습니다."
     }
   ],
   "schedules": [
